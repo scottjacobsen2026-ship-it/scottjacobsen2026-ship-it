@@ -9,3 +9,4 @@ Canadian journalist, interviewer, author, editor and founder of In-Sight Publish
 - [Machine-readable catalogue](https://in-sightpublishing.com/explore/digital-archive/machine-readable-catalogue/)
 - [Bibliographic exports](https://in-sightpublishing.com/explore/cite-and-share/bibliographic-exports/)
 - [LinkedIn](https://www.linkedin.com/in/scott-douglas-jacobsen-70880b37a/)
+- [ORCID: 0009-0009-2880-3300](https://orcid.org/0009-0009-2880-3300)
