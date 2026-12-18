@@ -20,7 +20,7 @@
         "Interviewer",
         "Author"
       ],
-      "description": "Canadian journalist, publisher, editor and interviewer; founder of In-Sight Publishing and Editor-in-Chief of In-Sight: Interviews.",
+      "description": "Canadian journalist, editor and publisher who reports on Ukraine, human rights and international affairs. Founder of In-Sight Publishing and editor-in-chief of In-Sight: Interviews.",
       "sameAs": [
         "https://muckrack.com/scott-douglas-jacobsen",
         "https://orcid.org/0009-0009-2880-3300",
@@ -31,7 +31,9 @@
         "https://unsplash.com/@scottdouglasjacobsen",
         "https://substack.com/@scottdouglasjacobsen",
         "https://vocal.media/authors/scott-douglas-jacobsen",
-        "https://bsky.app/profile/scottjacobsen.bsky.social"
+        "https://bsky.app/profile/scottjacobsen.bsky.social",
+        "https://www.linkedin.com/in/scott-douglas-jacobsen-70880b37a/",
+        "https://x.com/jacobsen35775"
       ],
       "worksFor": {
         "@id": "https://in-sightpublishing.com/#organization"
@@ -40,6 +42,17 @@
         {
           "@id": "https://www.humanism.now/15-scott-jacobsen-on-the-importance-of-journalism-plus-navigating-global-conflicts-with-humanistic/"
         }
+      ],
+      "knowsAbout": [
+        "Journalism",
+        "Long-form interviews",
+        "Science communication",
+        "Human rights",
+        "International affairs",
+        "Ukraine",
+        "Philosophy",
+        "Secularism",
+        "Publishing"
       ]
     },
     {
@@ -49,7 +62,10 @@
       "url": "https://in-sightpublishing.com/",
       "founder": {
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
-      }
+      },
+      "sameAs": [
+        "https://www.youtube.com/channel/UCmFRERqrfIwtI8q3O5QyQFQ"
+      ]
     },
     {
       "@type": "WebPage",
