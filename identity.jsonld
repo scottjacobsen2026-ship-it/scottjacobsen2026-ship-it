@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "name": "Scott Douglas Jacobsen",
+      "url": "https://scottdouglasjacobsen.netlify.app/",
+      "mainEntityOfPage": "https://in-sightpublishing.com/scott-douglas-jacobsen/",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0009-2880-3300",
+        "url": "https://orcid.org/0009-0009-2880-3300"
+      },
+      "jobTitle": [
+        "Journalist",
+        "Publisher",
+        "Editor",
+        "Interviewer",
+        "Author"
+      ],
+      "description": "Canadian journalist, publisher, editor and interviewer; founder of In-Sight Publishing and Editor-in-Chief of In-Sight: Interviews.",
+      "sameAs": [
+        "https://muckrack.com/scott-douglas-jacobsen",
+        "https://orcid.org/0009-0009-2880-3300",
+        "https://github.com/scottjacobsen2026-ship-it",
+        "https://gravatar.com/insightpublishingonline",
+        "https://scottdouglasjacobsen.medium.com/about",
+        "https://books.apple.com/us/author/scott-douglas-jacobsen/id1788728999",
+        "https://unsplash.com/@scottdouglasjacobsen",
+        "https://substack.com/@scottdouglasjacobsen",
+        "https://vocal.media/authors/scott-douglas-jacobsen",
+        "https://bsky.app/profile/scottjacobsen.bsky.social"
+      ],
+      "worksFor": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      },
+      "subjectOf": [
+        {
+          "@id": "https://www.humanism.now/15-scott-jacobsen-on-the-importance-of-journalism-plus-navigating-global-conflicts-with-humanistic/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://in-sightpublishing.com/#organization",
+      "name": "In-Sight Publishing",
+      "url": "https://in-sightpublishing.com/",
+      "founder": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.ethicscenter.uci.edu/people/tobisfellows.php",
+      "url": "https://www.ethicscenter.uci.edu/people/tobisfellows.php",
+      "name": "University of California, Irvine Ethics Center | institutional listing",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dlh.org.ua/2026/11/06/vitaly-tytych-on-the-icc-the-icj-and-accountability-for-russia-s-war/",
+      "url": "https://dlh.org.ua/2026/11/06/vitaly-tytych-on-the-icc-the-icj-and-accountability-for-russia-s-war/",
+      "name": "Diplomatic Legal Hub identifies the interviewer as Coordinator",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.humanism.now/15-scott-jacobsen-on-the-importance-of-journalism-plus-navigating-global-conflicts-with-humanistic/",
+      "url": "https://www.humanism.now/15-scott-jacobsen-on-the-importance-of-journalism-plus-navigating-global-conflicts-with-humanistic/",
+      "name": "Humanism Now, S1 E15, guest and programme page",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nuju.org.ua/we-live-in-the-kill-zone-every-day-three-frontline-editors-on-keeping-local-journalism-alive-in-ukraine/",
+      "url": "https://nuju.org.ua/we-live-in-the-kill-zone-every-day-three-frontline-editors-on-keeping-local-journalism-alive-in-ukraine/",
+      "name": "National Union of Journalists of Ukraine: interviews with three frontline editors",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rabble.ca/about/masthead/",
+      "url": "https://rabble.ca/about/masthead/",
+      "name": "rabble.ca official masthead: Members’ Council Executive",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://advocacyforallegedwitches.com/people/",
+      "url": "https://advocacyforallegedwitches.com/people/",
+      "name": "Advocacy for Alleged Witches: People",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.ethicscenter.uci.edu/vaughen.php",
+      "url": "https://www.ethicscenter.uci.edu/vaughen.php",
+      "name": "UCI Ethics Center: Vaughen Archives",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dranindasidhana.substack.com/p/the-listening-commons-because-being",
+      "url": "https://dranindasidhana.substack.com/p/the-listening-commons-because-being",
+      "name": "The Listening Commons: collaborator announcement",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://humanists.international/blog/humanism-as-resistance-aj-global-south-solidarity/",
+      "url": "https://humanists.international/blog/humanism-as-resistance-aj-global-south-solidarity/",
+      "name": "Humanists International: Humanism as Resistance, bylined membership blog",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.thewashingtonoutsider.com/john-lyman-on-editorial-ethics-bad-arguments-and-global-publishing/",
+      "url": "https://www.thewashingtonoutsider.com/john-lyman-on-editorial-ethics-bad-arguments-and-global-publishing/",
+      "name": "The Washington Outsider: John Lyman on Editorial Ethics",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://advocacyforallegedwitches.com/author/insightpublishingonline/",
+      "url": "https://advocacyforallegedwitches.com/author/insightpublishingonline/",
+      "name": "Advocacy for Alleged Witches: Scott Douglas Jacobsen author archive",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    }
+  ]
+}
