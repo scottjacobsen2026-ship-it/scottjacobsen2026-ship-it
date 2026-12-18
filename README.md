@@ -5,6 +5,7 @@ Canadian journalist, interviewer, author, editor and founder of In-Sight Publish
 [Professional portfolio](https://scottdouglasjacobsen.netlify.app/) · [Media kit and public CV](https://scottdouglasjacobsen.netlify.app/press/) · [Assignments and interviews](https://scottdouglasjacobsen.netlify.app/contact/)
 
 ## Professional and bibliographic resources
+- [Machine-readable professional identity (JSON-LD)](identity.jsonld)
 - [Official biography](https://in-sightpublishing.com/scott-douglas-jacobsen/)
 - [In-Sight Publishing](https://in-sightpublishing.com/)
 - [Book catalogue](https://in-sightpublishing.com/books/all-books/)
