@@ -2,6 +2,8 @@
 
 Canadian journalist, interviewer, author, editor and founder of In-Sight Publishing. Editor-in-Chief of In-Sight: Interviews (ISSN 2369-6885). My work spans science, philosophy, human rights, international affairs, secularism and culture.
 
+[Professional portfolio](https://scottdouglasjacobsen.netlify.app/) · [Media kit and public CV](https://scottdouglasjacobsen.netlify.app/press/) · [Assignments and interviews](https://scottdouglasjacobsen.netlify.app/contact/)
+
 ## Professional and bibliographic resources
 - [Official biography](https://in-sightpublishing.com/scott-douglas-jacobsen/)
 - [In-Sight Publishing](https://in-sightpublishing.com/)
@@ -17,6 +19,7 @@ Canadian journalist, interviewer, author, editor and founder of In-Sight Publish
 - [International Policy Digest: contributor archive](https://intpolicydigest.org/author/scott-douglas-jacobsen/)
 - [rabble.ca: contributor archive](https://rabble.ca/author/scott-douglas-jacobsen/)
 - [Medium: author profile](https://scottdouglasjacobsen.medium.com/about)
+- [Vocal: author archive](https://vocal.media/authors/scott-douglas-jacobsen)
 - [The Good Men Project: contributor archive](https://goodmenproject.com/author/scott-douglas-jacobsen/)
 - [The Humanist: contributor archive](https://thehumanist.com/contributor/scott-douglas-jacobsen/)
 - [News Intervention: contributor archive](https://newsintervention.com/author/scott/)
