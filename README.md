@@ -17,3 +17,16 @@ Canadian journalist, interviewer, author, editor and founder of In-Sight Publish
 - [International Policy Digest: contributor archive](https://intpolicydigest.org/author/scott-douglas-jacobsen/)
 - [rabble.ca: contributor archive](https://rabble.ca/author/scott-douglas-jacobsen/)
 - [Medium: author profile](https://scottdouglasjacobsen.medium.com/about)
+- [The Good Men Project: contributor archive](https://goodmenproject.com/author/scott-douglas-jacobsen/)
+- [The Humanist: contributor archive](https://thehumanist.com/contributor/scott-douglas-jacobsen/)
+- [News Intervention: contributor archive](https://newsintervention.com/author/scott/)
+- [Humanist Perspectives: contributor archive](https://humanistperspectives.org/author/scottdjacobsen/)
+- [The New Enlightenment Project: contributor archive](https://new.nep-humanism.ca/author/sjacobsen/)
+- [Basic Income Earth Network: contributor archive](https://basicincome.org/news/author/scott-jacobsen/)
+- [The Freethinker: contributor archive](https://freethinker.co.uk/author/scott-douglas-jacobsen/)
+- [Substack: writer profile](https://substack.com/@scottdouglasjacobsen)
+- [A Further Inquiry: credited co-host and writer](https://afurtherinquiry.substack.com/p/afi-roundabout-muslim-brotherhood)
+
+## Independent institutional references
+- [UC Irvine Ethics Center: Tobis Fellows listing](https://www.ethicscenter.uci.edu/people/tobisfellows.php)
+- [Diplomatic Legal Hub: appointment announcement](https://dlh.org.ua/2026/04/16/scott-douglas-jacobsen-joins-diplomatic-legal-hub/)
