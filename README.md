@@ -29,7 +29,19 @@ Canadian journalist, interviewer, author, editor and founder of In-Sight Publish
 - [The Freethinker: contributor archive](https://freethinker.co.uk/author/scott-douglas-jacobsen/)
 - [Substack: writer profile](https://substack.com/@scottdouglasjacobsen)
 - [A Further Inquiry: credited co-host and writer](https://afurtherinquiry.substack.com/p/afi-roundabout-muslim-brotherhood)
+- [The Ubyssey: historical author archive](https://ubyssey.ca/authors/scott-jacobsen/)
+- [Sociomix: historical creator archive](https://www.sociomix.com/u/scottdouglasjacobsen/posts)
 
 ## Independent institutional references
 - [UC Irvine Ethics Center: Tobis Fellows listing](https://www.ethicscenter.uci.edu/people/tobisfellows.php)
 - [Diplomatic Legal Hub: appointment announcement](https://dlh.org.ua/2026/04/16/scott-douglas-jacobsen-joins-diplomatic-legal-hub/)
+
+## Books and research copies
+- [Apple Books: author catalogue](https://books.apple.com/us/author/scott-douglas-jacobsen/id1788728999)
+- [Psychology in the Snow: coauthored book (ResearchGate copy)](https://www.researchgate.net/publication/380357177_Psychology_in_the_Snow_Reflections_on_Mental_Wellness_in_the_North)
+
+## Photography, audio and video
+- [Unsplash: photography profile](https://unsplash.com/@scottdouglasjacobsen)
+- [YouTube: In-Sight Publishing channel](https://www.youtube.com/channel/UCmFRERqrfIwtI8q3O5QyQFQ)
+- [Bluesky: personal profile](https://bsky.app/profile/scottjacobsen.bsky.social)
+- [Humanism Now: guest interview on journalism](https://www.humanism.now/15-scott-jacobsen-on-the-importance-of-journalism-plus-navigating-global-conflicts-with-humanistic/)
