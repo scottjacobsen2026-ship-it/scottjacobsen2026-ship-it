@@ -5,8 +5,10 @@
       "@type": "Person",
       "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
       "name": "Scott Douglas Jacobsen",
-      "url": "https://scottdouglasjacobsen.netlify.app/",
-      "mainEntityOfPage": "https://in-sightpublishing.com/scott-douglas-jacobsen/",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/",
+      "mainEntityOfPage": {
+        "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/#profile"
+      },
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "ORCID",
@@ -15,25 +17,25 @@
       },
       "jobTitle": [
         "Journalist",
-        "Publisher",
-        "Editor",
+        "Author",
         "Interviewer",
-        "Author"
+        "Editor",
+        "Publisher"
       ],
-      "description": "Canadian journalist, editor and publisher who reports on Ukraine, human rights and international affairs. Founder of In-Sight Publishing and editor-in-chief of In-Sight: Interviews.",
+      "description": "Scott Douglas Jacobsen is an independent Canadian journalist, author, editor and publisher. He founded In-Sight Publishing and is editor-in-chief of In-Sight: Interviews. He reports on Ukraine, human rights and international affairs.",
       "sameAs": [
-        "https://muckrack.com/scott-douglas-jacobsen",
+        "https://scottdouglasjacobsen.netlify.app/",
         "https://orcid.org/0009-0009-2880-3300",
         "https://github.com/scottjacobsen2026-ship-it",
         "https://gravatar.com/insightpublishingonline",
-        "https://scottdouglasjacobsen.medium.com/about",
-        "https://books.apple.com/us/author/scott-douglas-jacobsen/id1788728999",
-        "https://unsplash.com/@scottdouglasjacobsen",
-        "https://substack.com/@scottdouglasjacobsen",
-        "https://vocal.media/authors/scott-douglas-jacobsen",
-        "https://bsky.app/profile/scottjacobsen.bsky.social",
         "https://www.linkedin.com/in/scott-douglas-jacobsen-70880b37a/",
-        "https://x.com/jacobsen35775"
+        "https://muckrack.com/scott-douglas-jacobsen",
+        "https://x.com/jacobsen35775",
+        "https://bsky.app/profile/scottjacobsen.bsky.social",
+        "https://scottdouglasjacobsen.medium.com/about",
+        "https://vocal.media/authors/scott-douglas-jacobsen",
+        "https://substack.com/@scottdouglasjacobsen",
+        "https://unsplash.com/@scottdouglasjacobsen"
       ],
       "worksFor": {
         "@id": "https://in-sightpublishing.com/#organization"
@@ -53,7 +55,20 @@
         "Philosophy",
         "Secularism",
         "Publishing"
-      ]
+      ],
+      "alternateName": [
+        "Scott D. Jacobsen",
+        "Scott Jacobsen"
+      ],
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://in-sightpublishing.com/wp-content/uploads/2019/02/scott-douglas-jacobsen-in-sight-publishing.jpg",
+        "caption": "Scott Douglas Jacobsen"
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "Canada"
+      }
     },
     {
       "@type": "Organization",
@@ -64,8 +79,68 @@
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
       },
       "sameAs": [
+        "https://www.youtube.com/@InSightPublishing",
+        "https://in-sightjournal.com/",
         "https://www.youtube.com/channel/UCmFRERqrfIwtI8q3O5QyQFQ"
       ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/#profile",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/",
+      "name": "Scott Douglas Jacobsen: Journalist, Author, Editor and Publisher",
+      "mainEntity": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://in-sightpublishing.com/wp-content/uploads/2019/02/scott-douglas-jacobsen-in-sight-publishing.jpg",
+        "caption": "Scott Douglas Jacobsen"
+      },
+      "relatedLink": [
+        "https://scholar.google.com/citations?user=Yt22sQUAAAAJ",
+        "https://basicincome.org/news/author/scott-jacobsen/",
+        "https://intpolicydigest.org/author/scott-douglas-jacobsen/",
+        "https://goodmenproject.com/author/scott-douglas-jacobsen/",
+        "https://thehumanist.com/contributor/scott-douglas-jacobsen/",
+        "https://humanistperspectives.org/author/scottdjacobsen/",
+        "https://newsintervention.com/author/scott/",
+        "https://rabble.ca/author/scott-douglas-jacobsen/",
+        "https://nep-humanism.ca/author/sjacobsen/",
+        "https://books.apple.com/us/author/scott-douglas-jacobsen/id1788728999",
+        "https://scottdouglasjacobsen.substack.com/",
+        "https://ubyssey.ca/authors/scott-jacobsen/",
+        "https://www.voicemagazine.org/author/scott-jacobsen/",
+        "https://www.sociomix.com/u/scottdouglasjacobsen/posts",
+        "https://in-sightpublishing.com/publications/jacobsens-bank/",
+        "https://freethinker.co.uk/author/scott-douglas-jacobsen/",
+        "https://advocacyforallegedwitches.com/author/insightpublishingonline/",
+        "https://scottdouglasjacobsen.netlify.app/press/",
+        "https://scottdouglasjacobsen.netlify.app/contact/"
+      ],
+      "mentions": [
+        {
+          "@id": "https://in-sightpublishing.com/publications/journal-overview/#periodical"
+        }
+      ]
+    },
+    {
+      "@type": "Periodical",
+      "@id": "https://in-sightpublishing.com/publications/journal-overview/#periodical",
+      "name": "In-Sight: Interviews",
+      "alternateName": "In-Sight: Independent Interview-Based Journal",
+      "url": "https://in-sightpublishing.com/publications/journal-overview/",
+      "issn": "2369-6885",
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      },
+      "editor": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "sameAs": "https://portal.issn.org/resource/ISSN/2369-6885"
     },
     {
       "@type": "WebPage",
