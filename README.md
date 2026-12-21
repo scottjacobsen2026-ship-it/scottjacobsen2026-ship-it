@@ -24,6 +24,7 @@ I publish as **Scott Douglas Jacobsen**. For older work, also search for Scott J
 - [Muck Rack journalist profile](https://muckrack.com/scott-douglas-jacobsen)
 - [OpenAlex author record A5123655668](https://openalex.org/A5123655668) · [Witness and Record](https://openalex.org/W7125572030)
 - [Scott D. Jacobsen byline in OpenAlex](https://openalex.org/A5118794153) · [Female Economist on Education and Leadership, 2014](https://doi.org/10.59236/td2014vol7iss31199)
+- [Academia.edu journal collection](https://independent.academia.edu/ScottJacobsen2) · [Goodreads author listing](https://www.goodreads.com/author/show/3316046.Scott_Jacobsen) (catalogue references under Scott Jacobsen, with attribution checked by title)
 - [Google Scholar](https://scholar.google.com/citations?user=Yt22sQUAAAAJ)
 - [X (@jacobsen35775)](https://x.com/jacobsen35775)
 - [Bluesky (@scottjacobsen.bsky.social)](https://bsky.app/profile/scottjacobsen.bsky.social)
