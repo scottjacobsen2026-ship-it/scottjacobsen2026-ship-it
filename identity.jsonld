@@ -251,10 +251,73 @@
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
       },
       "isPartOf": {
-        "@type": "Periodical",
-        "name": "Transformative Dialogues: Teaching and Learning Journal"
+        "@type": "PublicationIssue",
+        "issueNumber": "3",
+        "isPartOf": {
+          "@type": "PublicationVolume",
+          "volumeNumber": "7",
+          "isPartOf": {
+            "@type": "Periodical",
+            "name": "Transformative Dialogues: Teaching and Learning Journal",
+            "issn": "1918-0853"
+          }
+        }
       },
-      "sameAs": "https://openalex.org/W4411957104"
+      "sameAs": "https://openalex.org/W4411957104",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.59236/td2014vol7iss31199"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://in-sightpublishing.com/wp-content/uploads/2024/02/psychology-in-the-snow.pdf",
+      "url": "https://in-sightpublishing.com/wp-content/uploads/2024/02/psychology-in-the-snow.pdf",
+      "name": "Psychology in the Snow: Reflections on Mental Wellness in the North",
+      "datePublished": "2024",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Lloyd Hawkeye Robertson"
+        },
+        {
+          "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+        }
+      ],
+      "sameAs": "https://www.researchgate.net/publication/380357177_Psychology_in_the_Snow_Reflections_on_Mental_Wellness_in_the_North",
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://dc.law.utah.edu/scholarship/414/",
+      "url": "https://dc.law.utah.edu/scholarship/414/",
+      "name": "Witness and Record on Complicity and Clergy Abuse",
+      "datePublished": "2026",
+      "author": [
+        {
+          "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+        },
+        {
+          "@type": "Person",
+          "name": "Amos N. Guiora"
+        },
+        {
+          "@type": "Person",
+          "name": "Katherine Archer"
+        },
+        {
+          "@type": "Person",
+          "name": "Hermina Nedelescu"
+        },
+        {
+          "@type": "Person",
+          "name": "Melanie Sakoda"
+        }
+      ],
+      "sameAs": "https://openalex.org/W7125572030"
     }
   ]
 }
