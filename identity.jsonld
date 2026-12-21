@@ -241,6 +241,20 @@
       "mentions": {
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
       }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.59236/td2014vol7iss31199",
+      "name": "Female Economist on Education and Leadership",
+      "datePublished": "2014-11",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Transformative Dialogues: Teaching and Learning Journal"
+      },
+      "sameAs": "https://openalex.org/W4411957104"
     }
   ]
 }
