@@ -318,6 +318,55 @@
         }
       ],
       "sameAs": "https://openalex.org/W7125572030"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://in-sightpublishing.com/books/all-books/unadorned-conversations-on-antisemitism-2025-1/#book",
+      "name": "Unadorned: Conversations on Antisemitism",
+      "url": "https://in-sightpublishing.com/books/all-books/unadorned-conversations-on-antisemitism-2025-1/",
+      "datePublished": "2025-10",
+      "bookEdition": "1",
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      },
+      "editor": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "sameAs": "https://books.apple.com/ca/book/unadorned/id6754488940"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://in-sightpublishing.com/books/all-books/noesis-the-journal-of-the-mega-society-november-2014-june-2025-2025-1st-2/#book",
+      "name": "Noesis: The Journal of the Mega Society (November, 2014-June, 2025)",
+      "url": "https://in-sightpublishing.com/books/all-books/noesis-the-journal-of-the-mega-society-november-2014-june-2025-2025-1st-2/",
+      "datePublished": "2025-09",
+      "bookEdition": "1",
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      },
+      "contributor": {
+        "@type": "Role",
+        "roleName": "Compiler",
+        "contributor": {
+          "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+        }
+      },
+      "sameAs": "https://books.apple.com/ca/book/noesis-the-journal-of-the-mega-society-november/id6751863448"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://in-sightpublishing.com/books/all-books/on-the-russo-ukrainian-war-august-2024-to-august-2025-2025-1st-3/#book",
+      "name": "On the Russo-Ukrainian War: August, 2024 to August, 2025",
+      "url": "https://in-sightpublishing.com/books/all-books/on-the-russo-ukrainian-war-august-2024-to-august-2025-2025-1st-3/",
+      "datePublished": "2025-08",
+      "bookEdition": "1",
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      },
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "sameAs": "https://books.apple.com/ca/book/on-the-russo-ukrainian-war/id6751483069"
     }
   ]
 }
