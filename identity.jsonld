@@ -59,7 +59,10 @@
       ],
       "alternateName": [
         "Scott D. Jacobsen",
-        "Scott Jacobsen"
+        "Scott Jacobsen",
+        "Скотт Дуглас Джейкобсен",
+        "Скотт Джейкобсен",
+        "Скотт Дуглас Якобсен"
       ],
       "image": {
         "@type": "ImageObject",
@@ -120,13 +123,17 @@
         "https://freethinker.co.uk/author/scott-douglas-jacobsen/",
         "https://advocacyforallegedwitches.com/author/insightpublishingonline/",
         "https://scottdouglasjacobsen.netlify.app/press/",
-        "https://scottdouglasjacobsen.netlify.app/contact/"
+        "https://scottdouglasjacobsen.netlify.app/contact/",
+        "https://in-sightpublishing.com/scott-douglas-jacobsen/selected-work/",
+        "https://in-sightpublishing.com/scott-douglas-jacobsen/vybrani-materialy/",
+        "https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/"
       ],
       "mentions": [
         {
           "@id": "https://in-sightpublishing.com/publications/journal-overview/#periodical"
         }
-      ]
+      ],
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "Periodical",
@@ -367,6 +374,99 @@
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
       },
       "sameAs": "https://books.apple.com/ca/book/on-the-russo-ukrainian-war/id6751483069"
+    },
+    {
+      "@type": "WebPage",
+      "name": "National Union of Journalists of Ukraine on Jacobsen’s reporting in Lviv",
+      "url": "https://nsju.org/novini/ne-daty-lyudyam-peretvorytysya-na-klitynky-v-tablyczyah-vidomyj-kanadskyj-zhurnalist-skott-dzhejkobsen-vzyav-intervyu-v-ukrayinskoyi-kolegy/",
+      "@id": "https://nsju.org/novini/ne-daty-lyudyam-peretvorytysya-na-klitynky-v-tablyczyah-vidomyj-kanadskyj-zhurnalist-skott-dzhejkobsen-vzyav-intervyu-v-ukrayinskoyi-kolegy/",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Dnipro Journalists’ Solidarity Centre interview with Natalia Nazarova",
+      "url": "https://nsju.dp.ua/my-pratsyuyemo-u-rezhymi-garyachoyi-liniyi-interv-yu-z-koordynatorkoyu-dniprovskogo-tsentru-zhurnalistskoyi-solidarnosti-nszhu-nataleyu-nazarovoyu.html",
+      "@id": "https://nsju.dp.ua/my-pratsyuyemo-u-rezhymi-garyachoyi-liniyi-interv-yu-z-koordynatorkoyu-dniprovskogo-tsentru-zhurnalistskoyi-solidarnosti-nszhu-nataleyu-nazarovoyu.html",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Ukrinform discussion on war journalism and the Berkeley Protocol",
+      "url": "https://www.ukrinform.ua/rubric-presshall/4142507-rol-voennih-zurnalistiv-u-dokumentuvanni-voennih-zlociniv-implementacia-protokolu-berkli-v-ukraini.html",
+      "@id": "https://www.ukrinform.ua/rubric-presshall/4142507-rol-voennih-zurnalistiv-u-dokumentuvanni-voennih-zlociniv-implementacia-protokolu-berkli-v-ukraini.html",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Canadian Quantum Research Center directory",
+      "url": "https://candqrc.ca/people.php",
+      "@id": "https://candqrc.ca/people.php",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Times Asian editorial masthead",
+      "url": "https://timesasian.com/",
+      "@id": "https://timesasian.com/",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Jewish News of Ukraine on Jacobsen’s Special Correspondents interview",
+      "url": "https://jewishnews.com.ua/en/society/feldman-and-kozlenko-name-obstacles-to-exhibition-exchanges-between-ukraine-and-israel",
+      "@id": "https://jewishnews.com.ua/en/society/feldman-and-kozlenko-name-obstacles-to-exhibition-exchanges-between-ukraine-and-israel",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/selected-work/#collection",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/selected-work/",
+      "name": "Scott Douglas Jacobsen’s selected work",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/vybrani-materialy/#collection",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/vybrani-materialy/",
+      "name": "Скотт Дуглас Джейкобсен. Вибрані матеріали",
+      "inLanguage": "uk",
+      "about": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/#collection",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/",
+      "name": "Scott Douglas Jacobsen, reportages et entrevues",
+      "inLanguage": "fr",
+      "about": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      }
     }
   ]
 }
