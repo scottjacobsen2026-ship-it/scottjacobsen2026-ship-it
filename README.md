@@ -4,15 +4,26 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 [Official biography](https://in-sightpublishing.com/scott-douglas-jacobsen/) · [Professional portfolio](https://scottdouglasjacobsen.netlify.app/) · [Press kit and public CV](https://scottdouglasjacobsen.netlify.app/press/) · [Contact](https://scottdouglasjacobsen.netlify.app/contact/)
 
+[Selected work in English](https://in-sightpublishing.com/scott-douglas-jacobsen/selected-work/) · [Вибрані матеріали українською](https://in-sightpublishing.com/scott-douglas-jacobsen/vybrani-materialy/) · [Reportages et entrevues en français](https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/)
+
 ## Find my work
 
 - Search [Jacobsen’s Bank](https://in-sightpublishing.com/publications/jacobsens-bank/) by publication or browse the [book catalogue](https://in-sightpublishing.com/books/all-books/).
 - Read [interview excerpts](https://in-sightpublishing.com/interview-excerpts/) with links to the original conversations, watch [recorded interviews](https://in-sightpublishing.com/video-archive/) or explore the [photographic archive](https://in-sightpublishing.com/photographic-archive/).
 - See [In the News](https://in-sightpublishing.com/in-the-news/) for coverage of my work and interviews with me.
 
+## Selected reporting and interviews
+
+- [Three newspaper editors on keeping local journalism alive in Ukraine](https://nuju.org.ua/we-live-in-the-kill-zone-every-day-three-frontline-editors-on-keeping-local-journalism-alive-in-ukraine/) · National Union of Journalists of Ukraine
+- [Canada’s sanctions on Russia](https://intpolicydigest.org/ottawa-ratchets-up-pressure-on-russia/) · International Policy Digest
+- [Oksana Mankovska on cancer research, fear and pseudoscience](https://nep-humanism.ca/2026/05/08/cancer-pseudoscience-and-fear-a-scientific-perspective-from-dr-oksana-mankovska/) · The New Enlightenment Project
+- [Bruce Schneier and Nathan E. Sanders on artificial intelligence and democracy](https://www.schneier.com/news/archives/2025/09/rewiring-democracy-bruce-schneier-and-nathan-e-sanders-on-ai-power-and-the-future-of-governance.html) · The Good Men Project, archived by Schneier on Security
+
 ## Names and citations
 
 I publish as **Scott Douglas Jacobsen**. For older work, also search for Scott Jacobsen and Scott D. Jacobsen. When citing a work, use the name and role on the original publication.
+
+In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/novini/ne-daty-lyudyam-peretvorytysya-na-klitynky-v-tablyczyah-vidomyj-kanadskyj-zhurnalist-skott-dzhejkobsen-vzyav-intervyu-v-ukrayinskoyi-kolegy/) uses **Скотт Дуглас Джейкобсен** and **Скотт Джейкобсен**. The [Dnipro interview](https://nsju.dp.ua/my-pratsyuyemo-u-rezhymi-garyachoyi-liniyi-interv-yu-z-koordynatorkoyu-dniprovskogo-tsentru-zhurnalistskoyi-solidarnosti-nszhu-nataleyu-nazarovoyu.html) also uses **Скотт Дуглас Якобсен**.
 
 - [ORCID iD 0009-0009-2880-3300](https://orcid.org/0009-0009-2880-3300)
 - [Author, publisher and journal records (JSON-LD)](identity.jsonld)
