@@ -6,9 +6,13 @@ Select a photograph to see the full frame, its catalogue entry, five citation st
 
 [Browse the 50 records](catalogue.csv) · [Download JSON](catalogue.json) · [BibTeX](photographs.bib) · [RIS](photographs.ris) · [CSL-JSON](photographs.csl.json) · [Dublin Core](dublin-core.rdf) · [Schema.org](photographs.jsonld) · [IIIF collection](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/collection.json)
 
-## Citation files for 4,150 photographs
+## Catalogue of 4,263 photographs
 
-[Download the other 4,100 records](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogue-citations.zip) in BibTeX, RIS and CSL-JSON. To import the complete public catalogue, choose one format from that ZIP and the matching file of 50 records above. The two lists have no accessions in common. Dates refer to the catalogue. Each record links to the photograph and its specific rights statement.
+[Download the library records, citation additions and subject guides](catalogues/README.md). The complete MARCXML and Dublin Core exports each cover 4,263 accessions. The 113 newest citation records build on the earlier edition below.
+
+## Revision 289 · 4,150 photographs
+
+[Download the other 4,100 records](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogue-citations.zip) in BibTeX, RIS and CSL-JSON. To import revision 289, choose one format from that ZIP and the matching file of 50 records above. The two lists have no accessions in common. Dates refer to the catalogue. Each record links to the photograph and its specific rights statement.
 
 ## Using this edition
 
