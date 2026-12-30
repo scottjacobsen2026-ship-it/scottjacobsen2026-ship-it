@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<modsCollection xmlns="http://www.loc.gov/mods/v3">
+  <mods version="3.7">
+    <titleInfo>
+      <title>The Good Men Project: Compendium XII</title>
+    </titleInfo>
+    <name type="personal" valueURI="https://orcid.org/0009-0009-2880-3300">
+      <namePart type="family">Jacobsen</namePart>
+      <namePart type="given">Scott Douglas</namePart>
+      <role>
+        <roleTerm type="code" authority="marcrelator">aut</roleTerm>
+      </role>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <genre>Electronic books</genre>
+    <originInfo>
+      <publisher>In-Sight Publishing</publisher>
+      <dateIssued encoding="w3cdtf">2026-01</dateIssued>
+      <edition>1</edition>
+    </originInfo>
+    <physicalDescription>
+      <internetMediaType>application/epub+zip</internetMediaType>
+    </physicalDescription>
+    <identifier type="isbn">9781067350529</identifier>
+    <location>
+      <url access="object in context" displayLabel="Publisher catalogue">https://in-sightpublishing.com/books/all-books/good-men-project-compendium-xii/</url>
+    </location>
+  </mods>
+  <mods version="3.7">
+    <titleInfo>
+      <title>Noesis: The Journal of the Mega Society (November, 2014-June, 2025)</title>
+    </titleInfo>
+    <name type="personal" valueURI="https://orcid.org/0009-0009-2880-3300">
+      <namePart type="family">Jacobsen</namePart>
+      <namePart type="given">Scott Douglas</namePart>
+      <role>
+        <roleTerm type="code" authority="marcrelator">com</roleTerm>
+      </role>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <genre>Electronic books</genre>
+    <originInfo>
+      <publisher>In-Sight Publishing</publisher>
+      <dateIssued encoding="w3cdtf">2025-09</dateIssued>
+      <edition>1</edition>
+    </originInfo>
+    <physicalDescription>
+      <internetMediaType>application/epub+zip</internetMediaType>
+    </physicalDescription>
+    <identifier type="isbn">9781069234384</identifier>
+    <location>
+      <url access="object in context" displayLabel="Publisher catalogue">https://in-sightpublishing.com/books/all-books/noesis-the-journal-of-the-mega-society-november-2014-june-2025-2025-1st-2/</url>
+      <url displayLabel="Apple Books">https://books.apple.com/ca/book/noesis-the-journal-of-the-mega-society-november/id6751863448</url>
+    </location>
+  </mods>
+  <mods version="3.7">
+    <titleInfo>
+      <title>On the Russo-Ukrainian War: August, 2024 to August, 2025</title>
+    </titleInfo>
+    <name type="personal" valueURI="https://orcid.org/0009-0009-2880-3300">
+      <namePart type="family">Jacobsen</namePart>
+      <namePart type="given">Scott Douglas</namePart>
+      <role>
+        <roleTerm type="code" authority="marcrelator">aut</roleTerm>
+      </role>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <genre>Electronic books</genre>
+    <originInfo>
+      <publisher>In-Sight Publishing</publisher>
+      <dateIssued encoding="w3cdtf">2025-08</dateIssued>
+      <edition>1</edition>
+    </originInfo>
+    <physicalDescription>
+      <internetMediaType>application/epub+zip</internetMediaType>
+    </physicalDescription>
+    <identifier type="isbn">9781069234377</identifier>
+    <location>
+      <url access="object in context" displayLabel="Publisher catalogue">https://in-sightpublishing.com/books/all-books/on-the-russo-ukrainian-war-august-2024-to-august-2025-2025-1st-3/</url>
+      <url displayLabel="Apple Books">https://books.apple.com/ca/book/on-the-russo-ukrainian-war/id6751483069</url>
+    </location>
+  </mods>
+  <mods version="3.7">
+    <titleInfo>
+      <title>Wile Away Hogwash: A Short Play</title>
+    </titleInfo>
+    <name type="personal" valueURI="https://orcid.org/0009-0009-2880-3300">
+      <namePart type="family">Jacobsen</namePart>
+      <namePart type="given">Scott Douglas</namePart>
+      <role>
+        <roleTerm type="code" authority="marcrelator">aut</roleTerm>
+      </role>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <genre>Electronic books</genre>
+    <originInfo>
+      <publisher>In-Sight Publishing</publisher>
+      <dateIssued encoding="w3cdtf">2025-08</dateIssued>
+      <edition>1</edition>
+    </originInfo>
+    <physicalDescription>
+      <internetMediaType>application/epub+zip</internetMediaType>
+    </physicalDescription>
+    <identifier type="isbn">9781069234353</identifier>
+    <location>
+      <url access="object in context" displayLabel="Publisher catalogue">https://in-sightpublishing.com/books/all-books/wile-away-hogwash-a-short-play-2025-1st-8/</url>
+      <url displayLabel="Apple Books">https://books.apple.com/ca/book/wile-away-hogwash/id6751061028</url>
+    </location>
+  </mods>
+  <mods version="3.7">
+    <titleInfo>
+      <title>On the Russo-Ukrainian War: August, 2023 to July, 2024</title>
+    </titleInfo>
+    <name type="personal" valueURI="https://orcid.org/0009-0009-2880-3300">
+      <namePart type="family">Jacobsen</namePart>
+      <namePart type="given">Scott Douglas</namePart>
+      <role>
+        <roleTerm type="code" authority="marcrelator">aut</roleTerm>
+      </role>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <genre>Electronic books</genre>
+    <originInfo>
+      <publisher>In-Sight Publishing</publisher>
+      <dateIssued encoding="w3cdtf">2024-12-18</dateIssued>
+      <edition>2</edition>
+    </originInfo>
+    <physicalDescription>
+      <internetMediaType>application/epub+zip</internetMediaType>
+    </physicalDescription>
+    <identifier type="isbn">9781069234308</identifier>
+    <location>
+      <url access="object in context" displayLabel="Publisher catalogue">https://in-sightpublishing.com/books/all-books/on-the-russo-ukrainian-war-august-2023-to-july-2024-2024-2nd-1/</url>
+      <url displayLabel="Apple Books">https://books.apple.com/us/book/on-the-russo-ukrainian-war/id6739609872</url>
+    </location>
+  </mods>
+</modsCollection>
