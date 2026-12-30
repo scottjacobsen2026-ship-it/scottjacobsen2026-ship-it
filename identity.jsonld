@@ -174,7 +174,10 @@
         "https://in-sightpublishing.com/scott-douglas-jacobsen/selected-work/",
         "https://in-sightpublishing.com/scott-douglas-jacobsen/vybrani-materialy/",
         "https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/",
-        "https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/"
+        "https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/",
+        "https://open.spotify.com/show/0viUjjS1RtMWst6y8KADYj",
+        "https://www.listeningcommons.com/episodes",
+        "https://uasl.co/tag/scott-douglas-jacobsen/"
       ],
       "mentions": [
         {
@@ -615,6 +618,130 @@
       "name": "Scott Douglas Jacobsen Live from Ukraine, Humanist Association of Toronto",
       "mentions": {
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://open.spotify.com/show/0viUjjS1RtMWst6y8KADYj",
+      "url": "https://open.spotify.com/show/0viUjjS1RtMWst6y8KADYj",
+      "name": "People and Stuff",
+      "contributor": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "@id": "https://in-sightpublishing.com/video-archive/isp-av-2026-000782-record/",
+      "url": "https://in-sightpublishing.com/video-archive/isp-av-2026-000782-record/",
+      "name": "Remus Cernea on the Russo-Ukrainian War with US President Trump",
+      "datePublished": "2025-01-22",
+      "duration": "PT9M17S",
+      "episodeNumber": 6,
+      "partOfSeries": {
+        "@id": "https://open.spotify.com/show/0viUjjS1RtMWst6y8KADYj"
+      },
+      "contributor": [
+        {
+          "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+        },
+        {
+          "@type": "Person",
+          "name": "Remus Cernea"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.listeningcommons.com/episodes",
+      "url": "https://www.listeningcommons.com/episodes",
+      "name": "The Listening Commons episode archive",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://uasl.co/tag/scott-douglas-jacobsen/",
+      "url": "https://uasl.co/tag/scott-douglas-jacobsen/",
+      "name": "Scott Douglas Jacobsen interviews at Ukrainian American Strategic Lobbying",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://speccor.org.ua/forensic-documentation-of-war-damaged-ukrainian-heritage-architects-photographers-and-evidence/",
+      "url": "https://speccor.org.ua/forensic-documentation-of-war-damaged-ukrainian-heritage-architects-photographers-and-evidence/",
+      "name": "Forensic Documentation of War-Damaged Ukrainian Heritage: Architects, Photographers, and Evidence",
+      "datePublished": "2026-11-25",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Special Correspondents"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://centreforinquiry.ca/new-brunswick-mystery-brain-illness-investigation-finds-no-evidence-of-a-new-disease/",
+      "url": "https://centreforinquiry.ca/new-brunswick-mystery-brain-illness-investigation-finds-no-evidence-of-a-new-disease/",
+      "name": "New Brunswick Mystery Brain Illness Investigation Finds No Evidence of a New Disease",
+      "datePublished": "2026-03-28",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Centre for Inquiry Canada"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ubyssey.ca/news/spider-telescope-universe-expansion-823/",
+      "url": "https://ubyssey.ca/news/spider-telescope-universe-expansion-823/",
+      "name": "Researchers launch SPIDER telescope to study universe expansion",
+      "datePublished": "2015-01-07",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Ubyssey"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.thewashingtonoutsidercenter.org/the-washington-outsider-center-for-information-warfare-weekly-roundup-nvidia-espionage-allegations-and-global-intelligence-threats/",
+      "url": "https://www.thewashingtonoutsidercenter.org/the-washington-outsider-center-for-information-warfare-weekly-roundup-nvidia-espionage-allegations-and-global-intelligence-threats/",
+      "name": "The Washington Outsider Center for Information Warfare Weekly Roundup: Nvidia Espionage Allegations and Global Intelligence Threats",
+      "datePublished": "2026-11-18",
+      "author": [
+        {
+          "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+        },
+        {
+          "@type": "Person",
+          "name": "Irina Tsukerman"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Washington Outsider Center for Information Warfare"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://dlh.org.ua/2026/05/27/the-architecture-of-justice-in-ukraine-from-documenting-international-crimes-to-accountability/",
+      "url": "https://dlh.org.ua/2026/05/27/the-architecture-of-justice-in-ukraine-from-documenting-international-crimes-to-accountability/",
+      "name": "The Architecture of Justice in Ukraine: From Documenting International Crimes to Accountability",
+      "datePublished": "2026-05-27",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Diplomatic Legal Hub"
       }
     }
   ]
