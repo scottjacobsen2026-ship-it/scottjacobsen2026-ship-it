@@ -1,6 +1,6 @@
 # Scott Douglas Jacobsen
 
-I’m an independent Canadian journalist, author, editor and publisher. I founded [In-Sight Publishing](https://in-sightpublishing.com/) and serve as editor-in-chief of [In-Sight: Interviews](https://in-sightpublishing.com/publications/journal-overview/) (ISSN 2369-6885). I report on Ukraine, human rights and international affairs. My long-form interviews explore science, philosophy, secularism and culture.
+I’m an independent Canadian journalist, author, editor and publisher. I founded [In-Sight Publishing](https://in-sightpublishing.com/) and serve as editor-in-chief of [In-Sight: Interviews](https://in-sightpublishing.com/publications/journal-overview/) (ISSN 2369-6885). I report on Ukraine, human rights and international affairs. I also [photograph people I interview](https://nsju.dp.ua/mariya-butyrina-vijna-stala-golovnoyu-temoyu-ukrayinskoyi-zhurnalistyky.html) and [moderate panels on wartime journalism](https://www.ukrinform.ua/rubric-presshall/4142507-rol-voennih-zurnalistiv-u-dokumentuvanni-voennih-zlociniv-implementacia-protokolu-berkli-v-ukraini.html). My long-form interviews explore science, philosophy, secularism and culture.
 
 [Official biography](https://in-sightpublishing.com/scott-douglas-jacobsen/) · [Professional portfolio](https://scottdouglasjacobsen.netlify.app/) · [Press kit and public CV](https://scottdouglasjacobsen.netlify.app/press/) · [Contact](https://scottdouglasjacobsen.netlify.app/contact/)
 
@@ -37,9 +37,13 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 ## Names and citations
 
+[Look up a published name and its source](bylines.csv) · [Citation guide](https://in-sightpublishing.com/scott-douglas-jacobsen/#citation)
+
 I publish as **Scott Douglas Jacobsen**. For older work, also search for Scott Jacobsen and Scott D. Jacobsen. When citing a work, use the name and role on the original publication.
 
 In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/novini/ne-daty-lyudyam-peretvorytysya-na-klitynky-v-tablyczyah-vidomyj-kanadskyj-zhurnalist-skott-dzhejkobsen-vzyav-intervyu-v-ukrayinskoyi-kolegy/) uses **Скотт Дуглас Джейкобсен** and **Скотт Джейкобсен**. The [Dnipro interview](https://nsju.dp.ua/my-pratsyuyemo-u-rezhymi-garyachoyi-liniyi-interv-yu-z-koordynatorkoyu-dniprovskogo-tsentru-zhurnalistskoyi-solidarnosti-nszhu-nataleyu-nazarovoyu.html) also uses **Скотт Дуглас Якобсен**. [Diplomatic Legal Hub](https://dlh.org.ua/2026/11/16/skott-yakobsen-predstavyv-programu-zastosuvannya-metodiv-interv-yuvannya-dlya-dokumentuvannya-rosijskoyi-agresiyi/) uses **Скотт Якобсен** in its report on interviewing witnesses in Ukraine.
+
+Humanists International credits me as **[斯科特·道格拉斯·雅各布森](https://humanists.international/zh-CN/%E6%96%B0%E9%97%BB/%E6%8E%A2%E7%B4%A2%E6%9C%AC%E5%9C%9F%E8%BA%AB%E4%BB%BD%E8%AE%A4%E5%90%8C-%E6%97%A0%E7%A5%9E%E8%AE%BA-%E4%BA%BA%E6%96%87%E4%B8%BB%E4%B9%89/)** in Chinese. Its [Arabic edition](https://humanists.international/ar/blog/conflict-policy-and-humanists-international-case-study-sdj/) uses **سكوت دوجلاس جاكوبسن** in the byline and **سكوت دوغلاس جاكوبسن** in the biography.
 
 - [ORCID iD 0009-0009-2880-3300](https://orcid.org/0009-0009-2880-3300)
 - [Author, publisher and journal records (JSON-LD)](identity.jsonld)
@@ -51,7 +55,7 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 - [Muck Rack journalist profile](https://muckrack.com/scott-douglas-jacobsen)
 - [OpenAlex author record A5123655668](https://openalex.org/A5123655668) · [Witness and Record](https://openalex.org/W7125572030)
 - [Scott D. Jacobsen byline in OpenAlex](https://openalex.org/A5118794153) · [Female Economist on Education and Leadership, 2014](https://doi.org/10.59236/td2014vol7iss31199)
-- [Academia.edu journal collection](https://independent.academia.edu/ScottJacobsen2) · [Goodreads author listing](https://www.goodreads.com/author/show/3316046.Scott_Jacobsen) (catalogue references under Scott Jacobsen, with attribution checked by title)
+- [Academia.edu journal collection](https://independent.academia.edu/ScottJacobsen2) · [Goodreads edition of my interviews with Rick Rosner](https://www.goodreads.com/book/show/35801957-the-rick-g-rosner-parts-i-ii-iii-casual)
 - [Google Scholar](https://scholar.google.com/citations?user=Yt22sQUAAAAJ)
 - [X (@jacobsen35775)](https://x.com/jacobsen35775)
 - [Bluesky (@scottjacobsen.bsky.social)](https://bsky.app/profile/scottjacobsen.bsky.social)
@@ -81,6 +85,7 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 
 ## Institutional references
 
+- [PEN Ukraine’s account of a literary volunteer visit to the Dnipro region](https://pen.org.ua/vidbulasya-45-ta-literaturno-volonterska-poyizdka-ukrayinskoho-pen-na-dniprovscshynu) · Listed as Скотт Джейкобсен, PEN Canada
 - [Canadian Quantum Research Center staff directory](https://candqrc.ca/people.php) · Administrative Director, listed as Scott D. Jacobsen
 - [Times Asian masthead](https://timesasian.com/) · Editor for Canada and Ukraine, listed as Scott Jacobsen
 - [Humanists International annual report, page 14](https://humanists.international/wp-content/uploads/2020/09/3261-annualreport-aw-web.pdf#page=14) · Election as Secretary-General of Young Humanists International in 2019
