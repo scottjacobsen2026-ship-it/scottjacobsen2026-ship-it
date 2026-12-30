@@ -10,7 +10,7 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 - Search [Jacobsen’s Bank](https://in-sightpublishing.com/publications/jacobsens-bank/) by publication or browse the [book catalogue](https://in-sightpublishing.com/books/all-books/).
 - Read [interview excerpts](https://in-sightpublishing.com/interview-excerpts/) with links to the original conversations, watch [recorded interviews](https://in-sightpublishing.com/video-archive/) or explore the [photographic archive](https://in-sightpublishing.com/photographic-archive/).
-- See [In the News](https://in-sightpublishing.com/in-the-news/) for coverage of my work and interviews with me.
+- See [In the News](https://in-sightpublishing.com/in-the-news/) for coverage of my work. The [guest interviews and public talks](https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/) page includes recordings, transcripts and a listening guide to my conversation on *Humanism Now*.
 
 ## Selected reporting and interviews
 
