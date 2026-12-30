@@ -46,7 +46,8 @@
         "https://thehumanist.com/contributor/scott-douglas-jacobsen/",
         "https://rabble.ca/author/scott-douglas-jacobsen/",
         "https://nep-humanism.ca/author/sjacobsen/",
-        "https://humanistperspectives.org/author/scottdjacobsen/"
+        "https://humanistperspectives.org/author/scottdjacobsen/",
+        "https://humanisten.se/author/scottdouglasjacobsen/"
       ],
       "worksFor": {
         "@id": "https://in-sightpublishing.com/#organization"
@@ -103,7 +104,10 @@
         "Скотт Якобсен",
         "سكوت دوجلاس جاكوبسن",
         "سكوت دوغلاس جاكوبسن",
-        "斯科特·道格拉斯·雅各布森"
+        "斯科特·道格拉斯·雅各布森",
+        "اسکات داگلاس یاکوبسن",
+        "اسکات داگلاس جاکوبسن",
+        "اسکات جاکوبسن"
       ],
       "image": {
         "@type": "ImageObject",
@@ -825,10 +829,367 @@
       "@type": "CollectionPage",
       "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/",
       "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/",
-      "name": "Scott Douglas Jacobsen’s interviews and essays in nine languages",
+      "name": "Scott Douglas Jacobsen’s interviews and essays in 14 languages",
       "inLanguage": "en",
       "mentions": {
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/#editions",
+        "numberOfItems": 35,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/humanism-malawi-wonderful-mkhutche-secular-progress-interview/",
+              "inLanguage": "es",
+              "name": "Humanismo y cambios sociales en Malawi"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/humanism-as-resistance-aj-global-south-solidarity/",
+              "inLanguage": "es",
+              "name": "La juventud y el Congreso Humanista Mundial"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/exploring-memetic-self-identity-culture-self-mapping/",
+              "inLanguage": "es",
+              "name": "La cultura y la construcción de la identidad"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/ronald-a-lindsay-on-necessities-of-secularism/",
+              "inLanguage": "es",
+              "name": "Las razones para defender el laicismo"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://elprensero.com/irina-tsukerman-sobre-la-fe-la-politica-exterior-y-la-libertad-de-expresion/",
+              "inLanguage": "es",
+              "name": "Fe, política exterior y libertad de expresión"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/authoritarianism-humanism-secular-resistance-peru/",
+              "inLanguage": "es",
+              "name": "Autoritarismo y resistencia secular en el Perú"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/conflict-policy-and-humanists-international-case-study-sdj/",
+              "inLanguage": "es",
+              "name": "Cómo responden las organizaciones humanistas a los conflictos"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/navigating-indigenous-identity-atheism-humanism/",
+              "inLanguage": "es",
+              "name": "La identidad indígena y el humanismo ateo"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/es/blog/humanismo-asociado-humanitarismo-distinto-sdj/",
+              "inLanguage": "es",
+              "name": "Humanismo y acción humanitaria"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://in-sightpublishing.com/2023/12/31/los-progresistas-tratan-a-la-masculinidad-como-si-se-tratase-de-un-problema-una-entrevista-a-helen-pluckrose/",
+              "inLanguage": "es",
+              "name": "El debate sobre la masculinidad (entrevista de 2017)"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://unla.org.ua/2026/10/vladyslav-grytsenyuk-pro-novyj-zakon-ukrayiny-pro-lobiyuvannya-prozorist-osvitu-ta-profesijni-standarty/",
+              "inLanguage": "uk",
+              "name": "Новий закон про лобіювання в Україні"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://www.aup.com.ua/news/yak-zhurnalistika-vizhivaie-u-viyni-ukrai/",
+              "inLanguage": "uk",
+              "name": "Як журналістика виживає у війні"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://louis-dube.ca/articles/qs098p26.html",
+              "inLanguage": "fr",
+              "name": "Entrevue du sceptique Louis Dubé"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://www.revenudebase.info/actualites/at-kearney-vie-meilleures-choses-gratuites/",
+              "inLanguage": "fr",
+              "name": "Dans la vie, les meilleures choses sont-elles gratuites ?"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/de/blog/humanism-as-resistance-aj-global-south-solidarity/",
+              "inLanguage": "de",
+              "name": "Jugend und der Welthumanistenkongress"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanismus.at/dr-leo-igwes-reise-zur-befreiung-von-mubarak-bala/",
+              "inLanguage": "de",
+              "name": "Leo Igwe über die Freilassung von Mubarak Bala"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://www.hrvatski-fokus.hr/2024/12/63239/",
+              "inLanguage": "hr",
+              "name": "Odgovornost pravoslavnog svećenstva"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://www.hrvatski-fokus.hr/2024/07/59934/",
+              "inLanguage": "hr",
+              "name": "Ekumenski katoličko-pravoslavni diskurs"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://www.psr.org.pl/o-gouldzie-racjonalizmie-i-swieckosci/",
+              "inLanguage": "pl",
+              "name": "Glenn Gould, racjonalizm i świeckość"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://www.sigmasociety.net/article/entrevista-scott",
+              "inLanguage": "pt",
+              "name": "Como se constrói um teste de inteligência?"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/pt/blog/humanism-associated-distinct-humanitarianism-sdj/",
+              "inLanguage": "pt",
+              "name": "Humanismo e ação humanitária"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://www.sigmasociety.net/entrevista-jacobsen",
+              "inLanguage": "pt",
+              "name": "Infância, família e formação de Hindemburg Melão Jr."
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/it/blog/navigare-l%27identit%C3%A0-indigena-ateismo-umanesimo/",
+              "inLanguage": "it",
+              "name": "Identità indigena e umanesimo"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/it/blog/l%27umanesimo-associato-distinto-umanitarismo-sdj/",
+              "inLanguage": "it",
+              "name": "Umanesimo e azione umanitaria"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/nl/blog/navigating-indigenous-identity-atheism-humanism/",
+              "inLanguage": "nl",
+              "name": "Inheemse identiteit en humanisme"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/ru/%D0%91%D0%BB%D0%BE%D0%B3/%D0%B8%D0%B7%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B5%D0%BC%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9-%D1%81%D0%B0%D0%BC%D0%BE%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B-%D1%81%D0%B0%D0%BC%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/",
+              "inLanguage": "ru",
+              "name": "Культура и самоидентификация"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/ru/%D0%91%D0%BB%D0%BE%D0%B3/%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%BC-%D0%B3%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC-%D1%81%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B5-%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D1%83/",
+              "inLanguage": "ru",
+              "name": "Авторитаризм и светское сопротивление в Перу"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/ru/%D0%91%D0%BB%D0%BE%D0%B3/%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0-%D0%BA%D0%BE%D0%BD%D1%84%D0%BB%D0%B8%D0%BA%D1%82%D0%B0-%D0%B8-%D0%B3%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D1%81%D1%82%D1%8B-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5-%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%BB%D1%83%D1%87%D0%B0%D1%8F-sdj/",
+              "inLanguage": "ru",
+              "name": "Как Humanists International реагирует на конфликты"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 29,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/ru/%D0%91%D0%BB%D0%BE%D0%B3/%D0%B3%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD-%D1%81-%D0%BE%D1%81%D0%BE%D0%B1%D1%8B%D0%BC-%D0%B3%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D0%BE%D0%BC-sdj/",
+              "inLanguage": "ru",
+              "name": "Гуманизм и гуманитарная деятельность"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 30,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/tr/blog/navigating-indigenous-identity-atheism-humanism/",
+              "inLanguage": "tr",
+              "name": "Yerli kimliği ve hümanizm"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/ar/blog/humanism-malawi-wonderful-mkhutche-secular-progress-interview/",
+              "inLanguage": "ar",
+              "name": "الحركة الإنسانية في ملاوي"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 32,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/fa/%D9%88%D8%A8%D9%84%D8%A7%DA%AF/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%E2%80%8C%DA%AF%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87-%D8%A7%D9%88%DA%AF%D8%A7%D9%86%D8%AF%D8%A7%D8%8C-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%A8%D8%A7-%D8%A7%D9%86%D8%AC%DB%8C%D9%86%D8%B1%D9%84-%D8%A8%DB%8C-%D8%AC%D8%A7%D9%86%D8%B3%D9%88%D9%86/",
+              "inLanguage": "fa",
+              "name": "آموزش و انسان‌گرایی در اوگاندا"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 33,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/fa/%D9%88%D8%A8%D9%84%D8%A7%DA%AF/%D8%A7%D9%86%D8%B3%D8%A7%D9%86%E2%80%8C%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A8%D9%87-%D9%85%D8%AB%D8%A7%D8%A8%D9%87-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D9%88-%D9%87%D9%85%D8%A8%D8%B3%D8%AA%DA%AF%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AC%D9%86%D9%88%D8%A8/",
+              "inLanguage": "fa",
+              "name": "جوانان و کنگره جهانی انسان‌گرایی"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 34,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/fa/%D9%88%D8%A8%D9%84%D8%A7%DA%AF/%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D8%AA%D8%B6%D8%A7%D8%AF-%D9%88-%D8%A7%D9%88%D9%85%D8%A7%D9%86%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-%D9%85%D9%88%D8%B1%D8%AF%DB%8C-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-sdj/",
+              "inLanguage": "fa",
+              "name": "سیاست تعارض و انسان‌گرایان بین‌المللی"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 35,
+            "item": {
+              "@type": "WebPage",
+              "url": "https://humanists.international/zh-CN/blog/navigating-indigenous-identity-atheism-humanism/",
+              "inLanguage": "zh-CN",
+              "name": "原住民身份与人文主义"
+            }
+          }
+        ]
       }
     },
     {
@@ -895,6 +1256,76 @@
           "encodingFormat": "application/x-bibtex"
         }
       ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rdo.in.ua/sites/default/files/pdf/digest149_eng.pdf#page=16",
+      "url": "https://rdo.in.ua/sites/default/files/pdf/digest149_eng.pdf#page=16",
+      "name": "Ukraine Recovery Digest 149, page 16, interview with Lesia Ogryzko",
+      "inLanguage": "en",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rdo.in.ua/sites/default/files/pdf/digest149_ukr.pdf#page=16",
+      "url": "https://rdo.in.ua/sites/default/files/pdf/digest149_ukr.pdf#page=16",
+      "name": "Ukraine Recovery Digest 149, Ukrainian edition, page 16",
+      "inLanguage": "uk",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://humanists.international/fa/%D9%88%D8%A8%D9%84%D8%A7%DA%AF/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%E2%80%8C%DA%AF%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87-%D8%A7%D9%88%DA%AF%D8%A7%D9%86%D8%AF%D8%A7%D8%8C-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%A8%D8%A7-%D8%A7%D9%86%D8%AC%DB%8C%D9%86%D8%B1%D9%84-%D8%A8%DB%8C-%D8%AC%D8%A7%D9%86%D8%B3%D9%88%D9%86/",
+      "url": "https://humanists.international/fa/%D9%88%D8%A8%D9%84%D8%A7%DA%AF/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%E2%80%8C%DA%AF%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87-%D8%A7%D9%88%DA%AF%D8%A7%D9%86%D8%AF%D8%A7%D8%8C-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%A8%D8%A7-%D8%A7%D9%86%D8%AC%DB%8C%D9%86%D8%B1%D9%84-%D8%A8%DB%8C-%D8%AC%D8%A7%D9%86%D8%B3%D9%88%D9%86/",
+      "name": "Humanists International, interview about education in Uganda, Persian edition",
+      "inLanguage": "fa",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hapihumanist.org/tag/scott-douglas-jacobsen/",
+      "url": "https://hapihumanist.org/tag/scott-douglas-jacobsen/",
+      "name": "Humanist Alliance Philippines, International, articles by Scott Douglas Jacobsen",
+      "inLanguage": "en",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rationalist.com.au/the-canadian-atheist-interviews-dr-meredith-doig/",
+      "url": "https://rationalist.com.au/the-canadian-atheist-interviews-dr-meredith-doig/",
+      "name": "Rationalist Society of Australia, interview with Meredith Doig",
+      "inLanguage": "en",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zmina.ua/en/media-en/inside-the-legal-battle-over-ukraines-stolen-children/",
+      "url": "https://zmina.ua/en/media-en/inside-the-legal-battle-over-ukraines-stolen-children/",
+      "name": "ZMINA Human Rights Center, interview about Ukrainian children",
+      "inLanguage": "en",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zmina.ua/en/media-en/how-war-crimes-are-documented-in-ukraine/",
+      "url": "https://zmina.ua/en/media-en/how-war-crimes-are-documented-in-ukraine/",
+      "name": "ZMINA Human Rights Center, interview on documenting war crimes",
+      "inLanguage": "en",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
     }
   ]
 }
