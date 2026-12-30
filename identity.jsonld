@@ -45,6 +45,15 @@
       "subjectOf": [
         {
           "@id": "https://www.humanism.now/15-scott-jacobsen-on-the-importance-of-journalism-plus-navigating-global-conflicts-with-humanistic/"
+        },
+        {
+          "@id": "https://nsju.org/novini/ukrayinski-zhurnalisty-perezhyvayut-marafon-emoczijnoyi-tragediyi-v-upovilnenij-zjomczi-tak-kanadskyj-zhurnalist-skott-duglas-dzhejkobsen-harakteryzuye-robotu-svoyih-koleg/"
+        },
+        {
+          "@id": "https://www.cajintl.org/caj-int-l-mag/my-original-motivation-was-a-love-of-conversation-and-interviewing-jacobson"
+        },
+        {
+          "@id": "https://www.humanisttoronto.ca/events-1/glnz3"
         }
       ],
       "knowsAbout": [
@@ -164,14 +173,15 @@
         "https://scottdouglasjacobsen.netlify.app/contact/",
         "https://in-sightpublishing.com/scott-douglas-jacobsen/selected-work/",
         "https://in-sightpublishing.com/scott-douglas-jacobsen/vybrani-materialy/",
-        "https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/"
+        "https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/",
+        "https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/"
       ],
       "mentions": [
         {
           "@id": "https://in-sightpublishing.com/publications/journal-overview/#periodical"
         }
       ],
-      "dateModified": "2026-12-30T05:49:22Z"
+      "dateModified": "2026-12-30T06:17:02Z"
     },
     {
       "@type": "Periodical",
@@ -564,6 +574,46 @@
       "name": "ICJ Journalism Review on journalist safety and press freedom",
       "datePublished": "2026-11-05",
       "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/#collection",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/",
+      "name": "Interviews with Scott Douglas Jacobsen",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "publisher": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nsju.org/novini/ukrayinski-zhurnalisty-perezhyvayut-marafon-emoczijnoyi-tragediyi-v-upovilnenij-zjomczi-tak-kanadskyj-zhurnalist-skott-duglas-dzhejkobsen-harakteryzuye-robotu-svoyih-koleg/",
+      "url": "https://nsju.org/novini/ukrayinski-zhurnalisty-perezhyvayut-marafon-emoczijnoyi-tragediyi-v-upovilnenij-zjomczi-tak-kanadskyj-zhurnalist-skott-duglas-dzhejkobsen-harakteryzuye-robotu-svoyih-koleg/",
+      "name": "National Union of Journalists of Ukraine profile from Kharkiv",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.cajintl.org/caj-int-l-mag/my-original-motivation-was-a-love-of-conversation-and-interviewing-jacobson",
+      "url": "https://www.cajintl.org/caj-int-l-mag/my-original-motivation-was-a-love-of-conversation-and-interviewing-jacobson",
+      "name": "CAJ International Magazine interview with Scott Douglas Jacobsen",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.humanisttoronto.ca/events-1/glnz3",
+      "url": "https://www.humanisttoronto.ca/events-1/glnz3",
+      "name": "Scott Douglas Jacobsen Live from Ukraine, Humanist Association of Toronto",
+      "mentions": {
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
       }
     }
