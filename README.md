@@ -14,6 +14,8 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 ## Selected reporting and interviews
 
+- [Yuliia Fediv on Filipino seafarers and the risks of sailing to Ukrainian ports](https://intpolicydigest.org/the-filipino-seafarers-caught-in-russias-war-on-ukraine/) · International Policy Digest
+- [Saša Dobrijević on press freedom and journalist safety](https://www.icjournalists.com/icj-journalism-review-journalist-safety-and-press-freedom/) · ICJ Journalism Review
 - [Three newspaper editors on keeping local journalism alive in Ukraine](https://nuju.org.ua/we-live-in-the-kill-zone-every-day-three-frontline-editors-on-keeping-local-journalism-alive-in-ukraine/) · National Union of Journalists of Ukraine
 - [Canada’s sanctions on Russia](https://intpolicydigest.org/ottawa-ratchets-up-pressure-on-russia/) · International Policy Digest
 - [Oksana Mankovska on cancer research, fear and pseudoscience](https://nep-humanism.ca/2026/05/08/cancer-pseudoscience-and-fear-a-scientific-perspective-from-dr-oksana-mankovska/) · The New Enlightenment Project
@@ -63,6 +65,10 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 
 ## Institutional references
 
+- [Canadian Quantum Research Center staff directory](https://candqrc.ca/people.php) · Administrative Director, listed as Scott D. Jacobsen
+- [Times Asian masthead](https://timesasian.com/) · Editor for Canada and Ukraine, listed as Scott Jacobsen
+- [Humanists International annual report, page 14](https://humanists.international/wp-content/uploads/2020/09/3261-annualreport-aw-web.pdf#page=14) · Election as Secretary-General of Young Humanists International in 2019
+- [Humanist Canada essay contest](https://www.humanistcanada.ca/nationwide-essay-contest-to-sharpen-thinking-skills/) · Board member and committee chair in 2020
 - [UC Irvine Ethics Center: Tobis Fellows listing](https://www.ethicscenter.uci.edu/people/tobisfellows.php)
 - [Diplomatic Legal Hub: team announcement](https://dlh.org.ua/2026/04/16/scott-douglas-jacobsen-joins-diplomatic-legal-hub/)
 - [National Union of Journalists of Ukraine: interviews with Ukrainian editors](https://nuju.org.ua/we-live-in-the-kill-zone-every-day-three-frontline-editors-on-keeping-local-journalism-alive-in-ukraine/)
@@ -81,4 +87,4 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 - [Unsplash: photography profile](https://unsplash.com/@scottdouglasjacobsen)
 - [YouTube: In-Sight Publishing channel](https://www.youtube.com/channel/UCmFRERqrfIwtI8q3O5QyQFQ)
 - [Humanism Now: guest interview on journalism](https://www.humanism.now/15-scott-jacobsen-on-the-importance-of-journalism-plus-navigating-global-conflicts-with-humanistic/)
-- [The Listening Commons: collaborator announcement of creator and host](https://dranindasidhana.substack.com/p/the-listening-commons-because-being)
+- [The Listening Commons: founders and editorial team](https://www.listeningcommons.com/about) · [Collaborator announcement](https://dranindasidhana.substack.com/p/the-listening-commons-because-being)
