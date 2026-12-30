@@ -17,12 +17,15 @@
       },
       "jobTitle": [
         "Journalist",
-        "Author",
         "Interviewer",
+        "Author",
         "Editor",
-        "Publisher"
+        "Publisher",
+        "Photographer",
+        "Panel moderator",
+        "Human rights reporter"
       ],
-      "description": "Scott Douglas Jacobsen is an independent Canadian journalist, author, editor and publisher. He founded In-Sight Publishing and is editor-in-chief of In-Sight: Interviews. He reports on Ukraine, human rights and international affairs.",
+      "description": "Scott Douglas Jacobsen is a Canadian journalist, interviewer and photographer who reports on human rights and the war in Ukraine. He founded In-Sight Publishing, edits In-Sight: Interviews and moderates discussions on journalism and international law.",
       "sameAs": [
         "https://scottdouglasjacobsen.netlify.app/",
         "https://openalex.org/A5123655668",
@@ -38,7 +41,12 @@
         "https://vocal.media/authors/scott-douglas-jacobsen",
         "https://substack.com/@scottdouglasjacobsen",
         "https://unsplash.com/@scottdouglasjacobsen",
-        "https://in-sightpublishing.com/author/insightpublishingonline/#person"
+        "https://in-sightpublishing.com/author/insightpublishingonline/#person",
+        "https://intpolicydigest.org/author/scott-douglas-jacobsen/",
+        "https://thehumanist.com/contributor/scott-douglas-jacobsen/",
+        "https://rabble.ca/author/scott-douglas-jacobsen/",
+        "https://nep-humanism.ca/author/sjacobsen/",
+        "https://humanistperspectives.org/author/scottdjacobsen/"
       ],
       "worksFor": {
         "@id": "https://in-sightpublishing.com/#organization"
@@ -58,6 +66,21 @@
         },
         {
           "@id": "https://dlh.org.ua/2026/11/16/skott-yakobsen-predstavyv-programu-zastosuvannya-metodiv-interv-yuvannya-dlya-dokumentuvannya-rosijskoyi-agresiyi/"
+        },
+        {
+          "@id": "https://www.ukrinform.ua/rubric-presshall/4142507-rol-voennih-zurnalistiv-u-dokumentuvanni-voennih-zlociniv-implementacia-protokolu-berkli-v-ukraini.html"
+        },
+        {
+          "@id": "https://nsju.dp.ua/mariya-butyrina-vijna-stala-golovnoyu-temoyu-ukrayinskoyi-zhurnalistyky.html"
+        },
+        {
+          "@id": "https://humanists.international/ar/blog/conflict-policy-and-humanists-international-case-study-sdj/"
+        },
+        {
+          "@id": "https://humanists.international/zh-CN/%E6%96%B0%E9%97%BB/%E6%8E%A2%E7%B4%A2%E6%9C%AC%E5%9C%9F%E8%BA%AB%E4%BB%BD%E8%AE%A4%E5%90%8C-%E6%97%A0%E7%A5%9E%E8%AE%BA-%E4%BA%BA%E6%96%87%E4%B8%BB%E4%B9%89/"
+        },
+        {
+          "@id": "https://pen.org.ua/vidbulasya-45-ta-literaturno-volonterska-poyizdka-ukrayinskoho-pen-na-dniprovscshynu"
         }
       ],
       "knowsAbout": [
@@ -72,12 +95,15 @@
         "Publishing"
       ],
       "alternateName": [
-        "Scott D. Jacobsen",
         "Scott Jacobsen",
+        "Scott D. Jacobsen",
         "Скотт Дуглас Джейкобсен",
         "Скотт Джейкобсен",
         "Скотт Дуглас Якобсен",
-        "Скотт Якобсен"
+        "Скотт Якобсен",
+        "سكوت دوجلاس جاكوبسن",
+        "سكوت دوغلاس جاكوبسن",
+        "斯科特·道格拉斯·雅各布森"
       ],
       "image": {
         "@type": "ImageObject",
