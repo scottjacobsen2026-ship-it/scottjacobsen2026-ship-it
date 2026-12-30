@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>In-Sight Publishing | Archive subscriptions</title>
+  </head>
+  <body>
+    <outline text="In-Sight Publishing | Video and podcast records" title="In-Sight Publishing | Video and podcast records" type="rss" xmlUrl="https://in-sightpublishing.com/video-archive/?isp_records=rss" htmlUrl="https://in-sightpublishing.com/video-archive/" />
+    <outline text="In-Sight Publishing | Photographic records" title="In-Sight Publishing | Photographic records" type="rss" xmlUrl="https://in-sightpublishing.com/photographic-archive/?isp_records=rss" htmlUrl="https://in-sightpublishing.com/photographic-archive/" />
+    <outline text="In-Sight Publishing | Interview excerpts" title="In-Sight Publishing | Interview excerpts" type="rss" xmlUrl="https://in-sightpublishing.com/interview-excerpts/?isp_records=rss" htmlUrl="https://in-sightpublishing.com/interview-excerpts/" />
+    <outline text="In-Sight Publishing | Interviewee and contributor profiles" title="In-Sight Publishing | Interviewee and contributor profiles" type="rss" xmlUrl="https://in-sightpublishing.com/people/interviewee-contributor-archive/?isp_records=rss" htmlUrl="https://in-sightpublishing.com/people/interviewee-contributor-archive/" />
+  </body>
+</opml>

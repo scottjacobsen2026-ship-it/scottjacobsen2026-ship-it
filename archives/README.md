@@ -20,6 +20,14 @@ The first four tables contain 11,423 distinct public records. The fifth lists as
 
 **En français.** Chaque ligne renvoie à la notice d’origine. Consultez la notice pour vérifier les crédits et les conditions d’utilisation. [Reportages et entretiens en français](https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/).
 
+## Subscribe to new records
+
+[Download all four archive feeds as OPML](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/in-sight-archive-feeds.opml) or [choose individual feeds](https://in-sightpublishing.com/explore/follow-and-subscribe/). Import the file into an RSS reader to follow interview excerpts, photographs, video and podcast records, and contributor profiles. The feed dates refer to the archive entries. Check the linked works for their original publication dates.
+
+**Українською.** Імпортуйте файл OPML у програму для читання RSS, щоб стежити за новими записами в чотирьох розділах архіву.
+
+**En français.** Importez le fichier OPML dans votre lecteur RSS pour suivre les quatre rubriques des archives.
+
 ## Using the data
 
 [CSV on the Web metadata](2026-12-30/csv-metadata.json) · [Schema.org dataset](2026-12-30/dataset.jsonld) · [SHA-256 checksums](2026-12-30/SHA256SUMS.txt) · [Earlier release with source notes](https://in-sightpublishing.com/wp-content/uploads/2026/12/ISP-Research-Catalogue-Metadata-2026-12-26-R33.pdf)
