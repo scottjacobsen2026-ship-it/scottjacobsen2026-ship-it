@@ -53,6 +53,7 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 - [Google Scholar](https://scholar.google.com/citations?user=Yt22sQUAAAAJ)
 - [X (@jacobsen35775)](https://x.com/jacobsen35775)
 - [Bluesky (@scottjacobsen.bsky.social)](https://bsky.app/profile/scottjacobsen.bsky.social)
+- [Instagram (@scottdouglasjacobsensdj)](https://www.instagram.com/scottdouglasjacobsensdj/)
 - [Gravatar profile](https://gravatar.com/insightpublishingonline)
 
 ## Journalism and contributor archives
