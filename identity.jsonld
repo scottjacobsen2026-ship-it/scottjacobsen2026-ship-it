@@ -55,6 +55,9 @@
         },
         {
           "@id": "https://www.humanisttoronto.ca/events-1/glnz3"
+        },
+        {
+          "@id": "https://dlh.org.ua/2026/11/16/skott-yakobsen-predstavyv-programu-zastosuvannya-metodiv-interv-yuvannya-dlya-dokumentuvannya-rosijskoyi-agresiyi/"
         }
       ],
       "knowsAbout": [
@@ -73,7 +76,8 @@
         "Scott Jacobsen",
         "Скотт Дуглас Джейкобсен",
         "Скотт Джейкобсен",
-        "Скотт Дуглас Якобсен"
+        "Скотт Дуглас Якобсен",
+        "Скотт Якобсен"
       ],
       "image": {
         "@type": "ImageObject",
@@ -178,14 +182,20 @@
         "https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/",
         "https://open.spotify.com/show/0viUjjS1RtMWst6y8KADYj",
         "https://www.listeningcommons.com/episodes",
-        "https://uasl.co/tag/scott-douglas-jacobsen/"
+        "https://uasl.co/tag/scott-douglas-jacobsen/",
+        "https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/",
+        "https://uasl.co/uk/tag/skott-duglas-dzhejkobsen/",
+        "https://humanistperspectives.org/author/lloyd-robertson-and-scott-jacobsen/",
+        "https://in-sightpublishing.com/explore/digital-archive/institutional-record-and-correction-register/#library-records",
+        "https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/journal",
+        "https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/blob/main/journal/Scott-Douglas-Jacobsen.csv"
       ],
       "mentions": [
         {
           "@id": "https://in-sightpublishing.com/publications/journal-overview/#periodical"
         }
       ],
-      "dateModified": "2026-12-30T06:17:02Z"
+      "dateModified": "2026-12-30T13:20:36Z"
     },
     {
       "@type": "Periodical",
@@ -200,7 +210,17 @@
       "editor": {
         "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
       },
-      "sameAs": "https://portal.issn.org/resource/ISSN/2369-6885"
+      "sameAs": "https://portal.issn.org/resource/ISSN/2369-6885",
+      "subjectOf": [
+        {
+          "@id": "https://in-sightpublishing.com/publications/journal-overview/#jacobsen-index"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.sudoc.fr/189596325",
+          "name": "Sudoc 189596325"
+        }
+      ]
     },
     {
       "@type": "WebPage",
@@ -744,6 +764,111 @@
         "@type": "Organization",
         "name": "Diplomatic Legal Hub"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dlh.org.ua/2026/11/16/skott-yakobsen-predstavyv-programu-zastosuvannya-metodiv-interv-yuvannya-dlya-dokumentuvannya-rosijskoyi-agresiyi/",
+      "url": "https://dlh.org.ua/2026/11/16/skott-yakobsen-predstavyv-programu-zastosuvannya-metodiv-interv-yuvannya-dlya-dokumentuvannya-rosijskoyi-agresiyi/",
+      "name": "Diplomatic Legal Hub on Скотт Якобсен and interviews with witnesses",
+      "inLanguage": "uk",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://uasl.co/uk/tag/skott-duglas-dzhejkobsen/",
+      "url": "https://uasl.co/uk/tag/skott-duglas-dzhejkobsen/",
+      "name": "Інтерв’ю українською мовою зі Скоттом Дугласом Джейкобсеном для UASL",
+      "inLanguage": "uk",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://humanistperspectives.org/author/lloyd-robertson-and-scott-jacobsen/",
+      "url": "https://humanistperspectives.org/author/lloyd-robertson-and-scott-jacobsen/",
+      "name": "Lloyd Robertson and Scott Jacobsen in Humanist Perspectives",
+      "inLanguage": "en",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/",
+      "name": "Scott Douglas Jacobsen’s interviews and essays in nine languages",
+      "inLanguage": "en",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://in-sightpublishing.com/publications/journal-overview/#jacobsen-index",
+      "name": "Scott Douglas Jacobsen’s In-Sight journal index, 2015–2026",
+      "url": "https://in-sightpublishing.com/publications/journal-overview/#jacobsen-index",
+      "description": "A selection of 832 titles credited to Scott Douglas Jacobsen as author, co-author, interviewer or co-interviewer. Citation files cover 158 interviews in this index.",
+      "creator": {
+        "@id": "https://in-sightpublishing.com/#organization"
+      },
+      "about": [
+        {
+          "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+        },
+        {
+          "@id": "https://in-sightpublishing.com/publications/journal-overview/#periodical"
+        }
+      ],
+      "datePublished": "2026-12-30",
+      "temporalCoverage": "2015-01-01/2026-03-22",
+      "inLanguage": "en",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Scott-Douglas-Jacobsen.csv",
+          "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/Scott-Douglas-Jacobsen.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Jacobsen-interviews.json",
+          "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/Jacobsen-interviews.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Jacobsen-interviews.ris",
+          "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/Jacobsen-interviews.ris",
+          "encodingFormat": "application/x-research-info-systems"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Jacobsen-2022-2023.bib",
+          "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/Jacobsen-2022-2023.bib",
+          "encodingFormat": "application/x-bibtex"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Jacobsen-2024a.bib",
+          "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/Jacobsen-2024a.bib",
+          "encodingFormat": "application/x-bibtex"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Jacobsen-2024b.bib",
+          "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/Jacobsen-2024b.bib",
+          "encodingFormat": "application/x-bibtex"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Jacobsen-2025-2026.bib",
+          "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/Jacobsen-2025-2026.bib",
+          "encodingFormat": "application/x-bibtex"
+        }
+      ]
     }
   ]
 }

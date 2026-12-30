@@ -10,6 +10,8 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 ## Find my work
 
+[Search 832 journal titles by name or topic](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/blob/main/journal/Scott-Douglas-Jacobsen.csv) · [Download citations for 158 interviews](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/journal) · [Read interviews and essays in nine languages](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)
+
 - Search [Jacobsen’s Bank](https://in-sightpublishing.com/publications/jacobsens-bank/) by publication or browse the [book catalogue](https://in-sightpublishing.com/books/all-books/).
 - Read [interview excerpts](https://in-sightpublishing.com/interview-excerpts/) with links to the original conversations, watch [recorded interviews](https://in-sightpublishing.com/video-archive/) or explore the [photographic archive](https://in-sightpublishing.com/photographic-archive/).
 - See [In the News](https://in-sightpublishing.com/in-the-news/) for coverage of my work. The [guest interviews and public talks](https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/) page includes recordings, transcripts and a listening guide to my conversation on *Humanism Now*.
@@ -37,7 +39,7 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 I publish as **Scott Douglas Jacobsen**. For older work, also search for Scott Jacobsen and Scott D. Jacobsen. When citing a work, use the name and role on the original publication.
 
-In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/novini/ne-daty-lyudyam-peretvorytysya-na-klitynky-v-tablyczyah-vidomyj-kanadskyj-zhurnalist-skott-dzhejkobsen-vzyav-intervyu-v-ukrayinskoyi-kolegy/) uses **Скотт Дуглас Джейкобсен** and **Скотт Джейкобсен**. The [Dnipro interview](https://nsju.dp.ua/my-pratsyuyemo-u-rezhymi-garyachoyi-liniyi-interv-yu-z-koordynatorkoyu-dniprovskogo-tsentru-zhurnalistskoyi-solidarnosti-nszhu-nataleyu-nazarovoyu.html) also uses **Скотт Дуглас Якобсен**.
+In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/novini/ne-daty-lyudyam-peretvorytysya-na-klitynky-v-tablyczyah-vidomyj-kanadskyj-zhurnalist-skott-dzhejkobsen-vzyav-intervyu-v-ukrayinskoyi-kolegy/) uses **Скотт Дуглас Джейкобсен** and **Скотт Джейкобсен**. The [Dnipro interview](https://nsju.dp.ua/my-pratsyuyemo-u-rezhymi-garyachoyi-liniyi-interv-yu-z-koordynatorkoyu-dniprovskogo-tsentru-zhurnalistskoyi-solidarnosti-nszhu-nataleyu-nazarovoyu.html) also uses **Скотт Дуглас Якобсен**. [Diplomatic Legal Hub](https://dlh.org.ua/2026/11/16/skott-yakobsen-predstavyv-programu-zastosuvannya-metodiv-interv-yuvannya-dlya-dokumentuvannya-rosijskoyi-agresiyi/) uses **Скотт Якобсен** in its report on interviewing witnesses in Ukraine.
 
 - [ORCID iD 0009-0009-2880-3300](https://orcid.org/0009-0009-2880-3300)
 - [Author, publisher and journal records (JSON-LD)](identity.jsonld)
@@ -65,7 +67,7 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 - [The Good Men Project: contributor archive](https://goodmenproject.com/author/scott-douglas-jacobsen/)
 - [The Humanist: contributor archive](https://thehumanist.com/contributor/scott-douglas-jacobsen/)
 - [News Intervention: contributor archive](https://newsintervention.com/author/scott/)
-- [Humanist Perspectives: contributor archive](https://humanistperspectives.org/author/scottdjacobsen/)
+- [Humanist Perspectives: contributor archive](https://humanistperspectives.org/author/scottdjacobsen/) · [Joint byline with Lloyd Robertson](https://humanistperspectives.org/author/lloyd-robertson-and-scott-jacobsen/)
 - [The New Enlightenment Project: contributor archive](https://nep-humanism.ca/author/sjacobsen/)
 - [Basic Income Earth Network: contributor archive](https://basicincome.org/news/author/scott-jacobsen/)
 - [The Freethinker: contributor archive](https://freethinker.co.uk/author/scott-douglas-jacobsen/)
@@ -74,7 +76,7 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 - [The Ubyssey: historical author archive](https://ubyssey.ca/authors/scott-jacobsen/)
 - [Sociomix: historical creator archive](https://www.sociomix.com/u/scottdouglasjacobsen/posts)
 - [Humanists International: contributor article](https://humanists.international/blog/humanism-as-resistance-aj-global-south-solidarity/)
-- [Ukrainian American Strategic Lobbying interviews](https://uasl.co/tag/scott-douglas-jacobsen/) · Women in engineering and wartime manufacturing
+- [Ukrainian American Strategic Lobbying interviews](https://uasl.co/tag/scott-douglas-jacobsen/) · [Українською](https://uasl.co/uk/tag/skott-duglas-dzhejkobsen/) · Women in engineering and wartime manufacturing
 - [The Washington Outsider: editorial ethics interview](https://www.thewashingtonoutsider.com/john-lyman-on-editorial-ethics-bad-arguments-and-global-publishing/)
 
 ## Institutional references
@@ -92,6 +94,8 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 
 ## Books and research copies
 
+- [Library and university records](https://in-sightpublishing.com/explore/digital-archive/institutional-record-and-correction-register/#library-records) · For the journal, search **2369-6885** in [Sudoc](https://www.sudoc.fr/189596325) or **JOE8** in [Academic Search Ultimate](https://about.ebsco.com/m/ee/Marketing/titleLists/asn-journals.htm). The older title is *In-Sight: Independent Interview-Based Journal*.
+- [Rick G. Rosner: Collected Journal Writings, 1991–2014](https://in-sightpublishing.com/books/all-books/rick-g-rosner-collected-journal-writings-1991-2014-academic-2015-1st-9/) · [UC Irvine’s coauthor credit](https://www.ethicscenter.uci.edu/people/interns) · [Kindle edition listed on Goodreads](https://www.goodreads.com/book/show/33779084-rick-g-rosner)
 - [Apple Books: author catalogue](https://books.apple.com/us/author/scott-douglas-jacobsen/id1788728999)
 - [Psychology in the Snow: coauthored book (ResearchGate copy)](https://www.researchgate.net/publication/380357177_Psychology_in_the_Snow_Reflections_on_Mental_Wellness_in_the_North)
 - [University of Utah Law Faculty Scholarship: Witness and Record book](https://dc.law.utah.edu/scholarship/414/)
