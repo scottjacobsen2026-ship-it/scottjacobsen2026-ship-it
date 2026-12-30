@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink">
   <eadheader>
-    <eadid>Jacobsen-Photographic-Bank-R290-summary</eadid>
+    <eadid>Jacobsen-Photographic-Bank-R291-summary</eadid>
     <filedesc>
       <titlestmt>
-        <titleproper>Scott Douglas Jacobsen photographs. Guide to the public catalogue, revision 290</titleproper>
+        <titleproper>Scott Douglas Jacobsen photographs. Guide to the public catalogue, revision 291</titleproper>
       </titlestmt>
       <publicationstmt>
         <publisher>In-Sight Publishing</publisher>
@@ -14,16 +14,16 @@
   </eadheader>
   <archdesc level="collection">
     <did>
-      <unitid>Jacobsen-Photographic-Bank-R290</unitid>
+      <unitid>Jacobsen-Photographic-Bank-R291</unitid>
       <unittitle>Scott Douglas Jacobsen photographs, Jacobsen Photographic Bank</unittitle>
       <unitdate normal="2026">2026 (catalogue publication)</unitdate>
       <origination label="Photographer">Scott Douglas Jacobsen</origination>
       <repository>In-Sight Publishing</repository>
-      <physdesc>4,263 digital photographic records</physdesc>
+      <physdesc>4,288 digital photographic records</physdesc>
       <dao xlink:href="https://in-sightpublishing.com/photographic-archive/accession-catalogue/" xlink:type="simple"/>
     </did>
     <scopecontent>
-      <p>This guide describes 4,263 public catalogue entries for photographs by Canadian journalist Scott Douglas Jacobsen. Subjects include architecture, public commemoration, diplomacy, cultural heritage, transport and natural history. The guide describes the published views. Some show only a detail of a larger photograph. Dates describe publication of catalogue entries in 2026. They do not establish when a photograph was taken or when a depicted work was made. Consult each linked page for the evidence and qualifications.</p>
+      <p>This guide describes 4,288 public catalogue entries for photographs by Canadian journalist Scott Douglas Jacobsen. Subjects include architecture, public commemoration, diplomacy, cultural heritage, transport and natural history. The guide describes the published views. Some show only a detail of a larger photograph. Dates describe publication of catalogue entries in 2026. They do not establish when a photograph was taken or when a depicted work was made. Consult each linked page for the evidence and qualifications.</p>
     </scopecontent>
     <arrangement>
       <p>The item list follows ascending accession numbers. The numbers are identifiers and do not give a chronology of exposures.</p>

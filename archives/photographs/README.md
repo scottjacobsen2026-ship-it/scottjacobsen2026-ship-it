@@ -6,9 +6,9 @@ Select a photograph to see the full frame, its catalogue entry, five citation st
 
 [Browse the 50 records](catalogue.csv) · [Download JSON](catalogue.json) · [BibTeX](photographs.bib) · [RIS](photographs.ris) · [CSL-JSON](photographs.csl.json) · [Dublin Core](dublin-core.rdf) · [Schema.org](photographs.jsonld) · [IIIF collection](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/collection.json)
 
-## Catalogue of 4,263 photographs
+## Catalogue of 4,288 photographs
 
-[Download the library records, citation additions and subject guides](catalogues/README.md). The complete MARCXML and Dublin Core exports each cover 4,263 accessions. The 113 newest citation records build on the earlier edition below.
+[Download the library records, citation additions and subject guides](catalogues/README.md). The complete MARCXML and Dublin Core exports each cover 4,288 accessions. The two latest supplements add 113 and 25 citations to the earlier edition below.
 
 ## Revision 289 · 4,150 photographs
 

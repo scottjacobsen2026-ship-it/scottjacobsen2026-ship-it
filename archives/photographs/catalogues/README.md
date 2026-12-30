@@ -1,8 +1,8 @@
 # Jacobsen Photographic Bank
 
-Scott Douglas Jacobsen · In-Sight Publishing · 30 December 2026 · Revision 290
+Scott Douglas Jacobsen · In-Sight Publishing · 30 December 2026 · Revision 291
 
-All **4,263** public accessions have distinct catalogue links. The files describe the published photographs. They contain no private masters. Dates refer to publication of each catalogue entry. For capture dates, depicted works, the limits of a crop or additional credit requirements, consult the linked page.
+All **4,288** public accessions have distinct catalogue links. The files describe the published photographs. They contain no private masters. Dates refer to publication of each catalogue entry. For capture dates, depicted works, the limits of a crop or additional credit requirements, consult the linked page.
 
 [Browse the archive](https://in-sightpublishing.com/photographic-archive/accession-catalogue/) · [Ukraine and public memory](ukraine.md) · [Fifty illustrated records](../README.md)
 
@@ -10,27 +10,29 @@ All **4,263** public accessions have distinct catalogue links. The files describ
 
 [Collection description](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/collection-ead.xml) · [Complete EAD 2002 finding aid](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/EAD2002.zip) · [Complete EAD3 finding aid](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/EAD3.zip)
 
-The uncompressed XML describes the collection as a whole. Each ZIP contains one finding aid with 4,263 item descriptions, citations and links to the public records. Use the version your catalogue accepts. Both were checked against their XML schemas and the public accession list.
+The uncompressed XML describes the collection as a whole. Each ZIP contains one finding aid with 4,288 item descriptions, citations and links to the public records. Use the version your catalogue accepts. Both were checked against their XML schemas and the public accession list.
 
 ## For cataloguers
 
 | Download | Coverage | Matching field |
 | --- | --- | --- |
-| [MARCXML](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/MARCXML.zip) | 4,263 provisional bibliographic records, validated against the Library of Congress MARCXML schema | 001 |
-| [Dublin Core in RDF/XML](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/Dublin-Core.rdf.zip) | 4,263 descriptions, credits and citations with links to the source | dcterms:identifier |
-| [New accessions only](additions-r290.csv) | 113 added since revision 289 | accession |
+| [MARCXML](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/MARCXML.zip) | 4,288 provisional bibliographic records, validated against the Library of Congress MARCXML schema | 001 |
+| [Dublin Core in RDF/XML](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/Dublin-Core.rdf.zip) | 4,288 descriptions, credits and citations with links to the source | dcterms:identifier |
+| [Revision 290](additions-r290.csv) | 113 added since revision 289 | accession |
+| [Revision 291](additions-r291.csv) | 25 added since revision 290 | accession |
 
 Select one complete format. Review local fields and descriptive practice before import. The local identifiers do not represent an institution’s own holdings or control numbers. [MARCXML schema](https://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd)
 
 ## For researchers
 
-For a new citation library, combine the three non-overlapping groups using one format throughout. If you have the previous 4,150 entries, import only the last row.
+For a new citation library, combine the four non-overlapping groups using one format throughout. If you have 4,150 entries, use the last two rows. If you have 4,263, use just the last row.
 
 | Number of records | Files |
 | --- | --- |
 | 50 | [BibTeX](../photographs.bib), [RIS](../photographs.ris) or [CSL-JSON](../photographs.csl.json) |
 | 4,100 | [Earlier supplement](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogue-citations.zip) |
-| 113 | [Latest supplement](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/citations-r290.zip) |
+| 113 | [Revision 290](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/citations-r290.zip) |
+| 25 | [Revision 291](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/citations-r291.zip) |
 
 ## Selections by subject
 
@@ -58,6 +60,15 @@ For a new citation library, combine the three non-overlapping groups using one f
 - [The Spacing of Four Words at the Septima Clark Fountain](https://in-sightpublishing.com/photographic-archive/isp-pa-2026-003996-record/) · ISP-PA-2026-003996
 - [Paired Columns and Pointed Arches of the Ether Monument (Detail Crop)](https://in-sightpublishing.com/photographic-archive/isp-pa-2026-000598-record/) · ISP-PA-2026-000598
 - [Paul Revere Memorial Tablet at the Granary Burying Ground (Detail Crop)](https://in-sightpublishing.com/photographic-archive/isp-pa-2026-003665-record/) · ISP-PA-2026-003665
+
+### United Nations memorial inscriptions
+
+These four records describe the visible inscriptions. The Harold M. Julien entry distinguishes the inscription from a dated Secretariat report.
+
+- [Ole Helge Bakke’s United Nations Memorial Inscription (Detail Crop)](https://in-sightpublishing.com/photographic-archive/isp-pa-2026-005010-record/) · ISP-PA-2026-005010
+- [Jori De Marco’s United Nations Memorial Inscription (Detail Crop)](https://in-sightpublishing.com/photographic-archive/isp-pa-2026-005011-record/) · ISP-PA-2026-005011
+- [Harold M. Julien’s United Nations Memorial Inscription (Detail Crop)](https://in-sightpublishing.com/photographic-archive/isp-pa-2026-005012-record/) · ISP-PA-2026-005012
+- [Ibikunle Williams’s United Nations Memorial Inscription (Detail Crop)](https://in-sightpublishing.com/photographic-archive/isp-pa-2026-005013-record/) · ISP-PA-2026-005013
 
 ### Jordan and the interpretation of heritage
 
