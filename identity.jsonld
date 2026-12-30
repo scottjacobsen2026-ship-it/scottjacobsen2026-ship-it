@@ -36,7 +36,8 @@
         "https://scottdouglasjacobsen.medium.com/about",
         "https://vocal.media/authors/scott-douglas-jacobsen",
         "https://substack.com/@scottdouglasjacobsen",
-        "https://unsplash.com/@scottdouglasjacobsen"
+        "https://unsplash.com/@scottdouglasjacobsen",
+        "https://in-sightpublishing.com/author/insightpublishingonline/#person"
       ],
       "worksFor": {
         "@id": "https://in-sightpublishing.com/#organization"
@@ -72,7 +73,44 @@
       "nationality": {
         "@type": "Country",
         "name": "Canada"
-      }
+      },
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Diplomatic Legal Hub",
+          "url": "https://dlh.org.ua/2026/04/16/scott-douglas-jacobsen-joins-diplomatic-legal-hub/"
+        },
+        {
+          "@type": "Organization",
+          "name": "The Listening Commons",
+          "url": "https://www.listeningcommons.com/about"
+        },
+        {
+          "@type": "Organization",
+          "name": "rabble.ca",
+          "url": "https://rabble.ca/about/masthead/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Canadian Quantum Research Center",
+          "url": "https://candqrc.ca/people.php"
+        },
+        {
+          "@type": "Organization",
+          "name": "Times Asian",
+          "url": "https://timesasian.com/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Advocacy for Alleged Witches",
+          "url": "https://advocacyforallegedwitches.com/people/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Intercontinental Connection of Journalists",
+          "url": "https://www.icjournalists.com/icj-journalism-review-journalist-safety-and-press-freedom/"
+        }
+      ]
     },
     {
       "@type": "Organization",
@@ -133,7 +171,7 @@
           "@id": "https://in-sightpublishing.com/publications/journal-overview/#periodical"
         }
       ],
-      "dateModified": "2026-12-30"
+      "dateModified": "2026-12-30T05:49:22Z"
     },
     {
       "@type": "Periodical",
@@ -466,6 +504,67 @@
       },
       "publisher": {
         "@id": "https://in-sightpublishing.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.ethicscenter.uci.edu/people/interns",
+      "url": "https://www.ethicscenter.uci.edu/people/interns",
+      "name": "University of California, Irvine Ethics Center intern directory",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://humanists.international/wp-content/uploads/2020/09/3261-annualreport-aw-web.pdf",
+      "url": "https://humanists.international/wp-content/uploads/2020/09/3261-annualreport-aw-web.pdf",
+      "name": "Humanists International 2019 annual report",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.humanistcanada.ca/nationwide-essay-contest-to-sharpen-thinking-skills/",
+      "url": "https://www.humanistcanada.ca/nationwide-essay-contest-to-sharpen-thinking-skills/",
+      "name": "Humanist Canada essay contest announcement",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.listeningcommons.com/about",
+      "url": "https://www.listeningcommons.com/about",
+      "name": "The Listening Commons creators",
+      "mentions": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://intpolicydigest.org/the-filipino-seafarers-caught-in-russias-war-on-ukraine/",
+      "url": "https://intpolicydigest.org/the-filipino-seafarers-caught-in-russias-war-on-ukraine/",
+      "headline": "The Filipino Seafarers Caught in Russia’s War on Ukraine",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
+      },
+      "datePublished": "2026-12-29",
+      "publisher": {
+        "@type": "Organization",
+        "name": "International Policy Digest",
+        "url": "https://intpolicydigest.org/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.icjournalists.com/icj-journalism-review-journalist-safety-and-press-freedom/",
+      "url": "https://www.icjournalists.com/icj-journalism-review-journalist-safety-and-press-freedom/",
+      "name": "ICJ Journalism Review on journalist safety and press freedom",
+      "datePublished": "2026-11-05",
+      "author": {
+        "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen"
       }
     }
   ]
