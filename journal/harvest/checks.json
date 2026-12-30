@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "client": "Sickle 0.7.0",
+  "base_url": "https://in-sightpublishing.com/oai-journal/",
+  "format": "oai_dc",
+  "get_pages": 9,
+  "post_pages": 9,
+  "records_per_method": 833,
+  "unique_urls": 833,
+  "matched_oai_headers": 833,
+  "xml_responses_passing_schema": 32,
+  "role_counts": {
+    "Interviewer": 524,
+    "Co-interviewer": 1,
+    "Author and interviewer": 32,
+    "Author": 274,
+    "Co-author": 2
+  },
+  "base_marc_records": 832,
+  "added_marc_records": 1,
+  "unique_marc_control_numbers": 833,
+  "control_number_added": "ISP-JC-6d633972a22fc708cf183cf3",
+  "supplement_validated": [
+    "MODS 3.7",
+    "MARC21slim",
+    "MARCXML and binary round trip through pymarc 5.4.1"
+  ],
+  "catalogue_revision": "68bea2cd1ec2d502e09f19182c9a96a45f68b7a4",
+  "base_marc_revision": "1a8483ef888d748f74ff780b87a1402f990ab8e5",
+  "scope": "Live retrieval and local schema validation. No external index acceptance implied."
+}

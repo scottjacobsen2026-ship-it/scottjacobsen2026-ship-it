@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<modsCollection xmlns="http://www.loc.gov/mods/v3">
+  <mods version="3.7">
+    <titleInfo>
+      <title>An Interview with Cory Efram Doctorow (Part One)</title>
+    </titleInfo>
+    <name type="personal" valueURI="https://orcid.org/0009-0009-2880-3300">
+      <namePart type="family">Jacobsen</namePart>
+      <namePart type="given">Scott Douglas</namePart>
+      <role>
+        <roleTerm authority="marcrelator" type="code">ivr</roleTerm>
+      </role>
+    </name>
+    <typeOfResource>text</typeOfResource>
+    <originInfo>
+      <dateIssued encoding="w3cdtf">2018-07-08</dateIssued>
+    </originInfo>
+    <note type="statement of responsibility">Scott Douglas Jacobsen is credited as interviewer. This entry describes his contribution. Consult the publication for all participants.</note>
+    <relatedItem type="host">
+      <titleInfo>
+        <title>In-sight (Langley)</title>
+      </titleInfo>
+      <identifier type="issn">2369-6885</identifier>
+      <part>
+        <detail type="issue">
+          <number>17.A</number>
+        </detail>
+      </part>
+      <location>
+        <url displayLabel="Issue 17.A">https://in-sightpublishing.com/issues/insight-issues/all-journal-issues/2018-issue-17-outliers-and-outsiders/</url>
+      </location>
+    </relatedItem>
+    <location>
+      <url displayLabel="Publisher archive">https://in-sightpublishing.com/2018/07/08/doctorow-one/</url>
+    </location>
+    <recordInfo>
+      <recordContentSource>In-Sight Publishing</recordContentSource>
+      <recordIdentifier>https://in-sightpublishing.com/2018/07/08/doctorow-one/</recordIdentifier>
+    </recordInfo>
+  </mods>
+</modsCollection>

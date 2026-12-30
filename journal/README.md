@@ -4,6 +4,10 @@
 
 Search the table for a surname, phrase or date. Try **Pigliucci** for four conversations about philosophy, **Karen Hines** for Canadian theatre, or **Sakallı** for black hole physics. Follow the article URL for the full text, the byline and the other participants.
 
+## Harvest 833 journal contributions
+
+[Download the identifier table and one-record supplement](harvest/) or [harvest all 833 records through OAI-PMH](https://in-sightpublishing.com/explore/archival-standards/#oai-pmh-compatibility). The supplement adds the original 8 July 2018 interview with Cory Doctorow to the 832 entries below. If you already have that article, match the URL before importing.
+
 ## Journal credits for library catalogues
 
 [Download 832 contribution records (MODS XML)](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/catalogue/journal-credits.mods.xml) or use the MODS link on an individual article. Each record describes Jacobsen’s role. Check the original publication for the full list of participants. For 16 interviews the file preserves both the original link and the later archive location.
