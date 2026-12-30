@@ -8,9 +8,9 @@ Fort Langley, British Columbia, Canada · 30 December 2026
 
 | File | Entries | How to use it |
 | --- | ---: | --- |
-| [Books and editions](book-preservation.csv) | 186 | Match the title to the publisher record. Open an archived page for 44 of the entries. |
-| [Book citations in RIS](books.ris) | 132 | Import reviewed editions into a reference manager. |
-| [Book PDF checksums](book-pdf-checks.csv) | 128 | Check the file behind a reviewed citation by page count and SHA-256. |
+| [Books and editions](book-preservation.csv) | 186 | Match the title to the publisher record. Find 48 Wayback capture links. Four recent captures await replay verification. |
+| [Book citations in RIS](books.ris) | 135 | Import reviewed editions into a reference manager. |
+| [Book PDF checksums](book-pdf-checks.csv) | 129 | Check the file behind a reviewed citation by page count and SHA-256. |
 | [Journal issues](issue-preservation.csv) | 41 | Compare the publisher's issue page with a dated Internet Archive copy. |
 | [EPUB editions](epub-editions.csv) | 5 | Compare the ISBN, edition, contributor role and catalogue link. |
 | [MODS XML](epub-editions.mods.xml) | 5 | The same five EPUBs with machine-readable names, roles, identifiers and source links. |
@@ -24,18 +24,18 @@ The five EPUBs are a subset of the book table. Each ISBN refers to an EPUB only.
 
 ## Using the records
 
-The book citation file covers 132 of the 186 catalogue pages. The other 54 entries need further checks on editions, attribution or availability. Each ISBN in the RIS file is explicitly qualified in a note. The file checksums cover 128 reviewed editions with identified PDF files. A different checksum calls for a version check. It does not establish that an edition has changed.
+The book citation file covers 135 of the 186 catalogue pages. The other 51 entries need further checks on editions, attribution or availability. Each ISBN in the RIS file is explicitly qualified in a note. The file checksums cover 129 reviewed editions with identified PDF files. A different checksum calls for a version check. It does not establish that an edition has changed.
 
 The two MARC files describe the same five EPUBs. Field 001 contains a local publisher identifier. Field 020 qualifies the ISBN by format. Field 856 points to the catalogue page. Compare ISBNs and existing holdings before importing. The records use UTF-8 and omit unverified language codes. No library holdings are asserted.
 
 The journal metadata describes one contributor’s role, including 523 interviewer credits, 274 author credits, 32 with both roles, two co-author credits and one co-interviewer credit. Each record links to its source for full credits. The date is the credited publication date. The host uses the registered serial title. The archive URL can carry a later date.
 
-For [issue 15.A](https://in-sightpublishing.com/issues/insight-issues/all-journal-issues/2018-issue-15-outliers-and-outsiders/), the publisher’s annual list dates the issue January 2018. Some article headings differ. The version table pairs individual pages on the basis of the title, original date and text. The 16 pairs describe 16 interviews or instalments. A complete issue PDF is still unverified.
+For [issue 15.A](https://in-sightpublishing.com/issues/insight-issues/all-journal-issues/2018-issue-15-outliers-and-outsiders/), the publisher’s annual list dates the issue January 2018. Some article headings differ. The version table pairs individual pages on the basis of the title, original date and text. The 16 pairs describe 16 interviews or instalments. The cover and [EBSCO accession 129178118](https://openurl.ebsco.com/contentitem/asn:129178118/) use Winter 2017. The complete 243-page PDF is still missing.
 
 ## Follow the serial
 
 Use [ISSN 2369-6885](https://portal.issn.org/resource/ISSN/2369-6885) or [Sudoc 189596325](https://www.sudoc.fr/189596325) to identify the serial. Search under *In-Sight: Independent Interview-Based Journal* as well as *In-Sight: Interviews*. The journal uses editorial review. Cite the title printed on the individual publication.
 
-The journal table gives the archive chronology. Combined issues count once. Some pages bring together separate articles and some issue numbers remain provisional. Archive links identify captured HTML pages only. Follow the publisher record to check availability of an underlying file. Access and reuse depend on the terms for each work.
+The journal table gives the archive chronology. Combined issues count once. Some pages bring together separate articles and some issue numbers remain provisional. The preservation tables link to HTML captures. The PDF table also links directly to the archived 47-page [Casual edition of An Introduction to Informational Cosmology](https://web.archive.org/web/20150824112009id_/https://insightjournalonline.files.wordpress.com/2015/05/an-introduction-to-informational-cosmology-casual.pdf). Follow the publisher record to check availability of an underlying file. Access and reuse depend on the terms for each work.
 
 [Journal article credits](../journal/) · [Public archive indexes](../archives/) · [Institutional references](https://in-sightpublishing.com/explore/digital-archive/institutional-record-and-correction-register/)
