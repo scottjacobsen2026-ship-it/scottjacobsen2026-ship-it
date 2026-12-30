@@ -12,13 +12,13 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 [Search the public archive tables](archives/) for interview excerpts, photographs, recordings, contributors and publication dates. [Browse the research guide](https://in-sightpublishing.com/explore/bibliography-and-chronology/#research-exports).
 
-[Search 832 journal titles by name or topic](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/blob/main/journal/Scott-Douglas-Jacobsen.csv) · [Download citations for 158 interviews](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/journal) · [Read interviews and essays in 14 languages](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)
+[Search 832 journal titles by name or topic](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/blob/main/journal/Scott-Douglas-Jacobsen.csv) · [Download citations for 158 interviews](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/journal) · [Read interviews and articles in 15 languages](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)
 
 - Search [Jacobsen’s Bank](https://in-sightpublishing.com/publications/jacobsens-bank/) by publication or browse the [book catalogue](https://in-sightpublishing.com/books/all-books/).
 - Read [interview excerpts](https://in-sightpublishing.com/interview-excerpts/) with links to the original conversations, watch [recorded interviews](https://in-sightpublishing.com/video-archive/) or explore the [photographic archive](https://in-sightpublishing.com/photographic-archive/).
 - See [In the News](https://in-sightpublishing.com/in-the-news/) for coverage of my work. The [guest interviews and public talks](https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/) page includes recordings, transcripts and a listening guide to my conversation on *Humanism Now*.
 
-[Compare editions of the same work](international-editions.csv) · 35 links grouped under 21 works. Use the publisher’s own credit when citing a translation.
+[Compare editions of the same work](international-editions.csv) · 76 links grouped under 32 works. Use the publisher’s own credit when citing a translation.
 
 ## Selected reporting and interviews
 
@@ -41,6 +41,8 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 - I moderated [The Architecture of Justice in Ukraine](https://dlh.org.ua/2026/05/27/the-architecture-of-justice-in-ukraine-from-documenting-international-crimes-to-accountability/) at Media Center Ukraine on May 26, 2026, and co-moderated [a discussion on war reporting and the Berkeley Protocol](https://www.ukrinform.ua/rubric-presshall/4142507-rol-voennih-zurnalistiv-u-dokumentuvanni-voennih-zlociniv-implementacia-protokolu-berkli-v-ukraini.html) at Ukrinform on July 10, 2026.
 
 ## Names and citations
+
+My student correspondent credit in [Synapse, Fall 2012](https://www.kpu.ca/sites/default/files/synapse-fall-201223689.pdf#page=9) reads **Scott Jacobsen**. [Jewish News of Ukraine](https://jewishnews.com.ua/he/society/feldman-and-kozlenko-name-obstacles-to-exhibition-exchanges-between-ukraine-and-israel) uses **סקוט דאגלס ג'ייקובסן** in its Hebrew coverage of my interview on museum exchanges. The Arabic byline on [my review of Sikivu Hutchinson’s work](https://humanists.international/ar/blog/sikivu-hutchinson-an-unapologetically-black-feminist-and-heretical-humanist-a-review/) is **سكوت جاكوبسن**.
 
 [Look up a published name and its source](bylines.csv) · [Citation guide](https://in-sightpublishing.com/scott-douglas-jacobsen/#citation)
 
@@ -110,7 +112,9 @@ The [Persian edition of my interview about education in Uganda](https://humanist
 - [Diplomatic Legal Hub: team announcement](https://dlh.org.ua/2026/04/16/scott-douglas-jacobsen-joins-diplomatic-legal-hub/)
 - [National Union of Journalists of Ukraine: interviews with Ukrainian editors](https://nuju.org.ua/we-live-in-the-kill-zone-every-day-three-frontline-editors-on-keeping-local-journalism-alive-in-ukraine/)
 - [rabble.ca: Members’ Council Executive (board) masthead](https://rabble.ca/about/masthead/)
-- [Advocacy for Alleged Witches: website administrator and editor](https://advocacyforallegedwitches.com/people/)
+- [Advocacy for Alleged Witches: website administrator and editor](https://advocacyforallegedwitches.com/people/) · [Reporting on child protection in Nigeria](https://advocacyforallegedwitches.com/2025/05/25/witchcraft-accusations-in-nigeria-child-abuse-mob-violence-and-legal-challenges/)
+- [The Peace School: board profile](https://thepeaceschool.com/scott-douglas-jacobsen)
+- [Freedom of Thought Report: 2024 volunteer researcher](https://fot.humanists.international/credits/) · [IHEYO: vice-president in the 2017 annual report](https://humanists.international/wp-content/uploads/2019/02/HI_AnnualReport2017_Digital.pdf#page=17)
 - [University of California, Irvine: Vaughen Archives](https://www.ethicscenter.uci.edu/vaughen.php)
 
 ## Books and research copies
