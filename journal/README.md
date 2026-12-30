@@ -8,6 +8,8 @@ Search the table for a surname, phrase or date. Try **Pigliucci** for four conve
 
 [Download 832 contribution records (MODS XML)](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/catalogue/journal-credits.mods.xml) or use the MODS link on an individual article. Each record describes Jacobsen’s role. Check the original publication for the full list of participants. For 16 interviews the file preserves both the original link and the later archive location.
 
+Library cataloguers can download [MARC 21](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/marc/journal-credits.mrc) or [MARCXML](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/journal/marc/journal-credits.marcxml). These files describe the same 832 contributions as the MODS file. Import one format only and match on the archive URL in field 856. The [field guide and checks](marc/) explain how to read shared credits and distinguish a publication date from a later archive date.
+
 ## Import interview citations
 
 The following files describe the same 158 interviews published between September 2022 and March 2026. Choose one format to avoid duplicate entries.

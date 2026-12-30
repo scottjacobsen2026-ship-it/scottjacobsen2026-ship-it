@@ -1,0 +1,39 @@
+{
+  "archive_path_later_than_credited_date": 113,
+  "binary_directory_checks": 832,
+  "binary_octet_range_per_record": [
+    899,
+    1406
+  ],
+  "date_range": [
+    "2015-01-01",
+    "2026-03-22"
+  ],
+  "identical_binary_roundtrips_from_both_formats": 832,
+  "issue_15A_pairs_matched": 16,
+  "links_by_label": {
+    "Issue 15.A": 16,
+    "Original publication": 16,
+    "Publisher archive": 832
+  },
+  "pymarc_version": "5.4.1",
+  "records_per_format": 832,
+  "release_date": "2026-12-30",
+  "result": "pass",
+  "role_notes": {
+    "author": 274,
+    "author and interviewer": 32,
+    "co-author": 2,
+    "co-interviewer": 1,
+    "interviewer": 523
+  },
+  "scope": "Local structural checks and field comparison to the source. No remote link checks, XSD certification or library acceptance implied.",
+  "sha256": {
+    "issue-15A-versions.csv": "b2c7a52de0dd4085d96e051d8e4e6c8c3ff6d9625826854cb74d9aa5a49c1561",
+    "journal-credits.marcxml": "22ee14093909ae5fb881ae4f7c7d3201e78dd3dfc381ae3f3d81a28830325d8b",
+    "journal-credits.mods.xml": "6e77edaa698029f87ebd5c175b65292a4e04a1eda4f8b0df742dba6342b0dd86",
+    "journal-credits.mrc": "c0aa4b49ac75743ab4893e3a58626571f1994eb98b809d356773e914c3df73ad"
+  },
+  "unique_001": 832,
+  "unique_archive_urls": 832
+}

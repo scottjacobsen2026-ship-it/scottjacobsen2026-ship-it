@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>In-Sight Publishing | Journal and subject feeds</title>
+  </head>
+  <body>
+    <outline text="In-Sight Publishing | Science" title="In-Sight Publishing | Science" type="rss" xmlUrl="https://in-sightpublishing.com/tag/science/feed/" htmlUrl="https://in-sightpublishing.com/tag/science/" />
+    <outline text="In-Sight Publishing | Artificial intelligence" title="In-Sight Publishing | Artificial intelligence" type="rss" xmlUrl="https://in-sightpublishing.com/tag/artificial-intelligence/feed/" htmlUrl="https://in-sightpublishing.com/tag/artificial-intelligence/" />
+    <outline text="In-Sight Publishing | Human rights" title="In-Sight Publishing | Human rights" type="rss" xmlUrl="https://in-sightpublishing.com/tag/human-rights/feed/" htmlUrl="https://in-sightpublishing.com/tag/human-rights/" />
+    <outline text="In-Sight Publishing | Ukraine" title="In-Sight Publishing | Ukraine" type="rss" xmlUrl="https://in-sightpublishing.com/tag/ukraine/feed/" htmlUrl="https://in-sightpublishing.com/tag/ukraine/" />
+    <outline text="In-Sight Publishing | Humanism" title="In-Sight Publishing | Humanism" type="rss" xmlUrl="https://in-sightpublishing.com/tag/humanism/feed/" htmlUrl="https://in-sightpublishing.com/tag/humanism/" />
+    <outline text="In-Sight Publishing | Philosophy" title="In-Sight Publishing | Philosophy" type="rss" xmlUrl="https://in-sightpublishing.com/tag/philosophy/feed/" htmlUrl="https://in-sightpublishing.com/tag/philosophy/" />
+    <outline text="In-Sight Publishing | In-Sight journal articles" title="In-Sight Publishing | In-Sight journal articles" type="rss" xmlUrl="https://in-sightpublishing.com/category/publication-chronology/in-sight-independent-interview-based-journal-chronology/feed/" htmlUrl="https://in-sightpublishing.com/category/publication-chronology/in-sight-independent-interview-based-journal-chronology/" />
+    <outline text="In-Sight Publishing | Intelligence and giftedness" title="In-Sight Publishing | Intelligence and giftedness" type="rss" xmlUrl="https://in-sightpublishing.com/tag/intelligence/feed/" htmlUrl="https://in-sightpublishing.com/tag/intelligence/" />
+    <outline text="In-Sight Publishing | Psychology" title="In-Sight Publishing | Psychology" type="rss" xmlUrl="https://in-sightpublishing.com/tag/psychology/feed/" htmlUrl="https://in-sightpublishing.com/tag/psychology/" />
+    <outline text="In-Sight Publishing | Health and medicine" title="In-Sight Publishing | Health and medicine" type="rss" xmlUrl="https://in-sightpublishing.com/tag/health/feed/" htmlUrl="https://in-sightpublishing.com/tag/health/" />
+    <outline text="In-Sight Publishing | Education" title="In-Sight Publishing | Education" type="rss" xmlUrl="https://in-sightpublishing.com/tag/education/feed/" htmlUrl="https://in-sightpublishing.com/tag/education/" />
+    <outline text="In-Sight Publishing | Arts and culture" title="In-Sight Publishing | Arts and culture" type="rss" xmlUrl="https://in-sightpublishing.com/tag/art/feed/" htmlUrl="https://in-sightpublishing.com/tag/art/" />
+    <outline text="In-Sight Publishing | Physics" title="In-Sight Publishing | Physics" type="rss" xmlUrl="https://in-sightpublishing.com/tag/physics/feed/" htmlUrl="https://in-sightpublishing.com/tag/physics/" />
+  </body>
+</opml>
