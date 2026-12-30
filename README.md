@@ -101,7 +101,7 @@ Humanists International credits me as **[斯科特·道格拉斯·雅各布森](
 
 ## Books and research copies
 
-- [Find 186 book and edition records, 41 journal issues and five EPUB descriptions in MODS XML](catalogue/). The tables link to 82 archived catalogue and issue pages.
+- [Library catalogue and import files](catalogue/) for 186 book and edition records, 41 issues and 832 journal credits. Download 132 book citations in RIS, five EPUB records in MARC and MODS, or compare 85 archived pages with the publisher’s records.
 
 - [Library and university records](https://in-sightpublishing.com/explore/digital-archive/institutional-record-and-correction-register/#library-records) · For the journal, search **2369-6885** in [Sudoc](https://www.sudoc.fr/189596325) or **JOE8** in [Academic Search Ultimate](https://about.ebsco.com/m/ee/Marketing/titleLists/asn-journals.htm). The older title is *In-Sight: Independent Interview-Based Journal*.
 - [Rick G. Rosner: Collected Journal Writings, 1991–2014](https://in-sightpublishing.com/books/all-books/rick-g-rosner-collected-journal-writings-1991-2014-academic-2015-1st-9/) · [UC Irvine’s coauthor credit](https://www.ethicscenter.uci.edu/people/interns) · [Kindle edition listed on Goodreads](https://www.goodreads.com/book/show/33779084-rick-g-rosner)

@@ -1,0 +1,303 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<collection xmlns="http://www.loc.gov/MARC21/slim">
+  <record type="Bibliographic">
+    <leader>00853nam a22002177n 4500</leader>
+    <controlfield tag="001">ISP-EPUB-9781067350529</controlfield>
+    <controlfield tag="007">cr |||||||||||</controlfield>
+    <controlfield tag="008">261230s2026    bcc|||||o|||||||||||||| d</controlfield>
+    <datafield tag="020" ind1=" " ind2=" ">
+      <subfield code="a">9781067350529</subfield>
+      <subfield code="q">EPUB</subfield>
+    </datafield>
+    <datafield tag="040" ind1=" " ind2=" ">
+      <subfield code="a">In-Sight Publishing</subfield>
+      <subfield code="b">eng</subfield>
+      <subfield code="c">In-Sight Publishing</subfield>
+    </datafield>
+    <datafield tag="100" ind1="1" ind2=" ">
+      <subfield code="a">Jacobsen, Scott Douglas</subfield>
+      <subfield code="e">author</subfield>
+      <subfield code="4">aut</subfield>
+      <subfield code="1">https://orcid.org/0009-0009-2880-3300</subfield>
+    </datafield>
+    <datafield tag="245" ind1="1" ind2="4">
+      <subfield code="a">The Good Men Project: Compendium XII</subfield>
+    </datafield>
+    <datafield tag="250" ind1=" " ind2=" ">
+      <subfield code="a">First edition</subfield>
+    </datafield>
+    <datafield tag="264" ind1=" " ind2="1">
+      <subfield code="b">In-Sight Publishing</subfield>
+      <subfield code="c">2026</subfield>
+    </datafield>
+    <datafield tag="300" ind1=" " ind2=" ">
+      <subfield code="a">1 online resource</subfield>
+    </datafield>
+    <datafield tag="336" ind1=" " ind2=" ">
+      <subfield code="a">text</subfield>
+      <subfield code="b">txt</subfield>
+      <subfield code="2">rdacontent</subfield>
+    </datafield>
+    <datafield tag="337" ind1=" " ind2=" ">
+      <subfield code="a">computer</subfield>
+      <subfield code="b">c</subfield>
+      <subfield code="2">rdamedia</subfield>
+    </datafield>
+    <datafield tag="338" ind1=" " ind2=" ">
+      <subfield code="a">online resource</subfield>
+      <subfield code="b">cr</subfield>
+      <subfield code="2">rdacarrier</subfield>
+    </datafield>
+    <datafield tag="347" ind1=" " ind2=" ">
+      <subfield code="a">text file</subfield>
+      <subfield code="b">EPUB</subfield>
+    </datafield>
+    <datafield tag="588" ind1=" " ind2=" ">
+      <subfield code="a">Description based on the publisher catalogue, consulted 30 December 2026.</subfield>
+    </datafield>
+    <datafield tag="856" ind1="4" ind2="2">
+      <subfield code="u">https://in-sightpublishing.com/books/all-books/good-men-project-compendium-xii/</subfield>
+      <subfield code="y">Publisher catalogue</subfield>
+    </datafield>
+  </record>
+  <record type="Bibliographic">
+    <leader>00928nam a22002177n 4500</leader>
+    <controlfield tag="001">ISP-EPUB-9781069234384</controlfield>
+    <controlfield tag="007">cr |||||||||||</controlfield>
+    <controlfield tag="008">261230s2025    bcc|||||o|||||||||||||| d</controlfield>
+    <datafield tag="020" ind1=" " ind2=" ">
+      <subfield code="a">9781069234384</subfield>
+      <subfield code="q">EPUB</subfield>
+    </datafield>
+    <datafield tag="040" ind1=" " ind2=" ">
+      <subfield code="a">In-Sight Publishing</subfield>
+      <subfield code="b">eng</subfield>
+      <subfield code="c">In-Sight Publishing</subfield>
+    </datafield>
+    <datafield tag="245" ind1="0" ind2="0">
+      <subfield code="a">Noesis: The Journal of the Mega Society (November, 2014-June, 2025)</subfield>
+    </datafield>
+    <datafield tag="250" ind1=" " ind2=" ">
+      <subfield code="a">First edition</subfield>
+    </datafield>
+    <datafield tag="264" ind1=" " ind2="1">
+      <subfield code="b">In-Sight Publishing</subfield>
+      <subfield code="c">2025</subfield>
+    </datafield>
+    <datafield tag="300" ind1=" " ind2=" ">
+      <subfield code="a">1 online resource</subfield>
+    </datafield>
+    <datafield tag="336" ind1=" " ind2=" ">
+      <subfield code="a">text</subfield>
+      <subfield code="b">txt</subfield>
+      <subfield code="2">rdacontent</subfield>
+    </datafield>
+    <datafield tag="337" ind1=" " ind2=" ">
+      <subfield code="a">computer</subfield>
+      <subfield code="b">c</subfield>
+      <subfield code="2">rdamedia</subfield>
+    </datafield>
+    <datafield tag="338" ind1=" " ind2=" ">
+      <subfield code="a">online resource</subfield>
+      <subfield code="b">cr</subfield>
+      <subfield code="2">rdacarrier</subfield>
+    </datafield>
+    <datafield tag="347" ind1=" " ind2=" ">
+      <subfield code="a">text file</subfield>
+      <subfield code="b">EPUB</subfield>
+    </datafield>
+    <datafield tag="588" ind1=" " ind2=" ">
+      <subfield code="a">Description based on the publisher catalogue, consulted 30 December 2026.</subfield>
+    </datafield>
+    <datafield tag="700" ind1="1" ind2=" ">
+      <subfield code="a">Jacobsen, Scott Douglas</subfield>
+      <subfield code="e">compiler</subfield>
+      <subfield code="4">com</subfield>
+      <subfield code="1">https://orcid.org/0009-0009-2880-3300</subfield>
+    </datafield>
+    <datafield tag="856" ind1="4" ind2="2">
+      <subfield code="u">https://in-sightpublishing.com/books/all-books/noesis-the-journal-of-the-mega-society-november-2014-june-2025-2025-1st-2/</subfield>
+      <subfield code="y">Publisher catalogue</subfield>
+    </datafield>
+  </record>
+  <record type="Bibliographic">
+    <leader>00906nam a22002177n 4500</leader>
+    <controlfield tag="001">ISP-EPUB-9781069234377</controlfield>
+    <controlfield tag="007">cr |||||||||||</controlfield>
+    <controlfield tag="008">261230s2025    bcc|||||o|||||||||||||| d</controlfield>
+    <datafield tag="020" ind1=" " ind2=" ">
+      <subfield code="a">9781069234377</subfield>
+      <subfield code="q">EPUB</subfield>
+    </datafield>
+    <datafield tag="040" ind1=" " ind2=" ">
+      <subfield code="a">In-Sight Publishing</subfield>
+      <subfield code="b">eng</subfield>
+      <subfield code="c">In-Sight Publishing</subfield>
+    </datafield>
+    <datafield tag="100" ind1="1" ind2=" ">
+      <subfield code="a">Jacobsen, Scott Douglas</subfield>
+      <subfield code="e">author</subfield>
+      <subfield code="4">aut</subfield>
+      <subfield code="1">https://orcid.org/0009-0009-2880-3300</subfield>
+    </datafield>
+    <datafield tag="245" ind1="1" ind2="0">
+      <subfield code="a">On the Russo-Ukrainian War: August, 2024 to August, 2025</subfield>
+    </datafield>
+    <datafield tag="250" ind1=" " ind2=" ">
+      <subfield code="a">First edition</subfield>
+    </datafield>
+    <datafield tag="264" ind1=" " ind2="1">
+      <subfield code="b">In-Sight Publishing</subfield>
+      <subfield code="c">2025</subfield>
+    </datafield>
+    <datafield tag="300" ind1=" " ind2=" ">
+      <subfield code="a">1 online resource</subfield>
+    </datafield>
+    <datafield tag="336" ind1=" " ind2=" ">
+      <subfield code="a">text</subfield>
+      <subfield code="b">txt</subfield>
+      <subfield code="2">rdacontent</subfield>
+    </datafield>
+    <datafield tag="337" ind1=" " ind2=" ">
+      <subfield code="a">computer</subfield>
+      <subfield code="b">c</subfield>
+      <subfield code="2">rdamedia</subfield>
+    </datafield>
+    <datafield tag="338" ind1=" " ind2=" ">
+      <subfield code="a">online resource</subfield>
+      <subfield code="b">cr</subfield>
+      <subfield code="2">rdacarrier</subfield>
+    </datafield>
+    <datafield tag="347" ind1=" " ind2=" ">
+      <subfield code="a">text file</subfield>
+      <subfield code="b">EPUB</subfield>
+    </datafield>
+    <datafield tag="588" ind1=" " ind2=" ">
+      <subfield code="a">Description based on the publisher catalogue, consulted 30 December 2026.</subfield>
+    </datafield>
+    <datafield tag="856" ind1="4" ind2="2">
+      <subfield code="u">https://in-sightpublishing.com/books/all-books/on-the-russo-ukrainian-war-august-2024-to-august-2025-2025-1st-3/</subfield>
+      <subfield code="y">Publisher catalogue</subfield>
+    </datafield>
+  </record>
+  <record type="Bibliographic">
+    <leader>00858nam a22002177n 4500</leader>
+    <controlfield tag="001">ISP-EPUB-9781069234353</controlfield>
+    <controlfield tag="007">cr |||||||||||</controlfield>
+    <controlfield tag="008">261230s2025    bcc|||||o|||||||||||||| d</controlfield>
+    <datafield tag="020" ind1=" " ind2=" ">
+      <subfield code="a">9781069234353</subfield>
+      <subfield code="q">EPUB</subfield>
+    </datafield>
+    <datafield tag="040" ind1=" " ind2=" ">
+      <subfield code="a">In-Sight Publishing</subfield>
+      <subfield code="b">eng</subfield>
+      <subfield code="c">In-Sight Publishing</subfield>
+    </datafield>
+    <datafield tag="100" ind1="1" ind2=" ">
+      <subfield code="a">Jacobsen, Scott Douglas</subfield>
+      <subfield code="e">author</subfield>
+      <subfield code="4">aut</subfield>
+      <subfield code="1">https://orcid.org/0009-0009-2880-3300</subfield>
+    </datafield>
+    <datafield tag="245" ind1="1" ind2="0">
+      <subfield code="a">Wile Away Hogwash: A Short Play</subfield>
+    </datafield>
+    <datafield tag="250" ind1=" " ind2=" ">
+      <subfield code="a">First edition</subfield>
+    </datafield>
+    <datafield tag="264" ind1=" " ind2="1">
+      <subfield code="b">In-Sight Publishing</subfield>
+      <subfield code="c">2025</subfield>
+    </datafield>
+    <datafield tag="300" ind1=" " ind2=" ">
+      <subfield code="a">1 online resource</subfield>
+    </datafield>
+    <datafield tag="336" ind1=" " ind2=" ">
+      <subfield code="a">text</subfield>
+      <subfield code="b">txt</subfield>
+      <subfield code="2">rdacontent</subfield>
+    </datafield>
+    <datafield tag="337" ind1=" " ind2=" ">
+      <subfield code="a">computer</subfield>
+      <subfield code="b">c</subfield>
+      <subfield code="2">rdamedia</subfield>
+    </datafield>
+    <datafield tag="338" ind1=" " ind2=" ">
+      <subfield code="a">online resource</subfield>
+      <subfield code="b">cr</subfield>
+      <subfield code="2">rdacarrier</subfield>
+    </datafield>
+    <datafield tag="347" ind1=" " ind2=" ">
+      <subfield code="a">text file</subfield>
+      <subfield code="b">EPUB</subfield>
+    </datafield>
+    <datafield tag="588" ind1=" " ind2=" ">
+      <subfield code="a">Description based on the publisher catalogue, consulted 30 December 2026.</subfield>
+    </datafield>
+    <datafield tag="856" ind1="4" ind2="2">
+      <subfield code="u">https://in-sightpublishing.com/books/all-books/wile-away-hogwash-a-short-play-2025-1st-8/</subfield>
+      <subfield code="y">Publisher catalogue</subfield>
+    </datafield>
+  </record>
+  <record type="Bibliographic">
+    <leader>00903nam a22002177n 4500</leader>
+    <controlfield tag="001">ISP-EPUB-9781069234308</controlfield>
+    <controlfield tag="007">cr |||||||||||</controlfield>
+    <controlfield tag="008">261230s2024    bcc|||||o|||||||||||||| d</controlfield>
+    <datafield tag="020" ind1=" " ind2=" ">
+      <subfield code="a">9781069234308</subfield>
+      <subfield code="q">EPUB</subfield>
+    </datafield>
+    <datafield tag="040" ind1=" " ind2=" ">
+      <subfield code="a">In-Sight Publishing</subfield>
+      <subfield code="b">eng</subfield>
+      <subfield code="c">In-Sight Publishing</subfield>
+    </datafield>
+    <datafield tag="100" ind1="1" ind2=" ">
+      <subfield code="a">Jacobsen, Scott Douglas</subfield>
+      <subfield code="e">author</subfield>
+      <subfield code="4">aut</subfield>
+      <subfield code="1">https://orcid.org/0009-0009-2880-3300</subfield>
+    </datafield>
+    <datafield tag="245" ind1="1" ind2="0">
+      <subfield code="a">On the Russo-Ukrainian War: August, 2023 to July, 2024</subfield>
+    </datafield>
+    <datafield tag="250" ind1=" " ind2=" ">
+      <subfield code="a">Second edition</subfield>
+    </datafield>
+    <datafield tag="264" ind1=" " ind2="1">
+      <subfield code="b">In-Sight Publishing</subfield>
+      <subfield code="c">2024</subfield>
+    </datafield>
+    <datafield tag="300" ind1=" " ind2=" ">
+      <subfield code="a">1 online resource</subfield>
+    </datafield>
+    <datafield tag="336" ind1=" " ind2=" ">
+      <subfield code="a">text</subfield>
+      <subfield code="b">txt</subfield>
+      <subfield code="2">rdacontent</subfield>
+    </datafield>
+    <datafield tag="337" ind1=" " ind2=" ">
+      <subfield code="a">computer</subfield>
+      <subfield code="b">c</subfield>
+      <subfield code="2">rdamedia</subfield>
+    </datafield>
+    <datafield tag="338" ind1=" " ind2=" ">
+      <subfield code="a">online resource</subfield>
+      <subfield code="b">cr</subfield>
+      <subfield code="2">rdacarrier</subfield>
+    </datafield>
+    <datafield tag="347" ind1=" " ind2=" ">
+      <subfield code="a">text file</subfield>
+      <subfield code="b">EPUB</subfield>
+    </datafield>
+    <datafield tag="588" ind1=" " ind2=" ">
+      <subfield code="a">Description based on the publisher catalogue, consulted 30 December 2026.</subfield>
+    </datafield>
+    <datafield tag="856" ind1="4" ind2="2">
+      <subfield code="u">https://in-sightpublishing.com/books/all-books/on-the-russo-ukrainian-war-august-2023-to-july-2024-2024-2nd-1/</subfield>
+      <subfield code="y">Publisher catalogue</subfield>
+    </datafield>
+  </record>
+</collection>
