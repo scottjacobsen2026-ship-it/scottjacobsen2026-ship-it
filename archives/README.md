@@ -22,6 +22,8 @@ The first four tables contain 11,423 distinct public records. The fifth lists as
 
 **En français.** Chaque ligne renvoie à la notice d’origine. Consultez la notice pour vérifier les crédits et les conditions d’utilisation. [Reportages et entretiens en français](https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/).
 
+[Browse 50 photographs with full citations](photographs/) or [download 163 new catalogue entries](photographs/additions-r288-r289.csv). The supplement extends the photographic index below to 4,150 distinct accessions. The 50 illustrated records are part of those additions.
+
 ## Subscribe to new records
 
 [Download all four archive feeds as OPML](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/in-sight-archive-feeds.opml) or [choose individual feeds](https://in-sightpublishing.com/explore/follow-and-subscribe/). Import the file into an RSS reader to follow interview excerpts, photographs, video and podcast records, and contributor profiles. The feed dates refer to the archive entries. Check the linked works for their original publication dates.

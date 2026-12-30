@@ -1,0 +1,462 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/collection.json",
+  "type": "Collection",
+  "label": {
+    "en": [
+      "Scott Douglas Jacobsen | Fifty photographs"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004732.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Bare Branches at the Water’s Edge"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004735.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Lakeside Walk Below a Forested Ridge"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004738.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Sunset from a Hillside Path"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004739.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Clouds Between Office Towers"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004740.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Fork in the Crown of a Street Tree"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004744.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Yellow Harbour Light at Dusk"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004746.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The Red Observation Tower Above Downtown Calgary"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004749.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Canada Goose Resting on Grass"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004750.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Cloud Reflections Between Wooded Slopes"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004751.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Fine Lines Across a Wooden Surface"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004754.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Cut Wood Among Tall Grasses"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004755.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The Lower Edge of a Hedge"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004756.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Yellow Handle Beside a Trimmed Hedge"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004757.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Yellow Flowers Beside a Ribbed Path"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004761.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Brick Walk Leading Toward a Cylindrical Tower"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004762.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Rectangular Tower Above the Park"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004765.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Cluster of Smooth Trunks"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004766.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Two Lamp Standards Across a Park Path"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004767.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Pointed Roof Between Park Trees"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004768.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Brick Promenade Between Green Roofs"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004769.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Tree-Lined Pavement Beside Iron Railings"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004782.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Raised Boom Against a Deep Blue Sky"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004785.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Clearing Through the Trees"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004789.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "White Flower Clusters Beside a Deck"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004790.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "New Leaves Along a Fallen Limb"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004791.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Sunlit Grass Beyond the Shade"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004792.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Small Plants in Fresh Soil"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004793.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Tortoiseshell Cat on a Metal Hatch"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004794.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Flower Bed Between Two Roads"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004795.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Pink Flower Clusters at a Lawn Corner"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004796.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Flowering Shrubs Under a Spreading Tree"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004798.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Pale Flower Spikes Below a Window"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004799.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Tabby Approaches Across Round Pavers"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004800.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Cat in an Open Carrier"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004801.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Yellow Flowers Along a Low Timber Border"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004802.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Tabby Peers Between Bag Handles"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004804.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Face in the Opening of a Green Bag"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004805.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Dark Leaves Above a Circular Garden Bed"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004806.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "The Bare Stems Beneath a Hedge"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004807.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Fence Rails and Their Shadows in a Paddock"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004808.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Blue-Green Conifer at the Lawn’s Edge"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004809.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Pink Roses Between Two Trees"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004810.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Crescent of Mulch Beneath a Shrub"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004811.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Cat Under a Fold of White Bedding"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004812.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Cat Beside a Long-Handled Scoop"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004813.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A White Chest Against White Bedding"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004814.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Bright Conifer Between Two Rose Beds"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004815.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Tabby in Profile on a Duvet"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004818.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "A Single Pool of Light on the Lawn"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004829.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Evening Light on Roses and Grey Boulders"
+        ]
+      }
+    }
+  ]
+}

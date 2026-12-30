@@ -1,0 +1,2246 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004732-record/#image",
+    "identifier": "ISP-PA-2026-004732",
+    "name": "Bare Branches at the Water’s Edge",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004732-bare-branches-at-the-water-s-edge.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004732-record/",
+    "description": "Two leafless trees frame a blue lake and a dark, wooded headland.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Bare Branches at the Water’s Edge. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004732.",
+    "keywords": [
+      "bare",
+      "branches",
+      "water"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/yZCoYHZvzPI",
+    "abstract": "Stones break the line between the bank and the water. Snow lies on the more distant peaks.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004732-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004735-record/#image",
+    "identifier": "ISP-PA-2026-004735",
+    "name": "A Lakeside Walk Below a Forested Ridge",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004735-a-lakeside-walk-below-a-forested-ridge.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004735-record/",
+    "description": "A path between a lawn and a row of parked cars leads toward a wooded mountain.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Lakeside Walk Below a Forested Ridge. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004735.",
+    "keywords": [
+      "lakeside",
+      "walk",
+      "forested",
+      "ridge"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/sF0BPc9hPqk",
+    "abstract": "Bare trees catch the sunlight along one side of the path. Gabled buildings line the other.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004735-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004738-record/#image",
+    "identifier": "ISP-PA-2026-004738",
+    "name": "Sunset from a Hillside Path",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004738-sunset-from-a-hillside-path.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004738-record/",
+    "description": "The sun meets the edge of a broad path above a city and a wooded valley.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Sunset from a Hillside Path. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004738.",
+    "keywords": [
+      "sunset",
+      "hillside",
+      "path"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/X3hbw67uaeM",
+    "abstract": "Light spreads across the gravel from the right. A group of towers stands on the other side of the frame.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004738-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004739-record/#image",
+    "identifier": "ISP-PA-2026-004739",
+    "name": "Clouds Between Office Towers",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004739-clouds-between-office-towers.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004739-record/",
+    "description": "Rows of windows converge around a streak of white cloud in a blue sky.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Clouds Between Office Towers. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004739.",
+    "keywords": [
+      "clouds",
+      "office",
+      "towers"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/X2enxh3W3n4",
+    "abstract": "The photograph looks straight up from the street between the buildings.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004739-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004740-record/#image",
+    "identifier": "ISP-PA-2026-004740",
+    "name": "A Fork in the Crown of a Street Tree",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004740-a-fork-in-the-crown-of-a-street-tree.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004740-record/",
+    "description": "A tree trunk divides into several leafy branches against the blue sky.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Fork in the Crown of a Street Tree. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004740.",
+    "keywords": [
+      "fork",
+      "crown",
+      "street",
+      "tree"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/3NYJMNLOezw",
+    "abstract": "Sunlight reaches the upper leaves. A roof and a dormer window are visible below the canopy.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004740-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004744-record/#image",
+    "identifier": "ISP-PA-2026-004744",
+    "name": "Yellow Harbour Light at Dusk",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004744-yellow-harbour-light-at-dusk.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004744-record/",
+    "description": "A black railing encircles the lantern of a small yellow tower beside the water.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Yellow Harbour Light at Dusk. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004744.",
+    "keywords": [
+      "yellow",
+      "harbour",
+      "light",
+      "dusk"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/JU6ncfaNxko",
+    "abstract": "The vertical ribs of the tower taper toward the platform. Blue evening light fills the gaps in the rail.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Transport and Infrastructure",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-transport-and-infrastructure/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004744-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004746-record/#image",
+    "identifier": "ISP-PA-2026-004746",
+    "name": "The Red Observation Tower Above Downtown Calgary",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004746-the-red-observation-tower-above-downtown-calgary.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004746-record/",
+    "description": "A red-topped tower rises beyond the low buildings and trees of central Calgary.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "The Red Observation Tower Above Downtown Calgary. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004746.",
+    "keywords": [
+      "red",
+      "observation",
+      "tower",
+      "downtown",
+      "calgary"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/CsOuIhCQ3g4",
+    "abstract": "A diamond grid covers the curved glass building on the right. Its shadow reaches across the street below.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004746-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004749-record/#image",
+    "identifier": "ISP-PA-2026-004749",
+    "name": "Canada Goose Resting on Grass",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004749-canada-goose-resting-on-grass.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004749-record/",
+    "description": "A Canada goose sits with its neck upright and its folded wings resting against its sides.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Canada Goose Resting on Grass. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004749.",
+    "keywords": [
+      "canada",
+      "goose",
+      "resting",
+      "grass"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/81aqwDnFX9M",
+    "abstract": "The black neck and white cheek stand out against the uneven green lawn.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004749-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004750-record/#image",
+    "identifier": "ISP-PA-2026-004750",
+    "name": "Cloud Reflections Between Wooded Slopes",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004750-cloud-reflections-between-wooded-slopes.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004750-record/",
+    "description": "A low bank of grey cloud is reflected in still water between two mountain slopes.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Cloud Reflections Between Wooded Slopes. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004750.",
+    "keywords": [
+      "cloud",
+      "reflections",
+      "wooded",
+      "slopes"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/GeNuu-nJQHU",
+    "abstract": "The lighter reflection narrows toward the distant shore. A line of small buildings edges the slope on the right.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004750-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004751-record/#image",
+    "identifier": "ISP-PA-2026-004751",
+    "name": "Fine Lines Across a Wooden Surface",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004751-fine-lines-across-a-wooden-surface.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004751-record/",
+    "description": "Fine brown and cream lines run horizontally through a close view of wood grain.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Fine Lines Across a Wooden Surface. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004751.",
+    "keywords": [
+      "fine",
+      "lines",
+      "wooden",
+      "surface"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/tOiq0SYE17M",
+    "abstract": "The parallel lines bend and diverge in short waves across the centre of the frame.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004751-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004754-record/#image",
+    "identifier": "ISP-PA-2026-004754",
+    "name": "Cut Wood Among Tall Grasses",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004754-cut-wood-among-tall-grasses.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004754-record/",
+    "description": "A cut stump stands beside a larger trunk in a patch of long grass.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Cut Wood Among Tall Grasses. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004754.",
+    "keywords": [
+      "cut",
+      "wood",
+      "among",
+      "tall",
+      "grasses"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/g_JLH4tP_KA",
+    "abstract": "Sunlight reaches the top of the cut wood. A rectangular shadow falls across the lower corner of the lawn.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004754-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004755-record/#image",
+    "identifier": "ISP-PA-2026-004755",
+    "name": "The Lower Edge of a Hedge",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004755-the-lower-edge-of-a-hedge.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004755-record/",
+    "description": "Small green leaves hang above a strip of dark soil beside a paved surface.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "The Lower Edge of a Hedge. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004755.",
+    "keywords": [
+      "lower",
+      "hedge"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/96b_9ro1B84",
+    "abstract": "A few loose clippings and a single pale stem lie along the edge.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004755-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004756-record/#image",
+    "identifier": "ISP-PA-2026-004756",
+    "name": "A Yellow Handle Beside a Trimmed Hedge",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004756-a-yellow-handle-beside-a-trimmed-hedge.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004756-record/",
+    "description": "A long yellow handle rests against the bare lower stems of a hedge beside a round white base.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Yellow Handle Beside a Trimmed Hedge. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004756.",
+    "keywords": [
+      "yellow",
+      "handle",
+      "trimmed",
+      "hedge"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/dEPXbW0etQ8",
+    "abstract": "The metal base stands on the pavement to the right of a narrow strip of exposed soil.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004756-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004757-record/#image",
+    "identifier": "ISP-PA-2026-004757",
+    "name": "Yellow Flowers Beside a Ribbed Path",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004757-yellow-flowers-beside-a-ribbed-path.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004757-record/",
+    "description": "Small yellow flowers lean over the curved edge of a pale ridged path.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Yellow Flowers Beside a Ribbed Path. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004757.",
+    "keywords": [
+      "yellow",
+      "flowers",
+      "ribbed",
+      "path"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/foD33vH3M1k",
+    "abstract": "The grooves in the pavement follow the boundary between the grass and the hard surface.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004757-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004761-record/#image",
+    "identifier": "ISP-PA-2026-004761",
+    "name": "A Brick Walk Leading Toward a Cylindrical Tower",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004761-a-brick-walk-leading-toward-a-cylindrical-tower.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004761-record/",
+    "description": "Alternating bands of red and tan paving lead across a park toward a round tower.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Brick Walk Leading Toward a Cylindrical Tower. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004761.",
+    "keywords": [
+      "brick",
+      "walk",
+      "leading",
+      "cylindrical",
+      "tower"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/PYu3tkMJCwE",
+    "abstract": "A narrow stone column stands to the left of the path. Trees interrupt the skyline at the edge of the lawn.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004761-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004762-record/#image",
+    "identifier": "ISP-PA-2026-004762",
+    "name": "A Rectangular Tower Above the Park",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004762-a-rectangular-tower-above-the-park.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004762-record/",
+    "description": "A pale, flat-topped tower rises behind trees at the end of a lawn.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Rectangular Tower Above the Park. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004762.",
+    "keywords": [
+      "rectangular",
+      "tower",
+      "park"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/jstwdc68xEM",
+    "abstract": "The brick path cuts across the grass at an angle. A row of trees closes the right side of the view.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004762-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004765-record/#image",
+    "identifier": "ISP-PA-2026-004765",
+    "name": "A Cluster of Smooth Trunks",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004765-a-cluster-of-smooth-trunks.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004765-record/",
+    "description": "Several pale trunks rise together above large green leaves.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Cluster of Smooth Trunks. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004765.",
+    "keywords": [
+      "cluster",
+      "smooth",
+      "trunks"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/LILWYIu0P1k",
+    "abstract": "The trunks fan apart below a dense crown. A narrow opening reveals a path beyond the shrubs.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004765-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004766-record/#image",
+    "identifier": "ISP-PA-2026-004766",
+    "name": "Two Lamp Standards Across a Park Path",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004766-two-lamp-standards-across-a-park-path.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004766-record/",
+    "description": "A dark lamp post stands in front of a pale column beside a brick path.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Two Lamp Standards Across a Park Path. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004766.",
+    "keywords": [
+      "lamp",
+      "standards",
+      "park",
+      "path"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/-J9HadMpZWw",
+    "abstract": "A strip of lawn and a low row of trees separate the walkway from the buildings beyond.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004766-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004767-record/#image",
+    "identifier": "ISP-PA-2026-004767",
+    "name": "A Pointed Roof Between Park Trees",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004767-a-pointed-roof-between-park-trees.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004767-record/",
+    "description": "A tower with a pointed roof appears between two stands of trees across a lawn.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Pointed Roof Between Park Trees. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004767.",
+    "keywords": [
+      "pointed",
+      "roof",
+      "park",
+      "trees"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/bz6ZTk1fwL8",
+    "abstract": "A low circular planting bed surrounds a stone column to the right of the tower.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004767-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004768-record/#image",
+    "identifier": "ISP-PA-2026-004768",
+    "name": "A Brick Promenade Between Green Roofs",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004768-a-brick-promenade-between-green-roofs.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004768-record/",
+    "description": "A long paved walk runs between a grass field and the edge of a covered structure.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Brick Promenade Between Green Roofs. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004768.",
+    "keywords": [
+      "brick",
+      "promenade",
+      "green",
+      "roofs"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/Cf_e-8flwDw",
+    "abstract": "A dark green lamp post stands beside the path. Both roofs meet the tree line in the distance.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004768-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004769-record/#image",
+    "identifier": "ISP-PA-2026-004769",
+    "name": "A Tree-Lined Pavement Beside Iron Railings",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004769-a-tree-lined-pavement-beside-iron-railings.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004769-record/",
+    "description": "A row of trees reaches over a black fence and a broad concrete pavement.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Tree-Lined Pavement Beside Iron Railings. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004769.",
+    "keywords": [
+      "tree",
+      "lined",
+      "pavement",
+      "iron",
+      "railings"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/w5-7ySpTv4k",
+    "abstract": "A low planting bed and a second path meet the pavement at the far end of the fence.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004769-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004782-record/#image",
+    "identifier": "ISP-PA-2026-004782",
+    "name": "A Raised Boom Against a Deep Blue Sky",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004782-a-raised-boom-against-a-deep-blue-sky.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004782-record/",
+    "description": "A pale boom extends above a roofline with a small platform at its tip.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Raised Boom Against a Deep Blue Sky. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004782.",
+    "keywords": [
+      "raised",
+      "boom",
+      "deep",
+      "blue",
+      "sky"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/7Mo7UKIjA_0",
+    "abstract": "Pink light illuminates the underside of the equipment. A second boom is visible lower in the sky.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Transport and Infrastructure",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-transport-and-infrastructure/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004782-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004785-record/#image",
+    "identifier": "ISP-PA-2026-004785",
+    "name": "A Clearing Through the Trees",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004785-a-clearing-through-the-trees.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004785-record/",
+    "description": "A sunlit lawn shows through a stand of slender trunks and leafy branches.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Clearing Through the Trees. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004785.",
+    "keywords": [
+      "clearing",
+      "trees"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/q76PxVOhuco",
+    "abstract": "A low fence crosses the dark undergrowth. The brightest patch of grass lies near the centre.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004785-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004789-record/#image",
+    "identifier": "ISP-PA-2026-004789",
+    "name": "White Flower Clusters Beside a Deck",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004789-white-flower-clusters-beside-a-deck.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004789-record/",
+    "description": "White flowers and layers of green foliage border a wooden deck.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "White Flower Clusters Beside a Deck. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004789.",
+    "keywords": [
+      "white",
+      "flower",
+      "clusters",
+      "deck"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/scwVJHEX3l0",
+    "abstract": "A white post stands at the edge of the boards. A dark rail runs behind the shrubs.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004789-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004790-record/#image",
+    "identifier": "ISP-PA-2026-004790",
+    "name": "New Leaves Along a Fallen Limb",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004790-new-leaves-along-a-fallen-limb.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004790-record/",
+    "description": "Green leaves spread over bare soil beside a rough piece of fallen wood.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "New Leaves Along a Fallen Limb. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004790.",
+    "keywords": [
+      "new",
+      "leaves",
+      "fallen",
+      "limb"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/wxMTj50TAO0",
+    "abstract": "A larger trunk borders the upper edge. Broken twigs lie among the low plants.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004790-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004791-record/#image",
+    "identifier": "ISP-PA-2026-004791",
+    "name": "Sunlit Grass Beyond the Shade",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004791-sunlit-grass-beyond-the-shade.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004791-record/",
+    "description": "A gap between trees opens onto brightly lit grass.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Sunlit Grass Beyond the Shade. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004791.",
+    "keywords": [
+      "sunlit",
+      "grass",
+      "shade"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/8C6eSjWspuo",
+    "abstract": "Dark branches cast long shadows over a patch of soil and young plants.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004791-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004792-record/#image",
+    "identifier": "ISP-PA-2026-004792",
+    "name": "Small Plants in Fresh Soil",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004792-small-plants-in-fresh-soil.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004792-record/",
+    "description": "Groups of green leaves emerge from dark soil scattered with dry stems.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Small Plants in Fresh Soil. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004792.",
+    "keywords": [
+      "small",
+      "plants",
+      "fresh",
+      "soil"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/eYv_2xuscoc",
+    "abstract": "Young plants of different heights fill the left and lower edges of the frame.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004792-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004793-record/#image",
+    "identifier": "ISP-PA-2026-004793",
+    "name": "A Tortoiseshell Cat on a Metal Hatch",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004793-a-tortoiseshell-cat-on-a-metal-hatch.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004793-record/",
+    "description": "A mottled brown cat sits on the raised handle of a sloping grey hatch.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Tortoiseshell Cat on a Metal Hatch. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004793.",
+    "keywords": [
+      "tortoiseshell",
+      "cat",
+      "metal",
+      "hatch"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/F4m2d4QEj1I",
+    "abstract": "The cat faces the pavement. A metal railing frames the right edge.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004793-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004794-record/#image",
+    "identifier": "ISP-PA-2026-004794",
+    "name": "A Flower Bed Between Two Roads",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004794-a-flower-bed-between-two-roads.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004794-record/",
+    "description": "Red and white flowers surround a small tree in a rounded bed of dark soil.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Flower Bed Between Two Roads. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004794.",
+    "keywords": [
+      "flower",
+      "bed",
+      "roads"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/emG4XzJwXyg",
+    "abstract": "Low shrubs occupy the front edge. Sunlight falls across the upper branches.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004794-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004795-record/#image",
+    "identifier": "ISP-PA-2026-004795",
+    "name": "Pink Flower Clusters at a Lawn Corner",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004795-pink-flower-clusters-at-a-lawn-corner.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004795-record/",
+    "description": "A low flowering shrub stands between a bright lawn and a narrow hedge.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Pink Flower Clusters at a Lawn Corner. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004795.",
+    "keywords": [
+      "pink",
+      "flower",
+      "clusters",
+      "lawn",
+      "corner"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/k8FU9LrFYxw",
+    "abstract": "A patch of bare soil curves around the plant. A broad shadow covers the foreground.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004795-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004796-record/#image",
+    "identifier": "ISP-PA-2026-004796",
+    "name": "Flowering Shrubs Under a Spreading Tree",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004796-flowering-shrubs-under-a-spreading-tree.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004796-record/",
+    "description": "A group of pink and white blooms grows in an oval bed beneath a leafy canopy.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Flowering Shrubs Under a Spreading Tree. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004796.",
+    "keywords": [
+      "flowering",
+      "shrubs",
+      "spreading",
+      "tree"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/_1njYI42fbY",
+    "abstract": "The lawn on either side is in sun. Dark soil extends to the foot of the tree.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004796-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004798-record/#image",
+    "identifier": "ISP-PA-2026-004798",
+    "name": "Pale Flower Spikes Below a Window",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004798-pale-flower-spikes-below-a-window.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004798-record/",
+    "description": "A low row of green shrubs bears upright clusters of pale blossoms.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Pale Flower Spikes Below a Window. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004798.",
+    "keywords": [
+      "pale",
+      "flower",
+      "spikes",
+      "window"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/DtyY9p4JXKY",
+    "abstract": "A dark sill runs above the flower heads. A narrow band of grass borders the soil.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004798-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004799-record/#image",
+    "identifier": "ISP-PA-2026-004799",
+    "name": "A Tabby Approaches Across Round Pavers",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004799-a-tabby-approaches-across-round-pavers.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004799-record/",
+    "description": "A striped cat walks toward the camera with one forepaw raised.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Tabby Approaches Across Round Pavers. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004799.",
+    "keywords": [
+      "tabby",
+      "approaches",
+      "round",
+      "pavers"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/iKSgn5jfb3k",
+    "abstract": "The animal looks up against the repeating circles of the grey paving.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004799-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004800-record/#image",
+    "identifier": "ISP-PA-2026-004800",
+    "name": "A Cat in an Open Carrier",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004800-a-cat-in-an-open-carrier.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004800-record/",
+    "description": "A tabby lies in a black carrier on a wooden floor beside two bowls.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Cat in an Open Carrier. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004800.",
+    "keywords": [
+      "cat",
+      "open",
+      "carrier"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/cI_KkKmm5Tc",
+    "abstract": "A narrow line of daylight crosses the floor near the open top of the carrier.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004800-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004801-record/#image",
+    "identifier": "ISP-PA-2026-004801",
+    "name": "Yellow Flowers Along a Low Timber Border",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004801-yellow-flowers-along-a-low-timber-border.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004801-record/",
+    "description": "Yellow blooms dot a strip of grass below weathered wooden boards.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Yellow Flowers Along a Low Timber Border. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004801.",
+    "keywords": [
+      "yellow",
+      "flowers",
+      "low",
+      "timber",
+      "border"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/S0mYyXGVW7w",
+    "abstract": "A reflection of the photographer falls across the bottom edge of the grass.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004801-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004802-record/#image",
+    "identifier": "ISP-PA-2026-004802",
+    "name": "A Tabby Peers Between Bag Handles",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004802-a-tabby-peers-between-bag-handles.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004802-record/",
+    "description": "One eye and the white whiskers of a cat appear between two dark fabric handles.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Tabby Peers Between Bag Handles. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004802.",
+    "keywords": [
+      "tabby",
+      "peers",
+      "bag",
+      "handles"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/4vdHd0ceUcQ",
+    "abstract": "The green rim of the bag turns down beside the cat’s face.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004802-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004804-record/#image",
+    "identifier": "ISP-PA-2026-004804",
+    "name": "A Face in the Opening of a Green Bag",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004804-a-face-in-the-opening-of-a-green-bag.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004804-record/",
+    "description": "A cat looks up from the dark interior of a green bag on a wooden floor.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Face in the Opening of a Green Bag. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004804.",
+    "keywords": [
+      "face",
+      "opening",
+      "green",
+      "bag"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/EhVmsJkc74Y",
+    "abstract": "Two black handles cross the opening. One wheel of a chair appears near the upper edge.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004804-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004805-record/#image",
+    "identifier": "ISP-PA-2026-004805",
+    "name": "Dark Leaves Above a Circular Garden Bed",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004805-dark-leaves-above-a-circular-garden-bed.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004805-record/",
+    "description": "A burgundy-leaved tree rises over a circle of dark mulch and low green plants.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Dark Leaves Above a Circular Garden Bed. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004805.",
+    "keywords": [
+      "dark",
+      "leaves",
+      "circular",
+      "garden",
+      "bed"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/cJTjm8dbWPw",
+    "abstract": "A patch of pink flowers catches the light beside the trunk.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004805-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004806-record/#image",
+    "identifier": "ISP-PA-2026-004806",
+    "name": "The Bare Stems Beneath a Hedge",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004806-the-bare-stems-beneath-a-hedge.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004806-record/",
+    "description": "Slender trunks form a low row beside a shaded strip of soil.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "The Bare Stems Beneath a Hedge. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004806.",
+    "keywords": [
+      "bare",
+      "stems",
+      "hedge"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/vwow6GMzHMk",
+    "abstract": "Small patches of light fall through the foliage onto the ground.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004806-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004807-record/#image",
+    "identifier": "ISP-PA-2026-004807",
+    "name": "Fence Rails and Their Shadows in a Paddock",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004807-fence-rails-and-their-shadows-in-a-paddock.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004807-record/",
+    "description": "Three dark rails cross a sandy enclosure and cast long parallel shadows.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Fence Rails and Their Shadows in a Paddock. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004807.",
+    "keywords": [
+      "fence",
+      "rails",
+      "shadows",
+      "paddock"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/0eXydeRjrcs",
+    "abstract": "A post divides the near fence from its shadow. A second fence marks the far edge.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004807-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004808-record/#image",
+    "identifier": "ISP-PA-2026-004808",
+    "name": "A Blue-Green Conifer at the Lawn’s Edge",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004808-a-blue-green-conifer-at-the-lawn-s-edge.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004808-record/",
+    "description": "A dense conifer stands above a rounded clump of ornamental grass.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Blue-Green Conifer at the Lawn’s Edge. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004808.",
+    "keywords": [
+      "blue",
+      "green",
+      "conifer",
+      "lawn"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/DlsyWg6kB2M",
+    "abstract": "A curve of dark soil separates the planting from the cut lawn.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004808-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004809-record/#image",
+    "identifier": "ISP-PA-2026-004809",
+    "name": "Pink Roses Between Two Trees",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004809-pink-roses-between-two-trees.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004809-record/",
+    "description": "Pink flowers rise above low foliage between a spreading tree and an upright evergreen.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Pink Roses Between Two Trees. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004809.",
+    "keywords": [
+      "pink",
+      "roses",
+      "trees"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/atMhFzawH4o",
+    "abstract": "A white fence crosses the sunlit background beyond the shaded bed.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004809-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004810-record/#image",
+    "identifier": "ISP-PA-2026-004810",
+    "name": "A Crescent of Mulch Beneath a Shrub",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004810-a-crescent-of-mulch-beneath-a-shrub.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004810-record/",
+    "description": "Dark mulch curves around the base of a rounded evergreen shrub.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Crescent of Mulch Beneath a Shrub. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004810.",
+    "keywords": [
+      "crescent",
+      "mulch",
+      "shrub"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/P33lmm1Pb7Y",
+    "abstract": "The edge of the lawn follows the curve. Strong light falls on the left side of the plant.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004810-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004811-record/#image",
+    "identifier": "ISP-PA-2026-004811",
+    "name": "A Cat Under a Fold of White Bedding",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004811-a-cat-under-a-fold-of-white-bedding.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004811-record/",
+    "description": "A tabby rests on a narrow bed with its back partly covered by a white duvet.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Cat Under a Fold of White Bedding. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004811.",
+    "keywords": [
+      "cat",
+      "fold",
+      "white",
+      "bedding"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/S_ajLeE_7vo",
+    "abstract": "A white pillow sits at the head of the bed. The keys of an instrument show at the right edge.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004811-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004812-record/#image",
+    "identifier": "ISP-PA-2026-004812",
+    "name": "A Cat Beside a Long-Handled Scoop",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004812-a-cat-beside-a-long-handled-scoop.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004812-record/",
+    "description": "A tabby lies on a carpet beside a black slotted scoop with a wooden handle.",
+    "width": 1200,
+    "height": 1600,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Cat Beside a Long-Handled Scoop. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004812.",
+    "keywords": [
+      "cat",
+      "long",
+      "handled",
+      "scoop"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/14uBvxPMJIM",
+    "abstract": "The handle and its shadow make a long triangle across the floor.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004812-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004813-record/#image",
+    "identifier": "ISP-PA-2026-004813",
+    "name": "A White Chest Against White Bedding",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004813-a-white-chest-against-white-bedding.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004813-record/",
+    "description": "A long-haired tabby looks toward the camera from a fold in a white duvet.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A White Chest Against White Bedding. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004813.",
+    "keywords": [
+      "white",
+      "chest",
+      "bedding"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/9uxVg8NqDEQ",
+    "abstract": "Dark markings around the eyes contrast with the cat’s pale chest and the bedding.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004813-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004814-record/#image",
+    "identifier": "ISP-PA-2026-004814",
+    "name": "A Bright Conifer Between Two Rose Beds",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004814-a-bright-conifer-between-two-rose-beds.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004814-record/",
+    "description": "A small yellow-green conifer stands between large rocks and spreading rose bushes.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Bright Conifer Between Two Rose Beds. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004814.",
+    "keywords": [
+      "bright",
+      "conifer",
+      "rose",
+      "beds"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/4f8ET9Hgisw",
+    "abstract": "Red flowers mark both sides of a narrow opening in the bed. A dark tree canopy fills the upper right.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004814-record/",
+    "dateCreated": "2022-08-19"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004815-record/#image",
+    "identifier": "ISP-PA-2026-004815",
+    "name": "A Tabby in Profile on a Duvet",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004815-a-tabby-in-profile-on-a-duvet.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004815-record/",
+    "description": "A long-haired cat rests with its eyes closed and its head turned to the left.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Tabby in Profile on a Duvet. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004815.",
+    "keywords": [
+      "tabby",
+      "profile",
+      "duvet"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/6CeCseiE34E",
+    "abstract": "Soft light reaches the whiskers and white chest. The furniture behind the bed is out of focus.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004815-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004818-record/#image",
+    "identifier": "ISP-PA-2026-004818",
+    "name": "A Single Pool of Light on the Lawn",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004818-a-single-pool-of-light-on-the-lawn.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004818-record/",
+    "description": "A tall lamp illuminates part of an otherwise dark urban lawn.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "A Single Pool of Light on the Lawn. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004818.",
+    "keywords": [
+      "single",
+      "pool",
+      "light",
+      "lawn"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/LDELQYd0K2c",
+    "abstract": "Windows rise in vertical bands beyond the light. Low buildings edge the far side of the grass.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Architecture and Urban Environments",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-architecture/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004818-record/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "@id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004829-record/#image",
+    "identifier": "ISP-PA-2026-004829",
+    "name": "Evening Light on Roses and Grey Boulders",
+    "contentUrl": "https://in-sightpublishing.com/wp-content/uploads/2026/12/isp-pa-2026-004829-evening-light-on-roses-and-grey-boulders.webp",
+    "url": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004829-record/",
+    "description": "Two rose bushes frame a narrow gap between boulders in a garden bed.",
+    "width": 1600,
+    "height": 1200,
+    "encodingFormat": "image/webp",
+    "creator": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen",
+      "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+      "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/"
+    },
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Scott Douglas Jacobsen"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "In-Sight Publishing"
+    },
+    "copyrightNotice": "Photograph © Scott Douglas Jacobsen.",
+    "creditText": "Scott Douglas Jacobsen / In-Sight Publishing",
+    "caption": "Evening Light on Roses and Grey Boulders. Photograph © Scott Douglas Jacobsen. ISP-PA-2026-004829.",
+    "keywords": [
+      "evening",
+      "light",
+      "roses",
+      "grey",
+      "boulders"
+    ],
+    "datePublished": "2026-12-30",
+    "sameAs": "https://unsplash.com/photos/ucN5K5sDhQQ",
+    "abstract": "Sunlight reaches the back of the bed and the underside of a tree canopy. A strip of green lawn runs along the front.",
+    "isPartOf": {
+      "@type": "Collection",
+      "name": "Science and Natural History",
+      "url": "https://in-sightpublishing.com/photographic-archive/collection-science-and-natural-history/"
+    },
+    "usageInfo": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004829-record/",
+    "dateCreated": "2022-10-03"
+  }
+]

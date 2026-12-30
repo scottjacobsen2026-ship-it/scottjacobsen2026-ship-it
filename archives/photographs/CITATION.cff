@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the individual photograph by its accession and record URL. Use this entry for the complete selection."
+type: dataset
+title: "Scott Douglas Jacobsen | Fifty photographs"
+authors:
+  - family-names: "Jacobsen"
+    given-names: "Scott Douglas"
+date-released: 2026-12-30
+url: "https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/archives/photographs"
+version: "1.0"

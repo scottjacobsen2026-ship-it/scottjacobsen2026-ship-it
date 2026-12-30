@@ -1,0 +1,176 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004761.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "A Brick Walk Leading Toward a Cylindrical Tower"
+    ]
+  },
+  "summary": {
+    "en": [
+      "A narrow stone column stands to the left of the path. Trees interrupt the skyline at the edge of the lawn."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Accession"
+        ]
+      },
+      "value": {
+        "en": [
+          "ISP-PA-2026-004761"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Photographer"
+        ]
+      },
+      "value": {
+        "en": [
+          "Scott Douglas Jacobsen"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Catalogue date"
+        ]
+      },
+      "value": {
+        "en": [
+          "2026-12-30"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Capture date"
+        ]
+      },
+      "value": {
+        "en": [
+          "Unverified"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "en": [
+          "Architecture and Urban Environments"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Alternative text"
+        ]
+      },
+      "value": {
+        "en": [
+          "Alternating bands of red and tan paving lead across a park toward a round tower."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Catalogue citation"
+        ]
+      },
+      "value": {
+        "en": [
+          "Jacobsen, Scott Douglas (2026). A Brick Walk Leading Toward a Cylindrical Tower. In-Sight Publishing, Jacobsen Photographic Bank. ISP-PA-2026-004761. The year refers to publication in the catalogue."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Photograph © Scott Douglas Jacobsen. This deposit preserves a public viewing copy. No additional reuse licence is granted. Consult the linked Unsplash listing for terms applicable to the copy published there."
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Credit"
+      ]
+    },
+    "value": {
+      "en": [
+        "Scott Douglas Jacobsen / In-Sight Publishing"
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004761-record/",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Jacobsen Photographic Bank"
+        ]
+      },
+      "format": "text/html"
+    },
+    {
+      "id": "https://unsplash.com/photos/PYu3tkMJCwE",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Unsplash listing"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004761.json/canvas/1",
+      "type": "Canvas",
+      "height": 1600,
+      "width": 1200,
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004761.json/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004761.json/annotation/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/images/ISP-PA-2026-004761.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "height": 1600,
+                "width": 1200
+              },
+              "target": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004761.json/canvas/1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004757.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Yellow Flowers Beside a Ribbed Path"
+    ]
+  },
+  "summary": {
+    "en": [
+      "The grooves in the pavement follow the boundary between the grass and the hard surface."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Accession"
+        ]
+      },
+      "value": {
+        "en": [
+          "ISP-PA-2026-004757"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Photographer"
+        ]
+      },
+      "value": {
+        "en": [
+          "Scott Douglas Jacobsen"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Catalogue date"
+        ]
+      },
+      "value": {
+        "en": [
+          "2026-12-30"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Capture date"
+        ]
+      },
+      "value": {
+        "en": [
+          "Unverified"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "en": [
+          "Science and Natural History"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Alternative text"
+        ]
+      },
+      "value": {
+        "en": [
+          "Small yellow flowers lean over the curved edge of a pale ridged path."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Catalogue citation"
+        ]
+      },
+      "value": {
+        "en": [
+          "Jacobsen, Scott Douglas (2026). Yellow Flowers Beside a Ribbed Path. In-Sight Publishing, Jacobsen Photographic Bank. ISP-PA-2026-004757. The year refers to publication in the catalogue."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Rights"
+        ]
+      },
+      "value": {
+        "en": [
+          "Photograph © Scott Douglas Jacobsen. This deposit preserves a public viewing copy. No additional reuse licence is granted. Consult the linked Unsplash listing for terms applicable to the copy published there."
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Credit"
+      ]
+    },
+    "value": {
+      "en": [
+        "Scott Douglas Jacobsen / In-Sight Publishing"
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://in-sightpublishing.com/photographic-archive/isp-pa-2026-004757-record/",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Jacobsen Photographic Bank"
+        ]
+      },
+      "format": "text/html"
+    },
+    {
+      "id": "https://unsplash.com/photos/foD33vH3M1k",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Unsplash listing"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004757.json/canvas/1",
+      "type": "Canvas",
+      "height": 1600,
+      "width": 1200,
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004757.json/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004757.json/annotation/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/images/ISP-PA-2026-004757.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "height": 1600,
+                "width": 1200
+              },
+              "target": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/ISP-PA-2026-004757.json/canvas/1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
