@@ -6,6 +6,10 @@ Select a photograph to see the full frame, its catalogue entry, five citation st
 
 [Browse the 50 records](catalogue.csv) · [Download JSON](catalogue.json) · [BibTeX](photographs.bib) · [RIS](photographs.ris) · [CSL-JSON](photographs.csl.json) · [Dublin Core](dublin-core.rdf) · [Schema.org](photographs.jsonld) · [IIIF collection](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/iiif/collection.json)
 
+## Citation files for 4,150 photographs
+
+[Download the other 4,100 records](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogue-citations.zip) in BibTeX, RIS and CSL-JSON. To import the complete public catalogue, choose one format from that ZIP and the matching file of 50 records above. The two lists have no accessions in common. Dates refer to the catalogue. Each record links to the photograph and its specific rights statement.
+
 ## Using this edition
 
 The catalogue dates are publication dates. The camera dates are verified for [the conifer between rose beds](records/ISP-PA-2026-004814.md) and [the roses and grey boulders](records/ISP-PA-2026-004829.md). The other 48 dates of exposure remain unverified. Each accession identifies the photograph across repositories.
