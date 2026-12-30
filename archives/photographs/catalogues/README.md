@@ -6,6 +6,12 @@ All **4,263** public accessions have distinct catalogue links. The files describ
 
 [Browse the archive](https://in-sightpublishing.com/photographic-archive/accession-catalogue/) · [Ukraine and public memory](ukraine.md) · [Fifty illustrated records](../README.md)
 
+## For archivists
+
+[Collection description](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/collection-ead.xml) · [Complete EAD 2002 finding aid](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/EAD2002.zip) · [Complete EAD3 finding aid](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/photographs/catalogues/EAD3.zip)
+
+The uncompressed XML describes the collection as a whole. Each ZIP contains one finding aid with 4,263 item descriptions, citations and links to the public records. Use the version your catalogue accepts. Both were checked against their XML schemas and the public accession list.
+
 ## For cataloguers
 
 | Download | Coverage | Matching field |
