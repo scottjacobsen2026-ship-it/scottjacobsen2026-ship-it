@@ -4,6 +4,8 @@
 
 [Published editions and external references](editions/) links 117 archive records to journal pages, interviews, news reports, event programmes and podcast directories.
 
+[International editions and coverage](international/) connects 18 articles to sources in eight languages. Use the reading guide group to find related editions. [Cite these archive indexes](../CITATION.cff).
+
 Use the **30 December 2026** snapshot to locate an interview, photograph, recording or publication. Open a table to search it on GitHub or download the UTF-8 CSV. The individual record gives the source, credits and access conditions.
 
 | Table | Rows | File | Live index |

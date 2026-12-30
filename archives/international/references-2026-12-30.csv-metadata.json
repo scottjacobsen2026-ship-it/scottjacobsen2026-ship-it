@@ -1,0 +1,72 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "url": "references-2026-12-30.csv",
+  "tableSchema": {
+    "columns": [
+      {
+        "name": "in_sight_id",
+        "titles": "in_sight_id",
+        "datatype": "positiveInteger",
+        "required": true
+      },
+      {
+        "name": "record_title",
+        "titles": "record_title",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "record_url",
+        "titles": "record_url",
+        "datatype": "anyURI",
+        "required": true
+      },
+      {
+        "name": "reference_language",
+        "titles": "reference_language",
+        "datatype": "language",
+        "required": true
+      },
+      {
+        "name": "publisher",
+        "titles": "publisher",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "relationship",
+        "titles": "relationship",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "jacobsen_role",
+        "titles": "jacobsen_role",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "reference_label",
+        "titles": "reference_label",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "reference_url",
+        "titles": "reference_url",
+        "datatype": "anyURI",
+        "required": true
+      },
+      {
+        "name": "reading_guide_group",
+        "titles": "reading_guide_group",
+        "datatype": "string",
+        "required": false
+      }
+    ],
+    "primaryKey": [
+      "record_url",
+      "reference_url"
+    ]
+  }
+}

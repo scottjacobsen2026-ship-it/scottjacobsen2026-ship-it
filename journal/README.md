@@ -4,6 +4,10 @@
 
 Search the table for a surname, phrase or date. Try **Pigliucci** for four conversations about philosophy, **Karen Hines** for Canadian theatre, or **Sakallı** for black hole physics. Follow the article URL for the full text, the byline and the other participants.
 
+## Journal credits for library catalogues
+
+[Download 832 contribution records (MODS XML)](https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/catalogue/journal-credits.mods.xml) or use the MODS link on an individual article. Each record describes Jacobsen’s role. Check the original publication for the full list of participants. For 16 interviews the file preserves both the original link and the later archive location.
+
 ## Import interview citations
 
 The following files describe the same 158 interviews published between September 2022 and March 2026. Choose one format to avoid duplicate entries.
@@ -36,4 +40,4 @@ For the citation files, the article needed a sole-author credit, a matching titl
 
 Search by **ISSN 2369-6885** or by either title, *In-Sight: Interviews* and *In-Sight: Independent Interview-Based Journal*. The [Academic Search Ultimate title list](https://about.ebsco.com/m/ee/Marketing/titleLists/asn-journals.htm) uses the earlier name and code **JOE8**. A library’s subscription determines access. For other records, see the [French Sudoc catalogue](https://www.sudoc.fr/189596325), the [UC Irvine Vaughen Archives](https://www.ethicscenter.uci.edu/vaughen.php) and the [publisher’s library guide](https://in-sightpublishing.com/explore/digital-archive/institutional-record-and-correction-register/#library-records).
 
-[Scott Douglas Jacobsen on ORCID](https://orcid.org/0009-0009-2880-3300) · [Book and issue exports](https://in-sightpublishing.com/explore/cite-and-share/bibliographic-exports/) · [Interviews and essays in nine languages](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)
+[Scott Douglas Jacobsen on ORCID](https://orcid.org/0009-0009-2880-3300) · [Book and issue exports](https://in-sightpublishing.com/explore/cite-and-share/bibliographic-exports/) · [Browse interviews and essays by language](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)

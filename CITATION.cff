@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Use this record to cite the archive tables. Cite individual works by the bylines and dates on the original publications."
+type: dataset
+title: "In-Sight Publishing public archive indexes, 30 December 2026"
+authors:
+  - name: "In-Sight Publishing"
+    website: "https://in-sightpublishing.com/"
+date-released: 2026-12-30
+url: "https://in-sightpublishing.com/explore/bibliography-and-chronology/#catalogue-20261230"
+repository-code: "https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it"
+abstract: "Public catalogue metadata for interview excerpts, photographs, recordings, contributors and publication indexes. Individual archive entries identify the source material and its credits."
+keywords:
+  - journalism
+  - interviews
+  - photography
+  - bibliography
+  - audiovisual archives

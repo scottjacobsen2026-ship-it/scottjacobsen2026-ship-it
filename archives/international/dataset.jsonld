@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://in-sightpublishing.com/explore/bibliography-and-chronology/#international-references-20261230",
+  "url": "https://in-sightpublishing.com/explore/bibliography-and-chronology/#international-references-20261230",
+  "name": "International editions and coverage of Scott Douglas Jacobsen’s work",
+  "description": "This table connects 18 In-Sight articles to 18 external pages in eight languages. Each of the 19 links identifies an interview, translation, report or related coverage and specifies Jacobsen’s role.",
+  "creator": {
+    "@type": "Organization",
+    "name": "In-Sight Publishing",
+    "url": "https://in-sightpublishing.com/",
+    "@id": "https://in-sightpublishing.com/#organization"
+  },
+  "about": {
+    "@type": "Person",
+    "name": "Scott Douglas Jacobsen",
+    "url": "https://in-sightpublishing.com/scott-douglas-jacobsen/",
+    "@id": "https://in-sightpublishing.com/#scott-douglas-jacobsen",
+    "sameAs": "https://orcid.org/0009-0009-2880-3300"
+  },
+  "datePublished": "2026-12-30",
+  "inLanguage": [
+    "en",
+    "zh-Hans",
+    "hr",
+    "de",
+    "fa",
+    "pl",
+    "pt",
+    "es",
+    "uk"
+  ],
+  "isAccessibleForFree": true,
+  "variableMeasured": [
+    "In-Sight record",
+    "Publisher",
+    "Language of external page",
+    "Relationship",
+    "Contributor role",
+    "Reading guide group"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "references-2026-12-30.csv",
+      "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/international/references-2026-12-30.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "9841 bytes"
+    }
+  ],
+  "subjectOf": {
+    "@type": "WebPage",
+    "url": "https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/archives/international"
+  }
+}
