@@ -6,6 +6,8 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 [Selected work in English](https://in-sightpublishing.com/scott-douglas-jacobsen/selected-work/) · [Вибрані матеріали українською](https://in-sightpublishing.com/scott-douglas-jacobsen/vybrani-materialy/) · [Reportages et entrevues en français](https://in-sightpublishing.com/scott-douglas-jacobsen/reportages-et-entrevues/)
 
+[Reporting](#selected-reporting-and-interviews) · [Podcasts and panels](#podcasts-and-panels) · [Citations](#names-and-citations) · [Contributor archives](#journalism-and-contributor-archives) · [Books](#books-and-research-copies)
+
 ## Find my work
 
 - Search [Jacobsen’s Bank](https://in-sightpublishing.com/publications/jacobsens-bank/) by publication or browse the [book catalogue](https://in-sightpublishing.com/books/all-books/).
@@ -17,9 +19,19 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 - [Yuliia Fediv on Filipino seafarers and the risks of sailing to Ukrainian ports](https://intpolicydigest.org/the-filipino-seafarers-caught-in-russias-war-on-ukraine/) · International Policy Digest
 - [Saša Dobrijević on press freedom and journalist safety](https://www.icjournalists.com/icj-journalism-review-journalist-safety-and-press-freedom/) · ICJ Journalism Review
 - [Three newspaper editors on keeping local journalism alive in Ukraine](https://nuju.org.ua/we-live-in-the-kill-zone-every-day-three-frontline-editors-on-keeping-local-journalism-alive-in-ukraine/) · National Union of Journalists of Ukraine
+- [Lisa Evseeva on how architects and photographers document war damage to Ukrainian heritage sites](https://speccor.org.ua/forensic-documentation-of-war-damaged-ukrainian-heritage-architects-photographers-and-evidence/) · Special Correspondents
 - [Canada’s sanctions on Russia](https://intpolicydigest.org/ottawa-ratchets-up-pressure-on-russia/) · International Policy Digest
 - [Oksana Mankovska on cancer research, fear and pseudoscience](https://nep-humanism.ca/2026/05/08/cancer-pseudoscience-and-fear-a-scientific-perspective-from-dr-oksana-mankovska/) · The New Enlightenment Project
 - [Bruce Schneier and Nathan E. Sanders on artificial intelligence and democracy](https://www.schneier.com/news/archives/2025/09/rewiring-democracy-bruce-schneier-and-nathan-e-sanders-on-ai-power-and-the-future-of-governance.html) · The Good Men Project, archived by Schneier on Security
+- [New Brunswick’s investigation into a suspected cluster of neurological illness](https://centreforinquiry.ca/new-brunswick-mystery-brain-illness-investigation-finds-no-evidence-of-a-new-disease/) · Centre for Inquiry Canada
+- [The SPIDER telescope’s flight over Antarctica](https://ubyssey.ca/news/spider-telescope-universe-expansion-823/) · The Ubyssey, under the byline Scott Jacobsen
+
+## Podcasts and panels
+
+- [People and Stuff on Spotify](https://open.spotify.com/show/0viUjjS1RtMWst6y8KADYj) · [Remus Cernea on Russia’s war against Ukraine](https://in-sightpublishing.com/video-archive/isp-av-2026-000782-record/), episode 6, 9 min 17 sec
+- [The Listening Commons episode archive](https://www.listeningcommons.com/episodes) · Conversations with Dr. Aninda Sidhana and guests on mental health, culture and public policy
+- [The Washington Outsider Center’s Weekly Roundup](https://www.thewashingtonoutsidercenter.org/the-washington-outsider-center-for-information-warfare-weekly-roundup-nvidia-espionage-allegations-and-global-intelligence-threats/) · Irina Tsukerman and I discuss espionage allegations involving Nvidia and threats to journalists.
+- I moderated [The Architecture of Justice in Ukraine](https://dlh.org.ua/2026/05/27/the-architecture-of-justice-in-ukraine-from-documenting-international-crimes-to-accountability/) at Media Center Ukraine on May 26, 2026, and co-moderated [a discussion on war reporting and the Berkeley Protocol](https://www.ukrinform.ua/rubric-presshall/4142507-rol-voennih-zurnalistiv-u-dokumentuvanni-voennih-zlociniv-implementacia-protokolu-berkli-v-ukraini.html) at Ukrinform on July 10, 2026.
 
 ## Names and citations
 
@@ -61,6 +73,7 @@ In Ukrainian, the [National Union of Journalists of Ukraine](https://nsju.org/no
 - [The Ubyssey: historical author archive](https://ubyssey.ca/authors/scott-jacobsen/)
 - [Sociomix: historical creator archive](https://www.sociomix.com/u/scottdouglasjacobsen/posts)
 - [Humanists International: contributor article](https://humanists.international/blog/humanism-as-resistance-aj-global-south-solidarity/)
+- [Ukrainian American Strategic Lobbying interviews](https://uasl.co/tag/scott-douglas-jacobsen/) · Women in engineering and wartime manufacturing
 - [The Washington Outsider: editorial ethics interview](https://www.thewashingtonoutsider.com/john-lyman-on-editorial-ethics-bad-arguments-and-global-publishing/)
 
 ## Institutional references
