@@ -12,11 +12,13 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 [Search the public archive tables](archives/) for interview excerpts, photographs, recordings, contributors and publication dates. [Browse the research guide](https://in-sightpublishing.com/explore/bibliography-and-chronology/#research-exports).
 
-[Search 832 journal titles by name or topic](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/blob/main/journal/Scott-Douglas-Jacobsen.csv) · [Download citations for 158 interviews](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/journal) · [Read interviews and essays in nine languages](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)
+[Search 832 journal titles by name or topic](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/blob/main/journal/Scott-Douglas-Jacobsen.csv) · [Download citations for 158 interviews](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/journal) · [Read interviews and essays in 14 languages](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)
 
 - Search [Jacobsen’s Bank](https://in-sightpublishing.com/publications/jacobsens-bank/) by publication or browse the [book catalogue](https://in-sightpublishing.com/books/all-books/).
 - Read [interview excerpts](https://in-sightpublishing.com/interview-excerpts/) with links to the original conversations, watch [recorded interviews](https://in-sightpublishing.com/video-archive/) or explore the [photographic archive](https://in-sightpublishing.com/photographic-archive/).
 - See [In the News](https://in-sightpublishing.com/in-the-news/) for coverage of my work. The [guest interviews and public talks](https://in-sightpublishing.com/scott-douglas-jacobsen/guest-interviews/) page includes recordings, transcripts and a listening guide to my conversation on *Humanism Now*.
+
+[Compare editions of the same work](international-editions.csv) · 35 links grouped under 21 works. Use the publisher’s own credit when citing a translation.
 
 ## Selected reporting and interviews
 
@@ -52,6 +54,8 @@ Humanists International credits me as **[斯科特·道格拉斯·雅各布森](
 - [Author, publisher and journal records (JSON-LD)](identity.jsonld)
 - [Bibliographic exports](https://in-sightpublishing.com/explore/cite-and-share/bibliographic-exports/) · [Machine-readable catalogue](https://in-sightpublishing.com/explore/digital-archive/machine-readable-catalogue/)
 
+The [Persian edition of my interview about education in Uganda](https://humanists.international/fa/%D9%88%D8%A8%D9%84%D8%A7%DA%AF/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%E2%80%8C%DA%AF%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87-%D8%A7%D9%88%DA%AF%D8%A7%D9%86%D8%AF%D8%A7%D8%8C-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%A8%D8%A7-%D8%A7%D9%86%D8%AC%DB%8C%D9%86%D8%B1%D9%84-%D8%A8%DB%8C-%D8%AC%D8%A7%D9%86%D8%B3%D9%88%D9%86/) uses **اسکات داگلاس یاکوبسن** in the byline, **اسکات داگلاس جاکوبسن** in the biography and **اسکات جاکوبسن** for the photograph.
+
 ## Professional profiles
 
 - [LinkedIn](https://www.linkedin.com/in/scott-douglas-jacobsen-70880b37a/)
@@ -66,6 +70,11 @@ Humanists International credits me as **[斯科特·道格拉斯·雅各布森](
 - [Gravatar profile](https://gravatar.com/insightpublishingonline)
 
 ## Journalism and contributor archives
+
+- [Humanisten, Sweden](https://humanisten.se/author/scottdouglasjacobsen/) · [Printed extract of my interview with Roslyn Mould in Ghana](https://humanisterna.se/wp-content/uploads/2020/09/humanisten2020-3.pdf#page=22)
+- [Humanist Alliance Philippines, International](https://hapihumanist.org/tag/scott-douglas-jacobsen/) · [Women’s rights in the Philippines, with Danielle Erika Hill](https://hapihumanist.org/2017/05/13/womens-rights-philippines-overview/)
+- [Rationalist Society of Australia](https://rationalist.com.au/the-canadian-atheist-interviews-dr-meredith-doig/) · The byline and transcript use both the short and full forms of my name.
+- ZMINA Human Rights Center · [Documenting war crimes](https://zmina.ua/en/media-en/how-war-crimes-are-documented-in-ukraine/) and [the deportation of Ukrainian children](https://zmina.ua/en/media-en/inside-the-legal-battle-over-ukraines-stolen-children/)
 
 - [ICJ Network: articles and interviews under Scott Jacobsen](https://www.icjournalists.com/author/scott-jacobsen2026gmail-com/)
 - [International Policy Digest: contributor archive](https://intpolicydigest.org/author/scott-douglas-jacobsen/)
@@ -88,6 +97,9 @@ Humanists International credits me as **[斯科特·道格拉斯·雅各布森](
 - [The Washington Outsider: editorial ethics interview](https://www.thewashingtonoutsider.com/john-lyman-on-editorial-ethics-bad-arguments-and-global-publishing/)
 
 ## Institutional references
+
+- Ukraine Recovery Digest 149 · Interview with Lesia Ogryzko, page 16 in [English](https://rdo.in.ua/sites/default/files/pdf/digest149_eng.pdf#page=16) and [Ukrainian](https://rdo.in.ua/sites/default/files/pdf/digest149_ukr.pdf#page=16)
+- [Academy of Ukrainian Press](https://www.aup.com.ua/en/novostien/journalism-ukraine-war-andriy-kovalenko-interview/) · Interview with Andriy Kovalenko, also available in [Ukrainian](https://www.aup.com.ua/news/yak-zhurnalistika-vizhivaie-u-viyni-ukrai/)
 
 - [PEN Ukraine’s account of a literary volunteer visit to the Dnipro region](https://pen.org.ua/vidbulasya-45-ta-literaturno-volonterska-poyizdka-ukrayinskoho-pen-na-dniprovscshynu) · Listed as Скотт Джейкобсен, PEN Canada
 - [Canadian Quantum Research Center staff directory](https://candqrc.ca/people.php) · Administrative Director, listed as Scott D. Jacobsen
@@ -112,6 +124,8 @@ Humanists International credits me as **[斯科特·道格拉斯·雅各布森](
 - [University of Utah Law Faculty Scholarship: Witness and Record book](https://dc.law.utah.edu/scholarship/414/)
 
 ## Photography and interviews
+
+- [Portrait of Paul Cooijmans](https://mensa.org.nz/assets/Uploads/Library/Menzed/2018/555-Menzed-July-2018.pdf#page=19) · Photo credit in the July 2018 issue of Mensa New Zealand’s magazine
 
 - [Unsplash: photography profile](https://unsplash.com/@scottdouglasjacobsen)
 - [YouTube: In-Sight Publishing channel](https://www.youtube.com/channel/UCmFRERqrfIwtI8q3O5QyQFQ)
