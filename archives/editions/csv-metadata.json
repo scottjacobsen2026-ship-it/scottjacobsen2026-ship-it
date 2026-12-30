@@ -1,0 +1,55 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "url": "published-editions-2026-12-30.csv",
+  "dc:title": "In-Sight Publishing records and external references, 30 December 2026",
+  "tableSchema": {
+    "columns": [
+      {
+        "name": "in_sight_id",
+        "titles": "Record identifier at In-Sight Publishing",
+        "datatype": "integer",
+        "required": true
+      },
+      {
+        "name": "record_title",
+        "titles": "Title as published on the In-Sight site",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "record_url",
+        "titles": "Canonical URL of the public archive record",
+        "datatype": "anyURI",
+        "required": true
+      },
+      {
+        "name": "relationship",
+        "titles": "How the external reference relates to the record",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "reference_label",
+        "titles": "Readable reference, including a page number when available",
+        "datatype": "string",
+        "required": true
+      },
+      {
+        "name": "reference_url",
+        "titles": "Reference at the publisher, participant, association or directory",
+        "datatype": "anyURI",
+        "required": true
+      },
+      {
+        "name": "language",
+        "titles": "Language of the external reference",
+        "datatype": "string",
+        "required": true
+      }
+    ],
+    "primaryKey": [
+      "record_url",
+      "reference_url"
+    ]
+  }
+}

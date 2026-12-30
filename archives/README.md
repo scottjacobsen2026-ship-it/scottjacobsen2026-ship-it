@@ -2,6 +2,8 @@
 
 [Read the research guide](https://in-sightpublishing.com/explore/bibliography-and-chronology/#catalogue-20261230) · [Scott Douglas Jacobsen](https://in-sightpublishing.com/scott-douglas-jacobsen/) · [Journal citations](../journal/) · [Book and issue citations](https://in-sightpublishing.com/explore/cite-and-share/bibliographic-exports/)
 
+[Published editions and external references](editions/) links 117 archive records to journal pages, interviews, news reports, event programmes and podcast directories.
+
 Use the **30 December 2026** snapshot to locate an interview, photograph, recording or publication. Open a table to search it on GitHub or download the UTF-8 CSV. The individual record gives the source, credits and access conditions.
 
 | Table | Rows | File | Live index |
