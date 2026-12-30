@@ -32,6 +32,7 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 ## Podcasts and panels
 
+- [Live from Ukraine](https://www.humanisttoronto.ca/events-1/glnz3) · Humanist Association of Toronto forum, February 21, 2026
 - [People and Stuff on Spotify](https://open.spotify.com/show/0viUjjS1RtMWst6y8KADYj) · [Remus Cernea on Russia’s war against Ukraine](https://in-sightpublishing.com/video-archive/isp-av-2026-000782-record/), episode 6, 9 min 17 sec
 - [The Listening Commons episode archive](https://www.listeningcommons.com/episodes) · Conversations with Dr. Aninda Sidhana and guests on mental health, culture and public policy
 - [The Washington Outsider Center’s Weekly Roundup](https://www.thewashingtonoutsidercenter.org/the-washington-outsider-center-for-information-warfare-weekly-roundup-nvidia-espionage-allegations-and-global-intelligence-threats/) · Irina Tsukerman and I discuss espionage allegations involving Nvidia and threats to journalists.
@@ -66,6 +67,7 @@ Humanists International credits me as **[斯科特·道格拉斯·雅各布森](
 
 ## Journalism and contributor archives
 
+- [ICJ Network: articles and interviews under Scott Jacobsen](https://www.icjournalists.com/author/scott-jacobsen2026gmail-com/)
 - [International Policy Digest: contributor archive](https://intpolicydigest.org/author/scott-douglas-jacobsen/)
 - [rabble.ca: contributor archive](https://rabble.ca/author/scott-douglas-jacobsen/)
 - [Medium: author profile](https://scottdouglasjacobsen.medium.com/about)
