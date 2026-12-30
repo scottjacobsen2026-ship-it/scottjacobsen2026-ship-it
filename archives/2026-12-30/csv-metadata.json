@@ -1,0 +1,206 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [
+    {
+      "url": "interview-excerpts.csv",
+      "dc:title": "Interview excerpts",
+      "dc:description": "Record titles identify speakers and topics. Each link opens the published excerpt with its source and citation.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "accession",
+            "titles": "accession",
+            "datatype": "string"
+          },
+          {
+            "name": "record_title",
+            "titles": "record_title",
+            "datatype": "string"
+          },
+          {
+            "name": "record_url",
+            "titles": "record_url",
+            "datatype": "anyURI"
+          }
+        ],
+        "primaryKey": [
+          "record_url"
+        ]
+      }
+    },
+    {
+      "url": "photographs.csv",
+      "dc:title": "Photographic catalogue",
+      "dc:description": "Accession numbers, titles and record links for the Jacobsen Photographic Bank. The UTC date marks publication of the catalogue record. Capture dates may differ.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "accession",
+            "titles": "accession",
+            "datatype": "string"
+          },
+          {
+            "name": "photographic_title",
+            "titles": "photographic_title",
+            "datatype": "string"
+          },
+          {
+            "name": "record_published_utc",
+            "titles": "record_published_utc",
+            "datatype": "dateTime"
+          },
+          {
+            "name": "record_url",
+            "titles": "record_url",
+            "datatype": "anyURI"
+          }
+        ],
+        "primaryKey": [
+          "accession"
+        ]
+      }
+    },
+    {
+      "url": "recordings-and-texts.csv",
+      "dc:title": "Video and podcast archive",
+      "dc:description": "Videos, podcasts, interviews, panels and companion texts. The role field distinguishes appearances from reporting discussed by others. Catalogue dates can differ from recording dates.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "accession",
+            "titles": "accession",
+            "datatype": "string"
+          },
+          {
+            "name": "title",
+            "titles": "title",
+            "datatype": "string"
+          },
+          {
+            "name": "record_url",
+            "titles": "record_url",
+            "datatype": "anyURI"
+          },
+          {
+            "name": "format",
+            "titles": "format",
+            "datatype": "string"
+          },
+          {
+            "name": "series",
+            "titles": "series",
+            "datatype": "string"
+          },
+          {
+            "name": "subject",
+            "titles": "subject",
+            "datatype": "string"
+          },
+          {
+            "name": "people",
+            "titles": "people",
+            "datatype": "string"
+          },
+          {
+            "name": "jacobsen_role",
+            "titles": "jacobsen_role",
+            "datatype": "string"
+          },
+          {
+            "name": "runtime",
+            "titles": "runtime",
+            "datatype": "string"
+          },
+          {
+            "name": "publisher",
+            "titles": "publisher",
+            "datatype": "string"
+          },
+          {
+            "name": "access",
+            "titles": "access",
+            "datatype": "string"
+          },
+          {
+            "name": "catalogue_display_date",
+            "titles": "catalogue_display_date",
+            "datatype": "string"
+          },
+          {
+            "name": "date_label",
+            "titles": "date_label",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": [
+          "accession"
+        ]
+      }
+    },
+    {
+      "url": "contributors.csv",
+      "dc:title": "Interviewees and contributors",
+      "dc:description": "Names and profile links for people in the interview and publication archive. Profiles document selected contributions and interviews.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "name",
+            "titles": "name",
+            "datatype": "string"
+          },
+          {
+            "name": "profile_url",
+            "titles": "profile_url",
+            "datatype": "anyURI"
+          }
+        ],
+        "primaryKey": [
+          "profile_url"
+        ]
+      }
+    },
+    {
+      "url": "publication-index.csv",
+      "dc:title": "Publication index by source date",
+      "dc:description": "Assignments to 22 source-date indexes in the 26 December 2026 research catalogue. The 5,248 rows correspond to 5,245 record URLs. Keep the date qualifications when comparing editions.",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "collection_index",
+            "titles": "collection_index",
+            "datatype": "string"
+          },
+          {
+            "name": "record_url",
+            "titles": "record_url",
+            "datatype": "anyURI"
+          },
+          {
+            "name": "title",
+            "titles": "title",
+            "datatype": "string"
+          },
+          {
+            "name": "recorded_date_label",
+            "titles": "recorded_date_label",
+            "datatype": "string"
+          },
+          {
+            "name": "recorded_day_iso",
+            "titles": "recorded_day_iso",
+            "datatype": "string"
+          },
+          {
+            "name": "date_basis",
+            "titles": "date_basis",
+            "datatype": "string"
+          }
+        ],
+        "primaryKey": [
+          "collection_index",
+          "record_url"
+        ]
+      }
+    }
+  ]
+}

@@ -10,6 +10,8 @@ I’m an independent Canadian journalist, author, editor and publisher. I founde
 
 ## Find my work
 
+[Search the public archive tables](archives/) for interview excerpts, photographs, recordings, contributors and publication dates. [Browse the research guide](https://in-sightpublishing.com/explore/bibliography-and-chronology/#research-exports).
+
 [Search 832 journal titles by name or topic](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/blob/main/journal/Scott-Douglas-Jacobsen.csv) · [Download citations for 158 interviews](https://github.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/tree/main/journal) · [Read interviews and essays in nine languages](https://in-sightpublishing.com/scott-douglas-jacobsen/international-reading-guide/)
 
 - Search [Jacobsen’s Bank](https://in-sightpublishing.com/publications/jacobsens-bank/) by publication or browse the [book catalogue](https://in-sightpublishing.com/books/all-books/).

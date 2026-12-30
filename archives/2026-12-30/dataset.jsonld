@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://in-sightpublishing.com/explore/bibliography-and-chronology/#catalogue-20261230",
+  "url": "https://in-sightpublishing.com/explore/bibliography-and-chronology/#catalogue-20261230",
+  "name": "In-Sight Publishing public archive indexes, 30 December 2026",
+  "alternateName": [
+    "Покажчики публічних архівів In-Sight Publishing",
+    "Index des archives publiques d’In-Sight Publishing"
+  ],
+  "description": "Five tables link the public archive of In-Sight Publishing to interview excerpts, photographic records, video and podcast records, contributor profiles and newswire collection assignments. The release includes 11,423 current archive records and 5,248 assignments from the source-date index of 26 December 2026. Original rights and publication dates remain with the linked records.",
+  "creator": {
+    "@type": "Organization",
+    "@id": "https://in-sightpublishing.com/#organization",
+    "name": "In-Sight Publishing",
+    "url": "https://in-sightpublishing.com/"
+  },
+  "version": "2026-12-30",
+  "datePublished": "2026-12-30",
+  "isAccessibleForFree": true,
+  "keywords": [
+    "Scott Douglas Jacobsen",
+    "interviews",
+    "photography",
+    "journalism",
+    "podcasts",
+    "newswire indexes"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Interview excerpts",
+      "encodingFormat": "text/csv",
+      "description": "Record titles identify speakers and topics. Each link opens the published excerpt with its source and citation.",
+      "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/2026-12-30/interview-excerpts.csv",
+      "contentSize": "771304 bytes"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Photographic catalogue",
+      "encodingFormat": "text/csv",
+      "description": "Accession numbers, titles and record links for the Jacobsen Photographic Bank. The UTC date marks publication of the catalogue record. Capture dates may differ.",
+      "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/2026-12-30/photographs.csv",
+      "contentSize": "665594 bytes"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Video and podcast archive",
+      "encodingFormat": "text/csv",
+      "description": "Videos, podcasts, interviews, panels and companion texts. The role field distinguishes appearances from reporting discussed by others. Catalogue dates can differ from recording dates.",
+      "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/2026-12-30/recordings-and-texts.csv",
+      "contentSize": "326536 bytes"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Interviewees and contributors",
+      "encodingFormat": "text/csv",
+      "description": "Names and profile links for people in the interview and publication archive. Profiles document selected contributions and interviews.",
+      "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/2026-12-30/contributors.csv",
+      "contentSize": "70390 bytes"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Publication index by source date",
+      "encodingFormat": "text/csv",
+      "description": "Assignments to 22 source-date indexes in the 26 December 2026 research catalogue. The 5,248 rows correspond to 5,245 record URLs. Keep the date qualifications when comparing editions.",
+      "contentUrl": "https://raw.githubusercontent.com/scottjacobsen2026-ship-it/scottjacobsen2026-ship-it/main/archives/2026-12-30/publication-index.csv",
+      "contentSize": "1497889 bytes"
+    }
+  ]
+}
